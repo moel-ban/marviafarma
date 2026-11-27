@@ -1,0 +1,5 @@
+"use client";
+import { useActionState } from "react";
+import { createAdminUser } from "@/actions/admin";
+const initial={ok:false,message:""};
+export function AdminUserCreateForm({roles}:{roles:{id:string;label:string}[]}){const [state,action,pending]=useActionState(createAdminUser,initial);return <form action={action} className="space-y-3 rounded-2xl border border-line bg-white p-5 shadow-sm"><h2 className="text-sm font-bold">Nuevo administrador</h2><input name="name" required placeholder="Nombre" className="field-input"/><input name="email" required type="email" placeholder="Email" className="field-input"/><input name="password" required minLength={8} type="password" placeholder="Contraseña" className="field-input"/><select name="roleId" required className="field-input">{roles.map(r=><option key={r.id} value={r.id}>{r.label}</option>)}</select>{state.message?<p className={`rounded-xl p-3 text-xs font-semibold ${state.ok?"bg-green-50 text-green-700":"bg-red-50 text-red-700"}`}>{state.message}</p>:null}<button disabled={pending} className="button-primary w-full">Crear usuario</button></form>}

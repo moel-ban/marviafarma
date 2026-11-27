@@ -1,0 +1,6 @@
+import { notFound } from "next/navigation";
+import { prisma } from "@/lib/prisma";
+import { CustomerNoteForm } from "@/components/admin/customer-note-form";
+import { formatDateTime, formatEUR } from "@/lib/money";
+type Params=Promise<{id:string}>;
+export default async function CustomerPage({params}:{params:Params}){const {id}=await params;const customer=await prisma.customer.findUnique({where:{id},include:{orders:{orderBy:{createdAt:"desc"}}}});if(!customer)notFound();return <div className="space-y-6"><div><p className="section-kicker">Cliente</p><h1 className="mt-2 text-3xl font-extrabold">{customer.firstName} {customer.lastName}</h1><p className="mt-2 text-sm text-muted">{customer.email} · {customer.phone}</p></div><div className="grid gap-6 lg:grid-cols-[1.3fr_0.7fr]"><section className="rounded-2xl border border-line bg-white p-5 shadow-sm"><h2 className="text-lg font-bold">Historial de pedidos</h2><div className="mt-4 divide-y divide-line">{customer.orders.map(o=><div key={o.id} className="flex justify-between py-3"><div><p className="text-sm font-bold">{o.orderNumber}</p><p className="text-xs text-muted">{formatDateTime(o.createdAt)} · {o.status}</p></div><p className="text-sm font-bold">{formatEUR(o.total)}</p></div>)}</div></section><CustomerNoteForm customer={customer}/></div></div>}

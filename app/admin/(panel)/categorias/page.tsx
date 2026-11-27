@@ -1,0 +1,8 @@
+import Link from "next/link";
+import { Plus } from "lucide-react";
+import { prisma } from "@/lib/prisma";
+import { deleteCategory } from "@/actions/admin";
+export default async function CategoriesAdminPage() {
+  const categories = await prisma.category.findMany({ include: { _count: { select: { products: true } } }, orderBy: { position: "asc" } });
+  return <div className="space-y-6"><div className="flex items-end justify-between"><div><p className="section-kicker">Catálogo</p><h1 className="mt-2 text-3xl font-extrabold text-navy-950">Categorías</h1></div><Link href="/admin/categorias/nueva" className="button-primary"><Plus className="size-4"/>Nueva categoría</Link></div><div className="overflow-x-auto rounded-2xl border border-line bg-white shadow-sm"><table className="w-full min-w-[42rem] text-left text-sm"><thead className="bg-canvas text-xs text-muted"><tr><th className="px-5 py-3">Nombre</th><th className="px-5 py-3">Slug</th><th className="px-5 py-3">Productos</th><th className="px-5 py-3">Activa</th><th className="px-5 py-3"/></tr></thead><tbody className="divide-y divide-line">{categories.map(c=><tr key={c.id}><td className="px-5 py-4 font-bold">{c.name}</td><td className="px-5 py-4 text-muted">{c.slug}</td><td className="px-5 py-4">{c._count.products}</td><td className="px-5 py-4">{c.isActive?"Sí":"No"}</td><td className="px-5 py-4 text-right"><Link href={`/admin/categorias/${c.id}`} className="mr-3 text-xs font-bold text-green-700">Editar</Link><form className="inline" action={deleteCategory}><input type="hidden" name="id" value={c.id}/><button className="text-xs font-bold text-red-700">Eliminar</button></form></td></tr>)}</tbody></table></div></div>;
+}

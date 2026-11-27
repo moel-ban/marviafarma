@@ -1,0 +1,10 @@
+{
+  "name": "Meravia Farma",
+  "short_name": "Meravia",
+  "description": "Catálogo informativo de parafarmacia y salud sexual masculina.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f8f5",
+  "theme_color": "#0b2638",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,16 @@
+# Setup y despliegue
+
+## Local
+
+1. Copia `.env.example` a `.env` y define `DATABASE_URL` y `AUTH_SECRET`.
+2. Ejecuta `npm install`.
+3. Ejecuta `npm run setup` para iniciar PostgreSQL embebido, generar Prisma, aplicar el esquema y sembrar datos.
+4. Ejecuta `npm run dev`.
+
+Credenciales seed locales: `admin@meravia.local` / `Admin123!`. Cámbialas antes de desplegar.
+
+## Producción
+
+Usa PostgreSQL administrado, un secreto Auth.js aleatorio, almacenamiento S3/Cloudinary y un proveedor Resend configurado. El sistema deja emails en `EmailOutbox` cuando no existe `RESEND_API_KEY`; eso es deliberado y no representa envío externo activo.
+
+Ejecuta `npm run build` y `npm run start`. Configura HTTPS, backups, límites de subida, observabilidad y rotación de credenciales.

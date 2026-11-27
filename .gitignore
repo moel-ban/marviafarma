@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.pgdata/
+dev-local.log
+*.log
+.env
+.env.local
+.env.*.local
+playwright-report/
+test-results/
+coverage/
+.DS_Store
+Thumbs.db
