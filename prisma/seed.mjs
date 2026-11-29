@@ -61,8 +61,8 @@ const categories = [
     longDescription:
       "Selección de productos de parafarmacia de libre acceso. Esta categoría se utiliza para demostrar el flujo de compra completo con artículos no sujetos a prescripción.",
     position: 5,
-    showInNavigation: false,
-    showInCatalog: false,
+    showInNavigation: true,
+    showInCatalog: true,
     image: "/images/products/vitamina-c.svg",
     seoTitle: "Bienestar | Meravia Farma",
     seoDescription: "Productos de parafarmacia de libre acceso para el bienestar diario.",
