@@ -11,6 +11,6 @@ Define `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD` only in your local environme
 
 ## Producción
 
-Usa PostgreSQL administrado, un secreto Auth.js aleatorio, almacenamiento S3/Cloudinary y un proveedor Resend configurado. El sistema deja emails en `EmailOutbox` cuando no existe `RESEND_API_KEY`; eso es deliberado y no representa envío externo activo.
+Usa PostgreSQL administrado, un secreto Auth.js aleatorio, almacenamiento S3/Cloudinary y Hostinger SMTP. Configura `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASSWORD` y `EMAIL_FROM` en el proveedor de hosting. Los pedidos se guardan primero; después el email se entrega por SMTP y el resultado queda registrado en `EmailOutbox`.
 
 Ejecuta `npm run build` y `npm run start`. Configura HTTPS, backups, límites de subida, observabilidad y rotación de credenciales.
