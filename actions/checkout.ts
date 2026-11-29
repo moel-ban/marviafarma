@@ -16,6 +16,20 @@ function nextOrderNumber(year: number, sequence: number) {
   return `MFA-${year}-${String(sequence).padStart(4, "0")}`;
 }
 
+function escapeHtml(value: string) {
+  return value.replace(
+    /[&<>"']/g,
+    (character) =>
+      ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;",
+      })[character] ?? character,
+  );
+}
+
 export async function placeOrder(_prev: FormState, formData: FormData): Promise<FormState> {
   const parsed = checkoutSchema.safeParse({
     firstName: formData.get("firstName"),
@@ -271,6 +285,30 @@ export async function placeOrder(_prev: FormState, formData: FormData): Promise<
         templateKey: "admin-new-order",
         vars: {
           orderNumber: order.orderNumber,
+          customerName: escapeHtml(`${order.firstName} ${order.lastName}`),
+          customerEmail: escapeHtml(order.email),
+          customerPhone: escapeHtml(order.phone),
+          shippingAddress: [
+            order.shippingLine1,
+            order.shippingLine2,
+            `${order.shippingPostalCode} ${order.shippingCity}`,
+            order.shippingProvince,
+            order.shippingCountry,
+          ]
+            .filter((line): line is string => Boolean(line))
+            .map((line) => escapeHtml(line))
+            .join("<br>"),
+          notes: escapeHtml(order.notes || "Sin observaciones"),
+          paymentMethod: escapeHtml(paymentMethod.name),
+          itemsHtml: cart.items
+            .map((item) => {
+              const lineTotal = roundMoney(toNumber(item.variant.price) * item.quantity);
+              return `<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb">${escapeHtml(item.variant.product.name)}<br><small>${escapeHtml(item.variant.name)} · SKU: ${escapeHtml(item.variant.sku)}</small></td><td style="padding:8px;border-bottom:1px solid #e5e7eb;text-align:center">${item.quantity}</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;text-align:right">${lineTotal.toFixed(2)} €</td></tr>`;
+            })
+            .join(""),
+          subtotal: `${subtotal.toFixed(2)} €`,
+          shipping: `${shipping.price.toFixed(2)} €`,
+          discount: `${discountTotal.toFixed(2)} €`,
           total: `${total.toFixed(2)} €`,
         },
       });

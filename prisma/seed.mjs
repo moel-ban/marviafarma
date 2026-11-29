@@ -795,7 +795,7 @@ const emailTemplates = [
     key: "admin-new-order",
     name: "Nuevo pedido (equipo)",
     subject: "Nuevo pedido {{orderNumber}} · {{total}}",
-    html: "<h1>Nuevo pedido</h1><p>Se ha creado el pedido <strong>{{orderNumber}}</strong> por {{total}}.</p>",
+    html: "<div style=\"font-family:Arial,sans-serif;color:#102734;max-width:720px;margin:auto\"><h1 style=\"color:#071d2a\">Nuevo pedido {{orderNumber}}</h1><p>Pedido listo para preparar y entregar.</p><h2>Cliente</h2><p><strong>{{customerName}}</strong><br>Email: {{customerEmail}}<br>Teléfono: {{customerPhone}}</p><h2>Dirección de entrega</h2><p>{{shippingAddress}}</p><h2>Productos</h2><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th style=\"padding:8px;text-align:left;border-bottom:2px solid #071d2a\">Producto</th><th style=\"padding:8px;border-bottom:2px solid #071d2a\">Cantidad</th><th style=\"padding:8px;text-align:right;border-bottom:2px solid #071d2a\">Importe</th></tr></thead><tbody>{{itemsHtml}}</tbody></table><p style=\"text-align:right\">Subtotal: {{subtotal}}<br>Envío: {{shipping}}<br>Descuento: {{discount}}<br><strong>Total: {{total}}</strong></p><p><strong>Pago:</strong> {{paymentMethod}}<br><strong>Notas:</strong> {{notes}}</p></div>",
   },
 ];
 
