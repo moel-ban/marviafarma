@@ -41,7 +41,7 @@ export default function AccessibilityPage() {
       <h2>4. Contacto</h2>
       <p>
         Si encuentras una barrera de accesibilidad, escríbenos a{" "}
-        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a> indicando la página y el
+        <a href="mailto:saludonnet@saludonnet24.es">saludonnet@saludonnet24.es</a> indicando la página y el
         problema. Intentaremos ofrecer una alternativa y corregirlo.
       </p>
     </LegalPage>

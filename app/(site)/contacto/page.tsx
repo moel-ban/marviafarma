@@ -66,11 +66,11 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
                   laborables.
                 </p>
                 <a
-                  href="mailto:infosaludonnet@saludonnet24.es"
+                  href="mailto:saludonnet@saludonnet24.es"
                   className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-green-700"
                 >
                   <Mail className="size-3.5" aria-hidden />
-                  infosaludonnet@saludonnet24.es
+                  saludonnet@saludonnet24.es
                 </a>
               </div>
 

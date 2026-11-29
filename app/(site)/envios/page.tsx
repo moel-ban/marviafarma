@@ -124,7 +124,7 @@ export default async function ShippingPage() {
                 </p>
                 <p>
                   Si el paquete llega dañado, no lo aceptes sin comprobar el estado o indícalo al
-                  transportista. Después, escríbenos a infosaludonnet@saludonnet24.es con el número de pedido y
+                  transportista. Después, escríbenos a saludonnet@saludonnet24.es con el número de pedido y
                   fotografías para que podamos ayudarte.
                 </p>
                 <p>

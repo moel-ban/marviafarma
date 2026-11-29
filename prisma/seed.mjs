@@ -61,8 +61,8 @@ const categories = [
     longDescription:
       "Selección de productos de parafarmacia de libre acceso. Esta categoría se utiliza para demostrar el flujo de compra completo con artículos no sujetos a prescripción.",
     position: 5,
-    showInNavigation: true,
-    showInCatalog: true,
+    showInNavigation: false,
+    showInCatalog: false,
     image: "/images/products/vitamina-c.svg",
     seoTitle: "Bienestar | Saludonnet",
     seoDescription: "Productos de parafarmacia de libre acceso para el bienestar diario.",
@@ -72,7 +72,7 @@ const categories = [
 const standardVariants = (sku, label = "Unidades") => [
   { name: `10 ${label}`, sku: `${sku}-10`, price: "44.95", compareAtPrice: "64.00", units: 10, position: 0, stock: 60 },
   { name: `20 ${label}`, sku: `${sku}-20`, price: "59.95", compareAtPrice: "79.95", units: 20, position: 1, stock: 48, isDefault: true },
-  { name: `30 ${label}`, sku: `${sku}-30`, price: "89.95", compareAtPrice: "119.95", units: 30, position: 2, stock: 30 },
+  { name: `30 + 10 GRATIS`, sku: `${sku}-30`, price: "89.95", compareAtPrice: "119.95", units: 40, position: 2, stock: 30 },
 ];
 
 const products = [
@@ -378,97 +378,7 @@ const products = [
     seoTitle: "Super Kamagra: información y presentaciones | Saludonnet",
     seoDescription:
       "Super Kamagra combina sildenafilo y dapoxetina. Consulta composición, formatos y disponibilidad informativa.",
-  },
-  {
-    slug: "vitamina-c",
-    name: "Vitamina C 1000 mg",
-    category: "bienestar",
-    sku: "BIEN-VITC",
-    shortDescription:
-      "Producto de parafarmacia de libre acceso. Complemento alimenticio de vitamina C en comprimidos, con 60 unidades.",
-    description:
-      "Complemento alimenticio de vitamina C. Producto de demostración para el flujo de compra de artículos no sujetos a prescripción. No es un medicamento.",
-    ingredients: "Ácido ascórbico (vitamina C)",
-    concentration: "1000 mg",
-    format: "60 comprimidos",
-    manufacturer: "Saludonnet Demo",
-    image: "/images/products/vitamina-c.svg",
-    saleEnabled: true,
-    status: "ACTIVE",
-    variants: [
-      { name: "60 comprimidos", sku: "BIEN-VITC-60", price: "9.95", compareAtPrice: "12.95", units: 60, position: 0, stock: 100, isDefault: true },
-      { name: "120 comprimidos", sku: "BIEN-VITC-120", price: "16.95", compareAtPrice: "21.95", units: 120, position: 1, stock: 60 },
-    ],
-    attributes: [
-      ["Producto", "Vitamina C 1000 mg"],
-      ["Formato", "60 comprimidos"],
-      ["Uso", "Complemento alimenticio"],
-      ["Aviso", "No es un medicamento"],
-    ],
-    related: ["omega-3", "magnesio"],
-    seoTitle: "Vitamina C 1000 mg | Saludonnet",
-    seoDescription: "Complemento alimenticio de vitamina C en comprimidos. Producto de parafarmacia de libre acceso.",
-  },
-  {
-    slug: "omega-3",
-    name: "Omega 3 1000 mg",
-    category: "bienestar",
-    sku: "BIEN-OMEGA",
-    shortDescription:
-      "Producto de parafarmacia de libre acceso. Complemento alimenticio con EPA y DHA en cápsulas blandas, 60 unidades.",
-    description:
-      "Complemento alimenticio con EPA y DHA. Producto de demostración para el flujo de compra de artículos no sujetos a prescripción. No es un medicamento.",
-    ingredients: "Aceite de pescado (EPA + DHA)",
-    concentration: "1000 mg",
-    format: "60 cápsulas",
-    manufacturer: "Saludonnet Demo",
-    image: "/images/products/omega-3.svg",
-    saleEnabled: true,
-    status: "ACTIVE",
-    variants: [
-      { name: "60 cápsulas", sku: "BIEN-OMEGA-60", price: "14.95", compareAtPrice: "18.95", units: 60, position: 0, stock: 80, isDefault: true },
-      { name: "120 cápsulas", sku: "BIEN-OMEGA-120", price: "24.95", compareAtPrice: "31.95", units: 120, position: 1, stock: 45 },
-    ],
-    attributes: [
-      ["Producto", "Omega 3 1000 mg"],
-      ["Formato", "60 cápsulas"],
-      ["Uso", "Complemento alimenticio"],
-      ["Aviso", "No es un medicamento"],
-    ],
-    related: ["vitamina-c", "magnesio"],
-    seoTitle: "Omega 3 1000 mg | Saludonnet",
-    seoDescription: "Complemento alimenticio con EPA y DHA. Producto de parafarmacia de libre acceso.",
-  },
-  {
-    slug: "magnesio",
-    name: "Magnesio 375 mg",
-    category: "bienestar",
-    sku: "BIEN-MAG",
-    shortDescription:
-      "Producto de parafarmacia de libre acceso. Complemento alimenticio de citrato de magnesio en comprimidos, 90 unidades.",
-    description:
-      "Complemento alimenticio de citrato de magnesio. Producto de demostración para el flujo de compra de artículos no sujetos a prescripción. No es un medicamento.",
-    ingredients: "Citrato de magnesio",
-    concentration: "375 mg",
-    format: "90 comprimidos",
-    manufacturer: "Saludonnet Demo",
-    image: "/images/products/magnesio.svg",
-    saleEnabled: true,
-    status: "ACTIVE",
-    variants: [
-      { name: "90 comprimidos", sku: "BIEN-MAG-90", price: "12.95", compareAtPrice: "15.95", units: 90, position: 0, stock: 90, isDefault: true },
-      { name: "180 comprimidos", sku: "BIEN-MAG-180", price: "21.95", compareAtPrice: "27.95", units: 180, position: 1, stock: 50 },
-    ],
-    attributes: [
-      ["Producto", "Magnesio 375 mg"],
-      ["Formato", "90 comprimidos"],
-      ["Uso", "Complemento alimenticio"],
-      ["Aviso", "No es un medicamento"],
-    ],
-    related: ["vitamina-c", "omega-3"],
-    seoTitle: "Magnesio 375 mg | Saludonnet",
-    seoDescription: "Complemento alimenticio de citrato de magnesio. Producto de parafarmacia de libre acceso.",
-  },
+  }
 ];
 
 const longDescription = (name, ingredient, manufacturer, format) => `
@@ -758,12 +668,12 @@ const faqs = [
   ["¿Necesito cuenta para hacer un pedido?", "No. Los pedidos se realizan como invitado: solo necesitas nombre, teléfono, correo electrónico y dirección de entrega.", "pedidos"],
   ["¿Cuáles son los gastos de envío?", "Los gastos de envío se calculan según el destino y el método seleccionado. La configuración puede incluir envío gratuito a partir de un importe determinado. El importe se muestra antes de confirmar.", "envios"],
   ["¿Qué diferencia hay entre parafarmacia y farmacia?", "La farmacia dispensa medicamentos, incluidos los sujetos a prescripción, bajo la supervisión de un farmacéutico titulado. La parafarmacia comercializa productos de libre acceso.", "general"],
-  ["¿Cómo están protegidos mis datos personales?", "Los datos se tratan conforme al RGPD y la LOPDGDD. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a infosaludonnet@saludonnet24.es.", "privacidad"],
+  ["¿Cómo están protegidos mis datos personales?", "Los datos se tratan conforme al RGPD y la LOPDGDD. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a saludonnet@saludonnet24.es.", "privacidad"],
   ["¿Necesito crear una cuenta para comprar?", "No. Puedes completar el pedido como invitado. Solo necesitas introducir tu dirección de entrega y un teléfono de contacto para coordinar la entrega.", "pedidos"],
   ["¿Cuánto tarda el envío?", "El plazo orientativo es de 24 horas laborables en la Península, con posibles variaciones en islas y Ceuta y Melilla. Consulta la configuración de envíos vigente.", "envios"],
   ["¿Es seguro comprar en Saludonnet?", "La tienda utiliza conexión cifrada y aplica medidas de seguridad para proteger los datos. No se almacenan datos de tarjeta porque el método inicial es el pago contra reembolso.", "seguridad"],
   ["¿Qué tipo de productos venden?", "El catálogo incluye productos de parafarmacia de libre acceso. Los productos sujetos a prescripción se muestran únicamente con finalidad informativa y no se habilitan para la venta online.", "productos"],
-  ["¿Tienes una pregunta que no aparece aquí?", "Escríbenos a infosaludonnet@saludonnet24.es y te respondemos en un plazo de 24-48 h laborables. Incluye tu número de pedido si la consulta está relacionada con un pedido en curso.", "general"],
+  ["¿Tienes una pregunta que no aparece aquí?", "Escríbenos a saludonnet@saludonnet24.es y te respondemos en un plazo de 24-48 h laborables. Incluye tu número de pedido si la consulta está relacionada con un pedido en curso.", "general"],
 ];
 
 const emailTemplates = [
@@ -771,7 +681,7 @@ const emailTemplates = [
     key: "order-confirmation",
     name: "Confirmación de pedido",
     subject: "Pedido {{orderNumber}} confirmado · Saludonnet",
-    html: "<h1>Gracias por tu pedido, {{firstName}}</h1><p>Hemos recibido tu pedido <strong>{{orderNumber}}</strong> por un importe de {{total}}.</p><p>Te avisaremos cuando salga de nuestro almacén.</p>",
+    html: "<h1>Gracias por tu pedido, {{firstName}}</h1><p>Tu pedido <strong>{{orderNumber}}</strong> ha sido confirmado por un importe de {{total}}.</p><p>Nuestro equipo se pondrá en contacto contigo.</p>",
   },
   {
     key: "order-status-update",
@@ -1011,7 +921,7 @@ async function main() {
       "Descripción",
       "textarea",
     ],
-    "site.email": ["infosaludonnet@saludonnet24.es", "contact", "Email de contacto", "text"],
+    "site.email": ["saludonnet@saludonnet24.es", "contact", "Email de contacto", "text"],
     "site.phone": ["", "contact", "Teléfono", "text"],
     "site.address": ["España", "contact", "Dirección", "text"],
     "site.announcement": [
@@ -1053,7 +963,7 @@ async function main() {
     "seo.robots": ["index, follow", "seo", "Robots", "text"],
     "seo.canonical": ["http://localhost:3000", "seo", "URL canónica", "url"],
     "email.provider": ["outbox", "email", "Proveedor de email", "select"],
-    "email.from": ["Saludonnet <infosaludonnet@saludonnet24.es>", "email", "Remitente", "text"],
+    "email.from": ["Saludonnet <saludonnet@saludonnet24.es>", "email", "Remitente", "text"],
     "shipping.freeThreshold": ["0", "shipping", "Umbral de envío gratuito", "number"],
     "shipping.estimatedDelivery": ["24-48 h laborables", "shipping", "Plazo estimado", "text"],
     "shipping.returnsDays": ["14", "shipping", "Días de devolución", "number"],
@@ -1187,6 +1097,16 @@ async function main() {
     create: { userId: adminUser.id, roleId: superRole.id, status: "ACTIVE" },
   });
 
+  // Hide the discontinued wellness products while preserving historical order records.
+  await prisma.product.updateMany({
+    where: { slug: { in: ["vitamina-c", "omega-3", "magnesio"] } },
+    data: { status: "ARCHIVED", visibility: "HIDDEN", saleEnabled: false },
+  });
+  await prisma.category.updateMany({
+    where: { slug: "bienestar" },
+    data: { showInNavigation: false, showInCatalog: false },
+  });
+
   // Demo customers and orders (non-regulated products only)
   const demoCustomers = [
     ["lucia@example.com", "Lucía", "García", "+34 600 111 222", "Madrid"],
@@ -1204,12 +1124,12 @@ async function main() {
   const vitam = await prisma.product.findUnique({ where: { slug: "vitamina-c" }, include: { variants: true } });
   const omega = await prisma.product.findUnique({ where: { slug: "omega-3" }, include: { variants: true } });
   const mag = await prisma.product.findUnique({ where: { slug: "magnesio" }, include: { variants: true } });
-  const demoOrders = [
+  const demoOrders = vitam && omega && mag ? [
     { number: "MFA-2026-0001", status: "NEW", paymentStatus: "PENDING", shippingStatus: "PENDING", customer: 0, items: [[vitam, 0, 1]], total: "9.95" },
     { number: "MFA-2026-0002", status: "SHIPPED", paymentStatus: "PENDING", shippingStatus: "SHIPPED", customer: 1, items: [[omega, 0, 2]], total: "29.90" },
     { number: "MFA-2026-0003", status: "DELIVERED", paymentStatus: "PAID", shippingStatus: "DELIVERED", customer: 2, items: [[mag, 0, 1], [vitam, 0, 1]], total: "22.90" },
     { number: "MFA-2026-0004", status: "PROCESSING", paymentStatus: "PENDING", shippingStatus: "PREPARING", customer: 0, items: [[omega, 1, 1]], total: "24.95" },
-  ];
+  ] : [];
   for (const order of demoOrders) {
     const customer = customers[order.customer];
     const existing = await prisma.order.findUnique({ where: { orderNumber: order.number } });

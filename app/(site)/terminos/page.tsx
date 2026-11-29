@@ -17,7 +17,7 @@ export default function TermsPage() {
       <p>
         El sitio es un proyecto de demostración. Los datos identificativos completos del vendedor no
         están disponibles en este entorno. Para consultas, escribe a{" "}
-        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>.
+        <a href="mailto:saludonnet@saludonnet24.es">saludonnet@saludonnet24.es</a>.
       </p>
 
       <h2>2. Productos y disponibilidad</h2>

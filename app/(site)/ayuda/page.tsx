@@ -75,7 +75,7 @@ const helpFaqs = [
     category: "pedidos",
     question: "¿Puedo modificar o cancelar un pedido?",
     answer:
-      "Escríbenos lo antes posible a infosaludonnet@saludonnet24.es indicando el número de pedido. Si aún no ha salido del almacén, intentaremos modificarlo o cancelarlo. Una vez enviado, deberás seguir el proceso de devolución.",
+      "Escríbenos lo antes posible a saludonnet@saludonnet24.es indicando el número de pedido. Si aún no ha salido del almacén, intentaremos modificarlo o cancelarlo. Una vez enviado, deberás seguir el proceso de devolución.",
   },
   {
     category: "pedidos",
@@ -129,7 +129,7 @@ const helpFaqs = [
     category: "privacidad",
     question: "¿Cómo ejercito mis derechos de protección de datos?",
     answer:
-      "Puedes solicitar acceso, rectificación, supresión, oposición, limitación o portabilidad escribiendo a infosaludonnet@saludonnet24.es. Responderemos en el plazo previsto por el RGPD. Consulta la política de privacidad para más detalle.",
+      "Puedes solicitar acceso, rectificación, supresión, oposición, limitación o portabilidad escribiendo a saludonnet@saludonnet24.es. Responderemos en el plazo previsto por el RGPD. Consulta la política de privacidad para más detalle.",
   },
   {
     category: "productos",
@@ -179,8 +179,8 @@ export default async function HelpPage({ searchParams }: { searchParams: SearchP
             <p className="mt-4 text-sm leading-7 text-muted sm:text-base">
               Encuentra respuestas sobre pedidos, envíos, devoluciones y pago contra reembolso. Si no
               encuentras lo que buscas, escríbenos a{" "}
-              <a href="mailto:infosaludonnet@saludonnet24.es" className="font-bold text-green-700">
-                infosaludonnet@saludonnet24.es
+              <a href="mailto:saludonnet@saludonnet24.es" className="font-bold text-green-700">
+                saludonnet@saludonnet24.es
               </a>
               .
             </p>

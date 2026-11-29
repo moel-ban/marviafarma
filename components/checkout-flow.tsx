@@ -372,20 +372,7 @@ export function CheckoutFlow({
               ) : null}
             </div>
 
-            <div className="mt-5">
-              <label htmlFor="notes" className="field-label">
-                Notas para el pedido (opcional)
-              </label>
-              <textarea
-                id="notes"
-                name="notes"
-                rows={3}
-                placeholder="Horario de entrega, indicaciones o cualquier detalle que debamos saber."
-                className="field-input resize-y"
-              />
-            </div>
-
-            <div className="mt-5 space-y-3 rounded-2xl border border-line bg-canvas p-4">
+             <div className="mt-5 space-y-3 rounded-2xl border border-line bg-canvas p-4">
               <label className="flex items-start gap-2.5 text-xs leading-5 text-muted">
                 <input type="checkbox" name="acceptTerms" className="mt-0.5 size-4 accent-green-600" />
                 <span>

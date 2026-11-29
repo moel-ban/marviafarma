@@ -261,7 +261,7 @@ export function SiteHeader({
             </nav>
             <div className="mt-8 rounded-2xl bg-green-50 p-4 text-xs leading-5 text-green-700">
               <p className="font-bold">Atención al cliente</p>
-              <p className="mt-1">infosaludonnet@saludonnet24.es · Respondemos en 24-48 h laborables.</p>
+              <p className="mt-1">saludonnet@saludonnet24.es · Respondemos en 24-48 h laborables.</p>
             </div>
           </div>
         </div>

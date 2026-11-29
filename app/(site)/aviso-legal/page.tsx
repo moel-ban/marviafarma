@@ -22,7 +22,7 @@ export default function LegalNoticePage() {
       </p>
       <p>
         Para cualquier consulta relacionada con el sitio puedes escribir a{" "}
-        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>.
+        <a href="mailto:saludonnet@saludonnet24.es">saludonnet@saludonnet24.es</a>.
       </p>
 
       <h2>2. Objeto</h2>

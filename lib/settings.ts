@@ -8,7 +8,7 @@ export const defaultSettings: SettingsMap = {
   "site.tagline": "Tu parafarmacia. Productos e información en un solo lugar.",
   "site.description":
     "Catálogo informativo de parafarmacia y salud sexual masculina. Consulta composición, presentaciones, fabricante y disponibilidad.",
-  "site.email": "infosaludonnet@saludonnet24.es",
+  "site.email": "saludonnet@saludonnet24.es",
   "site.phone": "",
   "site.address": "España",
   "site.announcement": "Pago contra reembolso · Entrega en 24 h · Sin tarjeta bancaria",
@@ -30,7 +30,7 @@ export const defaultSettings: SettingsMap = {
   "seo.robots": "index, follow",
   "seo.canonical": "http://localhost:3000",
   "email.provider": "outbox",
-  "email.from": "Saludonnet <infosaludonnet@saludonnet24.es>",
+  "email.from": "Saludonnet <saludonnet@saludonnet24.es>",
   "shipping.freeThreshold": "0",
   "shipping.estimatedDelivery": "24-48 h laborables",
   "shipping.returnsDays": "14",

@@ -34,8 +34,8 @@ export default function OrderLookupPage() {
         <OrderLookupForm />
         <p className="mt-5 text-center text-xs leading-5 text-muted">
           ¿No encuentras tu número de pedido? Escríbenos a{" "}
-          <a href="mailto:infosaludonnet@saludonnet24.es" className="font-bold text-green-700">
-            infosaludonnet@saludonnet24.es
+          <a href="mailto:saludonnet@saludonnet24.es" className="font-bold text-green-700">
+            saludonnet@saludonnet24.es
           </a>
         </p>
       </div>

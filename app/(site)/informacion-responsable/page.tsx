@@ -55,7 +55,7 @@ export default function ResponsibleInfoPage() {
       <p>
         El sitio no solicita datos de tarjeta para el pago contra reembolso. Los pedidos se preparan de
         forma discreta. Si detectas cualquier uso fraudulento del nombre de Saludonnet, escríbenos a{" "}
-        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>.
+        <a href="mailto:saludonnet@saludonnet24.es">saludonnet@saludonnet24.es</a>.
       </p>
     </LegalPage>
   );

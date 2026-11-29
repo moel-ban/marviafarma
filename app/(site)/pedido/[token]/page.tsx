@@ -6,7 +6,6 @@ import {
   ArrowRight,
   Banknote,
   CheckCircle2,
-  Clock,
   MapPin,
   Package,
   Truck,
@@ -23,8 +22,6 @@ export const metadata: Metadata = {
 
 type Params = Promise<{ token: string }>;
 type SearchParams = Promise<{ nuevo?: string }>;
-
-const timeline = ["NEW", "CONFIRMED", "PROCESSING", "SHIPPED", "DELIVERED"];
 
 export default async function OrderPage({
   params,
@@ -48,7 +45,6 @@ export default async function OrderPage({
 
   if (!order) notFound();
 
-  const currentIndex = timeline.indexOf(order.status);
   const cancelled = order.status === "CANCELLED" || order.status === "REFUNDED";
 
   return (
@@ -89,40 +85,14 @@ export default async function OrderPage({
             {cancelled ? (
               <div className="mt-4 rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
                 Este pedido está {orderStatusLabel[order.status].toLowerCase()}. Escríbenos a
-                infosaludonnet@saludonnet24.es si necesitas más información.
+                saludonnet@saludonnet24.es si necesitas más información.
               </div>
             ) : (
-              <ol className="mt-5 grid gap-3 sm:grid-cols-5">
-                {timeline.map((status, index) => {
-                  const done = index <= currentIndex;
-                  return (
-                    <li key={status} className="relative">
-                      <div className="flex items-center gap-2 sm:flex-col sm:text-center">
-                        <span
-                          className={`grid size-8 shrink-0 place-items-center rounded-full text-xs font-bold ${
-                            done ? "bg-green-500 text-navy-950" : "bg-canvas text-muted"
-                          }`}
-                        >
-                          {done ? <CheckCircle2 className="size-4" aria-hidden /> : index + 1}
-                        </span>
-                        <span
-                          className={`text-[0.7rem] font-bold ${done ? "text-navy-950" : "text-muted"}`}
-                        >
-                          {orderStatusLabel[status]}
-                        </span>
-                      </div>
-                    </li>
-                  );
-                })}
-              </ol>
+              <div className="mt-4 rounded-xl bg-green-50 px-4 py-4 text-sm leading-6 text-green-700">
+                <p className="font-bold">Gracias por tu pedido.</p>
+                <p className="mt-1">Tu pedido ha sido confirmado. Nuestro equipo se pondrá en contacto contigo.</p>
+              </div>
             )}
-            <div className="mt-5 flex items-start gap-2.5 rounded-xl bg-canvas px-4 py-3 text-xs leading-6 text-muted">
-              <Clock className="mt-0.5 size-4 shrink-0 text-green-700" aria-hidden />
-              <p>
-                Entrega estimada: {order.shippingMethod?.estimatedDelivery ?? "24-48 h laborables"}.
-                Recibirás el pago contra reembolso en el momento de la entrega.
-              </p>
-            </div>
           </section>
 
           <section className="rounded-[1.6rem] border border-line bg-white p-5 shadow-sm sm:p-6">
@@ -247,7 +217,7 @@ export default async function OrderPage({
           <div className="mt-4 rounded-2xl bg-green-50 p-4 text-xs leading-6 text-green-700">
             <p className="font-bold">¿Necesitas modificar algo?</p>
             <p className="mt-1">
-              Escríbenos a infosaludonnet@saludonnet24.es indicando el número {order.orderNumber} lo antes
+              Escríbenos a saludonnet@saludonnet24.es indicando el número {order.orderNumber} lo antes
               posible. Si el pedido aún no ha salido, intentaremos ayudarte.
             </p>
           </div>

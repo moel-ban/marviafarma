@@ -119,10 +119,10 @@ export default function AboutPage() {
                 ¿Has detectado un error o quieres proponer una corrección?
               </p>
               <a
-                href="mailto:infosaludonnet@saludonnet24.es"
+                href="mailto:saludonnet@saludonnet24.es"
                 className="mt-3 inline-flex text-xs font-bold text-green-700 underline underline-offset-2"
               >
-                infosaludonnet@saludonnet24.es
+                saludonnet@saludonnet24.es
               </a>
             </div>
             <div className="rounded-2xl bg-green-50 p-6 text-green-700">

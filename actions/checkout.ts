@@ -328,7 +328,7 @@ export async function placeOrder(_prev: FormState, formData: FormData): Promise<
       return {
         ok: false,
         message:
-          "No hemos podido crear el pedido. Inténtalo de nuevo en unos instantes o escríbenos a infosaludonnet@saludonnet24.es.",
+          "No hemos podido crear el pedido. Inténtalo de nuevo en unos instantes o escríbenos a saludonnet@saludonnet24.es.",
       };
     }
   }
