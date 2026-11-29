@@ -11,6 +11,7 @@ const pg = new EmbeddedPostgres({
   password: "postgres",
   port,
   persistent: true,
+  initdbFlags: ["--encoding=UTF8", "--locale=C"],
   autoRehydrateSymlinks: true,
   onLog: (message) => {
     const text = String(message).trim();
@@ -27,15 +28,20 @@ if (!fs.existsSync(path.join(databaseDir, "PG_VERSION"))) {
 console.log(`[db] starting PostgreSQL on 127.0.0.1:${port}…`);
 await pg.start();
 
-try {
-  await pg.createDatabase("meravia");
-  console.log("[db] created database meravia");
-} catch (error) {
-  console.log("[db] database meravia already exists");
-}
-
 const client = pg.getPgClient();
 await client.connect();
+try {
+  await client.query(
+    "CREATE DATABASE meravia WITH TEMPLATE template0 ENCODING 'UTF8' LC_COLLATE 'C' LC_CTYPE 'C'",
+  );
+  console.log("[db] created UTF-8 database meravia");
+} catch (error) {
+  if (error?.code === "42P04") {
+    console.log("[db] database meravia already exists");
+  } else {
+    throw error;
+  }
+}
 await client.query("select 1");
 await client.end();
 
