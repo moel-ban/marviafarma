@@ -79,7 +79,7 @@ export async function sendContactMessage(_prev: FormState, formData: FormData): 
   });
 
   await queueTemplateEmail({
-    to: process.env.SEED_ADMIN_EMAIL || "infosaludonnet@saludonnet24.es",
+    to: process.env.SEED_ADMIN_EMAIL || "saludonnet@saludonnet24.es",
     templateKey: "contact-message",
     vars: { name },
     fallbackSubject: `Nuevo mensaje de ${name} · Saludonnet`,

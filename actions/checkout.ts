@@ -267,7 +267,7 @@ export async function placeOrder(_prev: FormState, formData: FormData): Promise<
       });
 
       await queueTemplateEmail({
-        to: process.env.SEED_ADMIN_EMAIL || "infosaludonnet@saludonnet24.es",
+        to: process.env.SEED_ADMIN_EMAIL || "saludonnet@saludonnet24.es",
         templateKey: "admin-new-order",
         vars: {
           orderNumber: order.orderNumber,

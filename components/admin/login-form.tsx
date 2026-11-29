@@ -29,7 +29,7 @@ export function LoginForm({ next }: { next: string }) {
             type="email"
             required
             autoComplete="username"
-            placeholder="infosaludonnet@saludonnet24.es"
+            placeholder="saludonnet@saludonnet24.es"
             className="field-input pl-10"
           />
         </div>

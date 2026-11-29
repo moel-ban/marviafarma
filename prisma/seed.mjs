@@ -1173,7 +1173,7 @@ async function main() {
   }
 
   const superRole = await prisma.role.findUnique({ where: { name: "SUPER_ADMIN" } });
-  const adminEmail = process.env.SEED_ADMIN_EMAIL || "infosaludonnet@saludonnet24.es";
+  const adminEmail = process.env.SEED_ADMIN_EMAIL || "saludonnet@saludonnet24.es";
   const adminPassword = process.env.SEED_ADMIN_PASSWORD || "Admin123!";
   const passwordHash = await bcrypt.hash(adminPassword, 12);
   const adminUser = await prisma.user.upsert({
