@@ -8,27 +8,27 @@ const eur = (value) => Number(value).toFixed(2);
 const categories = [
   {
     slug: "viagra-generico",
-    name: "Viagra GenÃ©rico",
+    name: "Viagra Genérico",
     description: "Productos con sildenafilo disponibles en diferentes concentraciones.",
     longDescription:
-      "El Viagra genÃ©rico reÃºne los productos cuyo principio activo es el sildenafilo. En este catÃ¡logo puedes consultar las presentaciones Cenforce disponibles â€”100 mg, 150 mg, 200 mg y Cenforce Dâ€” con informaciÃ³n sobre composiciÃ³n, formato y disponibilidad.",
+      "El Viagra genérico reúne los productos cuyo principio activo es el sildenafilo. En este catálogo puedes consultar las presentaciones Cenforce disponibles —100 mg, 150 mg, 200 mg y Cenforce D— con información sobre composición, formato y disponibilidad.",
     position: 1,
     image: "/images/products/cenforce-100-mg.webp",
-    seoTitle: "Viagra GenÃ©rico (Sildenafilo) en EspaÃ±a: precios y opciones | Meravia Farma",
+    seoTitle: "Viagra Genérico (Sildenafilo) en España: precios y opciones | Meravia Farma",
     seoDescription:
-      "Consulta las presentaciones Cenforce con sildenafilo 100, 150 y 200 mg, composiciÃ³n, formatos y disponibilidad informativa.",
+      "Consulta las presentaciones Cenforce con sildenafilo 100, 150 y 200 mg, composición, formatos y disponibilidad informativa.",
   },
   {
     slug: "cialis-generico",
-    name: "Cialis GenÃ©rico",
+    name: "Cialis Genérico",
     description: "Productos con tadalafilo disponibles en diferentes concentraciones.",
     longDescription:
-      "El Cialis genÃ©rico reÃºne los productos cuyo principio activo es el tadalafilo. Consulta las presentaciones Vidalista 20 mg, 40 mg, 60 mg y 80 mg, su fabricante, formato y disponibilidad.",
+      "El Cialis genérico reúne los productos cuyo principio activo es el tadalafilo. Consulta las presentaciones Vidalista 20 mg, 40 mg, 60 mg y 80 mg, su fabricante, formato y disponibilidad.",
     position: 2,
     image: "/images/products/vidalista-20-mg.webp",
-    seoTitle: "Cialis GenÃ©rico (Tadalafilo) en EspaÃ±a: precios y opciones | Meravia Farma",
+    seoTitle: "Cialis Genérico (Tadalafilo) en España: precios y opciones | Meravia Farma",
     seoDescription:
-      "Consulta las presentaciones Vidalista con tadalafilo 20, 40, 60 y 80 mg, composiciÃ³n, formatos y disponibilidad informativa.",
+      "Consulta las presentaciones Vidalista con tadalafilo 20, 40, 60 y 80 mg, composición, formatos y disponibilidad informativa.",
   },
   {
     slug: "kamagra",
@@ -38,28 +38,28 @@ const categories = [
       "Productos Kamagra disponibles en diferentes presentaciones, incluidos comprimidos y gel oral. Consulta principio activo, fabricante, formato y disponibilidad.",
     position: 3,
     image: "/images/products/kamagra-oral-jelly.webp",
-    seoTitle: "Kamagra: presentaciones y informaciÃ³n | Meravia Farma",
+    seoTitle: "Kamagra: presentaciones y información | Meravia Farma",
     seoDescription:
-      "Consulta las presentaciones Kamagra Oral Jelly y Super Kamagra, su composiciÃ³n, formato y disponibilidad informativa.",
+      "Consulta las presentaciones Kamagra Oral Jelly y Super Kamagra, su composición, formato y disponibilidad informativa.",
   },
   {
     slug: "dapoxetina",
     name: "DAPOXETINA",
     description: "Productos que incluyen dapoxetina entre sus principios activos.",
     longDescription:
-      "SelecciÃ³n de productos combinados que incluyen dapoxetina entre sus principios activos. Consulta la ficha de cada presentaciÃ³n para conocer su composiciÃ³n y disponibilidad.",
+      "Selección de productos combinados que incluyen dapoxetina entre sus principios activos. Consulta la ficha de cada presentación para conocer su composición y disponibilidad.",
     position: 4,
     image: "/images/products/super-kamagra.webp",
-    seoTitle: "Dapoxetina: productos y informaciÃ³n | Meravia Farma",
+    seoTitle: "Dapoxetina: productos y información | Meravia Farma",
     seoDescription:
-      "Consulta los productos que incluyen dapoxetina en su composiciÃ³n, con informaciÃ³n sobre formato y disponibilidad.",
+      "Consulta los productos que incluyen dapoxetina en su composición, con información sobre formato y disponibilidad.",
   },
   {
     slug: "bienestar",
     name: "Bienestar",
     description: "Productos de parafarmacia de libre acceso para el bienestar diario.",
     longDescription:
-      "SelecciÃ³n de productos de parafarmacia de libre acceso. Esta categorÃ­a se utiliza para demostrar el flujo de compra completo con artÃ­culos no sujetos a prescripciÃ³n.",
+      "Selección de productos de parafarmacia de libre acceso. Esta categoría se utiliza para demostrar el flujo de compra completo con artículos no sujetos a prescripción.",
     position: 5,
     showInNavigation: false,
     showInCatalog: false,
@@ -82,9 +82,9 @@ const products = [
     category: "viagra-generico",
     sku: "CEN-100",
     shortDescription:
-      "Cenforce 100 mg contiene sildenafilo 100 mg por comprimido. Es la concentraciÃ³n de referencia de la gama Cenforce, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
+      "Cenforce 100 mg contiene sildenafilo 100 mg por comprimido. Es la concentración de referencia de la gama Cenforce, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
     description:
-      "Cenforce 100 mg contiene sildenafilo 100 mg por comprimido. Es la concentraciÃ³n de referencia de la gama Cenforce, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
+      "Cenforce 100 mg contiene sildenafilo 100 mg por comprimido. Es la concentración de referencia de la gama Cenforce, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
     ingredients: "Sildenafilo 100 mg",
     concentration: "100 mg",
     format: "Comprimidos",
@@ -96,15 +96,15 @@ const products = [
     attributes: [
       ["Producto", "Cenforce 100 mg"],
       ["Principio activo", "Sildenafilo"],
-      ["ConcentraciÃ³n", "100 mg"],
+      ["Concentración", "100 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 + 10 GRATIS"],
+      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["cenforce-150-mg", "cenforce-200-mg", "cenforce-d"],
-    seoTitle: "Cenforce 100 mg: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce 100 mg: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Cenforce 100 mg con sildenafilo 100 mg. Consulta formatos, composiciÃ³n, fabricante y disponibilidad informativa.",
+      "Cenforce 100 mg con sildenafilo 100 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
   {
     slug: "cenforce-150-mg",
@@ -112,9 +112,9 @@ const products = [
     category: "viagra-generico",
     sku: "CEN-150",
     shortDescription:
-      "Cenforce 150 mg contiene sildenafilo 150 mg por comprimido, fabricado por Centurion Laboratories. ConcentraciÃ³n superior de la gama Cenforce, disponible en packs de 10, 20 y 30 unidades.",
+      "Cenforce 150 mg contiene sildenafilo 150 mg por comprimido, fabricado por Centurion Laboratories. Concentración superior de la gama Cenforce, disponible en packs de 10, 20 y 30 unidades.",
     description:
-      "Cenforce 150 mg contiene sildenafilo 150 mg por comprimido, fabricado por Centurion Laboratories. ConcentraciÃ³n superior de la gama Cenforce, disponible en packs de 10, 20 y 30 unidades.",
+      "Cenforce 150 mg contiene sildenafilo 150 mg por comprimido, fabricado por Centurion Laboratories. Concentración superior de la gama Cenforce, disponible en packs de 10, 20 y 30 unidades.",
     ingredients: "Sildenafilo 150 mg",
     concentration: "150 mg",
     format: "Comprimidos",
@@ -125,15 +125,15 @@ const products = [
     attributes: [
       ["Producto", "Cenforce 150 mg"],
       ["Principio activo", "Sildenafilo"],
-      ["ConcentraciÃ³n", "150 mg"],
+      ["Concentración", "150 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 + 10 GRATIS"],
+      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["cenforce-100-mg", "cenforce-200-mg", "cenforce-d"],
-    seoTitle: "Cenforce 150 mg: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce 150 mg: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Cenforce 150 mg con sildenafilo 150 mg. Consulta formatos, composiciÃ³n, fabricante y disponibilidad informativa.",
+      "Cenforce 150 mg con sildenafilo 150 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
   {
     slug: "cenforce-200-mg",
@@ -141,9 +141,9 @@ const products = [
     category: "viagra-generico",
     sku: "CEN-200",
     shortDescription:
-      "Cenforce 200 mg contiene sildenafilo 200 mg por comprimido, fabricado por Centurion Laboratories. Es la concentraciÃ³n mÃ¡s alta de sildenafilo disponible en la gama Cenforce.",
+      "Cenforce 200 mg contiene sildenafilo 200 mg por comprimido, fabricado por Centurion Laboratories. Es la concentración más alta de sildenafilo disponible en la gama Cenforce.",
     description:
-      "Cenforce 200 mg contiene sildenafilo 200 mg por comprimido, fabricado por Centurion Laboratories. Es la concentraciÃ³n mÃ¡s alta de sildenafilo disponible en la gama Cenforce.",
+      "Cenforce 200 mg contiene sildenafilo 200 mg por comprimido, fabricado por Centurion Laboratories. Es la concentración más alta de sildenafilo disponible en la gama Cenforce.",
     ingredients: "Sildenafilo 200 mg",
     concentration: "200 mg",
     format: "Comprimidos",
@@ -154,15 +154,15 @@ const products = [
     attributes: [
       ["Producto", "Cenforce 200 mg"],
       ["Principio activo", "Sildenafilo"],
-      ["ConcentraciÃ³n", "200 mg"],
+      ["Concentración", "200 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 uds"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["cenforce-100-mg", "cenforce-150-mg", "cenforce-d"],
-    seoTitle: "Cenforce 200 mg: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce 200 mg: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Cenforce 200 mg con sildenafilo 200 mg. Consulta formatos, composiciÃ³n, fabricante y disponibilidad informativa.",
+      "Cenforce 200 mg con sildenafilo 200 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
   {
     slug: "cenforce-d",
@@ -171,9 +171,9 @@ const products = [
     secondaryCategory: "dapoxetina",
     sku: "CEN-D",
     shortDescription:
-      "Cenforce D es una presentaciÃ³n combinada en comprimidos con sildenafilo 100 mg y dapoxetina 60 mg por unidad, fabricado por Centurion Laboratories.",
+      "Cenforce D es una presentación combinada en comprimidos con sildenafilo 100 mg y dapoxetina 60 mg por unidad, fabricado por Centurion Laboratories.",
     description:
-      "Cenforce D es una presentaciÃ³n combinada en comprimidos con sildenafilo 100 mg y dapoxetina 60 mg por unidad, fabricado por Centurion Laboratories.",
+      "Cenforce D es una presentación combinada en comprimidos con sildenafilo 100 mg y dapoxetina 60 mg por unidad, fabricado por Centurion Laboratories.",
     ingredients: "Sildenafilo 100 mg + Dapoxetina 60 mg",
     concentration: "100 mg + 60 mg",
     format: "Comprimidos",
@@ -184,15 +184,15 @@ const products = [
     attributes: [
       ["Producto", "Cenforce D"],
       ["Principio activo", "Sildenafilo + Dapoxetina"],
-      ["ConcentraciÃ³n", "100 mg + 60 mg"],
+      ["Concentración", "100 mg + 60 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 uds"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["cenforce-100-mg", "super-kamagra", "cenforce-150-mg"],
-    seoTitle: "Cenforce D: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce D: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Cenforce D combina sildenafilo 100 mg y dapoxetina 60 mg. Consulta composiciÃ³n, formatos y disponibilidad informativa.",
+      "Cenforce D combina sildenafilo 100 mg y dapoxetina 60 mg. Consulta composición, formatos y disponibilidad informativa.",
   },
   {
     slug: "vidalista-20-mg",
@@ -200,9 +200,9 @@ const products = [
     category: "cialis-generico",
     sku: "VID-20",
     shortDescription:
-      "Vidalista 20 mg contiene tadalafilo 20 mg por comprimido. Es la concentraciÃ³n de referencia de la gama Vidalista, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
+      "Vidalista 20 mg contiene tadalafilo 20 mg por comprimido. Es la concentración de referencia de la gama Vidalista, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
     description:
-      "Vidalista 20 mg contiene tadalafilo 20 mg por comprimido. Es la concentraciÃ³n de referencia de la gama Vidalista, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
+      "Vidalista 20 mg contiene tadalafilo 20 mg por comprimido. Es la concentración de referencia de la gama Vidalista, fabricada por Centurion Laboratories, disponible en packs de 10, 20 y 30 unidades.",
     ingredients: "Tadalafilo 20 mg",
     concentration: "20 mg",
     format: "Comprimidos",
@@ -214,15 +214,15 @@ const products = [
     attributes: [
       ["Producto", "Vidalista 20 mg"],
       ["Principio activo", "Tadalafilo"],
-      ["ConcentraciÃ³n", "20 mg"],
+      ["Concentración", "20 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 + 10 GRATIS"],
+      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["vidalista-40-mg", "vidalista-60-mg", "vidalista-80-mg"],
-    seoTitle: "Vidalista 20 mg: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 20 mg: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Vidalista 20 mg con tadalafilo 20 mg. Consulta formatos, composiciÃ³n, fabricante y disponibilidad informativa.",
+      "Vidalista 20 mg con tadalafilo 20 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
   {
     slug: "vidalista-40-mg",
@@ -230,9 +230,9 @@ const products = [
     category: "cialis-generico",
     sku: "VID-40",
     shortDescription:
-      "Vidalista 40 mg contiene tadalafilo 40 mg por comprimido, fabricado por Centurion Laboratories. ConcentraciÃ³n intermedia de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
+      "Vidalista 40 mg contiene tadalafilo 40 mg por comprimido, fabricado por Centurion Laboratories. Concentración intermedia de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
     description:
-      "Vidalista 40 mg contiene tadalafilo 40 mg por comprimido, fabricado por Centurion Laboratories. ConcentraciÃ³n intermedia de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
+      "Vidalista 40 mg contiene tadalafilo 40 mg por comprimido, fabricado por Centurion Laboratories. Concentración intermedia de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
     ingredients: "Tadalafilo 40 mg",
     concentration: "40 mg",
     format: "Comprimidos",
@@ -243,15 +243,15 @@ const products = [
     attributes: [
       ["Producto", "Vidalista 40 mg"],
       ["Principio activo", "Tadalafilo"],
-      ["ConcentraciÃ³n", "40 mg"],
+      ["Concentración", "40 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 uds"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-20-mg", "vidalista-60-mg", "vidalista-80-mg"],
-    seoTitle: "Vidalista 40 mg: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 40 mg: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Vidalista 40 mg con tadalafilo 40 mg. Consulta formatos, composiciÃ³n, fabricante y disponibilidad informativa.",
+      "Vidalista 40 mg con tadalafilo 40 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
   {
     slug: "vidalista-60-mg",
@@ -259,9 +259,9 @@ const products = [
     category: "cialis-generico",
     sku: "VID-60",
     shortDescription:
-      "Vidalista 60 mg contiene tadalafilo 60 mg por comprimido, fabricado por Centurion Laboratories. ConcentraciÃ³n avanzada de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
+      "Vidalista 60 mg contiene tadalafilo 60 mg por comprimido, fabricado por Centurion Laboratories. Concentración avanzada de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
     description:
-      "Vidalista 60 mg contiene tadalafilo 60 mg por comprimido, fabricado por Centurion Laboratories. ConcentraciÃ³n avanzada de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
+      "Vidalista 60 mg contiene tadalafilo 60 mg por comprimido, fabricado por Centurion Laboratories. Concentración avanzada de la gama Vidalista, disponible en packs de 10, 20 y 30 unidades.",
     ingredients: "Tadalafilo 60 mg",
     concentration: "60 mg",
     format: "Comprimidos",
@@ -272,15 +272,15 @@ const products = [
     attributes: [
       ["Producto", "Vidalista 60 mg"],
       ["Principio activo", "Tadalafilo"],
-      ["ConcentraciÃ³n", "60 mg"],
+      ["Concentración", "60 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 uds"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-20-mg", "vidalista-40-mg", "vidalista-80-mg"],
-    seoTitle: "Vidalista 60 mg: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 60 mg: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Vidalista 60 mg con tadalafilo 60 mg. Consulta formatos, composiciÃ³n, fabricante y disponibilidad informativa.",
+      "Vidalista 60 mg con tadalafilo 60 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
   {
     slug: "vidalista-80-mg",
@@ -288,9 +288,9 @@ const products = [
     category: "cialis-generico",
     sku: "VID-80",
     shortDescription:
-      "Vidalista 80 mg contiene tadalafilo 80 mg por comprimido, fabricado por Centurion Laboratories. Es la concentraciÃ³n mÃ¡s alta disponible en la gama Vidalista.",
+      "Vidalista 80 mg contiene tadalafilo 80 mg por comprimido, fabricado por Centurion Laboratories. Es la concentración más alta disponible en la gama Vidalista.",
     description:
-      "Vidalista 80 mg contiene tadalafilo 80 mg por comprimido, fabricado por Centurion Laboratories. Es la concentraciÃ³n mÃ¡s alta disponible en la gama Vidalista.",
+      "Vidalista 80 mg contiene tadalafilo 80 mg por comprimido, fabricado por Centurion Laboratories. Es la concentración más alta disponible en la gama Vidalista.",
     ingredients: "Tadalafilo 80 mg",
     concentration: "80 mg",
     format: "Comprimidos",
@@ -301,25 +301,25 @@ const products = [
     attributes: [
       ["Producto", "Vidalista 80 mg"],
       ["Principio activo", "Tadalafilo"],
-      ["ConcentraciÃ³n", "80 mg"],
+      ["Concentración", "80 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds Â· 20 uds Â· 30 uds"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-20-mg", "vidalista-40-mg", "vidalista-60-mg"],
-    seoTitle: "Vidalista 80 mg: informaciÃ³n, composiciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 80 mg: información, composición y presentaciones | Meravia Farma",
     seoDescription:
-      "Vidalista 80 mg con tadalafilo 80 mg. Consulta formatos, composiciÃ³n, fabricante y disponibilidad informativa.",
+      "Vidalista 80 mg con tadalafilo 80 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
   {
     slug: "kamagra-oral-jelly",
-    name: "Kamagra Oral Jelly â€“ 7 sobres",
+    name: "Kamagra Oral Jelly – 7 sobres",
     category: "kamagra",
     sku: "KAM-OJ",
     shortDescription:
-      "Kamagra Oral Jelly es una presentaciÃ³n de sildenafilo 100 mg en formato de gel oral, distribuida en sobres individuales de dosis Ãºnica. A diferencia de los comprimidos de la misma gama, la presentaciÃ³n es en gel, fabricada por Ajanta Pharma.",
+      "Kamagra Oral Jelly es una presentación de sildenafilo 100 mg en formato de gel oral, distribuida en sobres individuales de dosis única. A diferencia de los comprimidos de la misma gama, la presentación es en gel, fabricada por Ajanta Pharma.",
     description:
-      "Kamagra Oral Jelly es una presentaciÃ³n de sildenafilo 100 mg en formato de gel oral, distribuida en sobres individuales de dosis Ãºnica. A diferencia de los comprimidos de la misma gama, la presentaciÃ³n es en gel, fabricada por Ajanta Pharma.",
+      "Kamagra Oral Jelly es una presentación de sildenafilo 100 mg en formato de gel oral, distribuida en sobres individuales de dosis única. A diferencia de los comprimidos de la misma gama, la presentación es en gel, fabricada por Ajanta Pharma.",
     ingredients: "Sildenafilo 100 mg",
     concentration: "100 mg",
     format: "7 sobres de gel oral",
@@ -335,15 +335,15 @@ const products = [
     attributes: [
       ["Producto", "Kamagra Oral Jelly"],
       ["Principio activo", "Sildenafilo"],
-      ["ConcentraciÃ³n", "100 mg"],
+      ["Concentración", "100 mg"],
       ["Fabricante", "Ajanta Pharma"],
       ["Formato", "Gel oral"],
-      ["Presentaciones", "7 Â· 14 Â· 21 + 7 sobres"],
+      ["Presentaciones", "7 · 14 · 21 + 7 sobres"],
     ],
     related: ["super-kamagra", "cenforce-100-mg", "cenforce-150-mg"],
-    seoTitle: "Kamagra Oral Jelly: informaciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Kamagra Oral Jelly: información y presentaciones | Meravia Farma",
     seoDescription:
-      "Kamagra Oral Jelly con sildenafilo 100 mg en sobres de gel oral. Consulta composiciÃ³n, formatos y disponibilidad informativa.",
+      "Kamagra Oral Jelly con sildenafilo 100 mg en sobres de gel oral. Consulta composición, formatos y disponibilidad informativa.",
   },
   {
     slug: "super-kamagra",
@@ -352,9 +352,9 @@ const products = [
     secondaryCategory: "dapoxetina",
     sku: "SUP-KAM",
     shortDescription:
-      "Super Kamagra es una presentaciÃ³n combinada de sildenafilo y dapoxetina en comprimidos, fabricada por Ajanta Pharma.",
+      "Super Kamagra es una presentación combinada de sildenafilo y dapoxetina en comprimidos, fabricada por Ajanta Pharma.",
     description:
-      "Super Kamagra es una presentaciÃ³n combinada de sildenafilo y dapoxetina en comprimidos, fabricada por Ajanta Pharma.",
+      "Super Kamagra es una presentación combinada de sildenafilo y dapoxetina en comprimidos, fabricada por Ajanta Pharma.",
     ingredients: "Sildenafilo + Dapoxetina",
     concentration: "100 mg + 60 mg",
     format: "Comprimidos",
@@ -369,15 +369,15 @@ const products = [
     attributes: [
       ["Producto", "Super Kamagra"],
       ["Principio activo", "Sildenafilo + Dapoxetina"],
-      ["ConcentraciÃ³n", "100 mg + 60 mg"],
+      ["Concentración", "100 mg + 60 mg"],
       ["Fabricante", "Ajanta Pharma"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "4 Â· 8 Â· 12 uds"],
+      ["Presentaciones", "4 · 8 · 12 uds"],
     ],
     related: ["kamagra-oral-jelly", "cenforce-d", "cenforce-100-mg"],
-    seoTitle: "Super Kamagra: informaciÃ³n y presentaciones | Meravia Farma",
+    seoTitle: "Super Kamagra: información y presentaciones | Meravia Farma",
     seoDescription:
-      "Super Kamagra combina sildenafilo y dapoxetina. Consulta composiciÃ³n, formatos y disponibilidad informativa.",
+      "Super Kamagra combina sildenafilo y dapoxetina. Consulta composición, formatos y disponibilidad informativa.",
   },
   {
     slug: "vitamina-c",
@@ -387,7 +387,7 @@ const products = [
     shortDescription:
       "Producto de parafarmacia de libre acceso. Complemento alimenticio de vitamina C en comprimidos, con 60 unidades.",
     description:
-      "Complemento alimenticio de vitamina C. Producto de demostraciÃ³n para el flujo de compra de artÃ­culos no sujetos a prescripciÃ³n. No es un medicamento.",
+      "Complemento alimenticio de vitamina C. Producto de demostración para el flujo de compra de artículos no sujetos a prescripción. No es un medicamento.",
     ingredients: "Ácido ascórbico (vitamina C)",
     concentration: "1000 mg",
     format: "60 comprimidos",
@@ -415,23 +415,23 @@ const products = [
     category: "bienestar",
     sku: "BIEN-OMEGA",
     shortDescription:
-      "Producto de parafarmacia de libre acceso. Complemento alimenticio con EPA y DHA en cÃ¡psulas blandas, 60 unidades.",
+      "Producto de parafarmacia de libre acceso. Complemento alimenticio con EPA y DHA en cápsulas blandas, 60 unidades.",
     description:
-      "Complemento alimenticio con EPA y DHA. Producto de demostraciÃ³n para el flujo de compra de artÃ­culos no sujetos a prescripciÃ³n. No es un medicamento.",
+      "Complemento alimenticio con EPA y DHA. Producto de demostración para el flujo de compra de artículos no sujetos a prescripción. No es un medicamento.",
     ingredients: "Aceite de pescado (EPA + DHA)",
     concentration: "1000 mg",
-    format: "60 cÃ¡psulas",
+    format: "60 cápsulas",
     manufacturer: "Meravia Farma Demo",
     image: "/images/products/omega-3.svg",
     saleEnabled: true,
     status: "ACTIVE",
     variants: [
-      { name: "60 cÃ¡psulas", sku: "BIEN-OMEGA-60", price: "14.95", compareAtPrice: "18.95", units: 60, position: 0, stock: 80, isDefault: true },
-      { name: "120 cÃ¡psulas", sku: "BIEN-OMEGA-120", price: "24.95", compareAtPrice: "31.95", units: 120, position: 1, stock: 45 },
+      { name: "60 cápsulas", sku: "BIEN-OMEGA-60", price: "14.95", compareAtPrice: "18.95", units: 60, position: 0, stock: 80, isDefault: true },
+      { name: "120 cápsulas", sku: "BIEN-OMEGA-120", price: "24.95", compareAtPrice: "31.95", units: 120, position: 1, stock: 45 },
     ],
     attributes: [
       ["Producto", "Omega 3 1000 mg"],
-      ["Formato", "60 cÃ¡psulas"],
+      ["Formato", "60 cápsulas"],
       ["Uso", "Complemento alimenticio"],
       ["Aviso", "No es un medicamento"],
     ],
@@ -447,7 +447,7 @@ const products = [
     shortDescription:
       "Producto de parafarmacia de libre acceso. Complemento alimenticio de citrato de magnesio en comprimidos, 90 unidades.",
     description:
-      "Complemento alimenticio de citrato de magnesio. Producto de demostraciÃ³n para el flujo de compra de artÃ­culos no sujetos a prescripciÃ³n. No es un medicamento.",
+      "Complemento alimenticio de citrato de magnesio. Producto de demostración para el flujo de compra de artículos no sujetos a prescripción. No es un medicamento.",
     ingredients: "Citrato de magnesio",
     concentration: "375 mg",
     format: "90 comprimidos",
@@ -472,13 +472,13 @@ const products = [
 ];
 
 const longDescription = (name, ingredient, manufacturer, format) => `
-<h2>Â¿QuÃ© es ${name}?</h2>
-<p>${name} es una presentaciÃ³n que contiene ${ingredient} y se comercializa en formato de ${format.toLowerCase()}. La informaciÃ³n de esta ficha es de carÃ¡cter informativo y no sustituye la valoraciÃ³n de un profesional sanitario.</p>
-<p>El fabricante indicado en el catÃ¡logo es ${manufacturer}. Antes de utilizar cualquier producto, comprueba la composiciÃ³n, las advertencias y las condiciones de dispensaciÃ³n aplicables.</p>
-<h2>InformaciÃ³n de seguridad</h2>
-<p>No utilices este producto si tienes alergia a alguno de sus componentes. Consulta con un mÃ©dico o farmacÃ©utico si estÃ¡s embarazada, en periodo de lactancia, tomas otros medicamentos o tienes alguna condiciÃ³n de salud.</p>
+<h2>¿Qué es ${name}?</h2>
+<p>${name} es una presentación que contiene ${ingredient} y se comercializa en formato de ${format.toLowerCase()}. La información de esta ficha es de carácter informativo y no sustituye la valoración de un profesional sanitario.</p>
+<p>El fabricante indicado en el catálogo es ${manufacturer}. Antes de utilizar cualquier producto, comprueba la composición, las advertencias y las condiciones de dispensación aplicables.</p>
+<h2>Información de seguridad</h2>
+<p>No utilices este producto si tienes alergia a alguno de sus componentes. Consulta con un médico o farmacéutico si estás embarazada, en periodo de lactancia, tomas otros medicamentos o tienes alguna condición de salud.</p>
 <h2>Uso responsable</h2>
-<p>Los medicamentos sujetos a prescripciÃ³n no deben adquirirse por internet sin la intervenciÃ³n de un profesional sanitario. Meravia Farma mantiene este catÃ¡logo con finalidad informativa y no habilita la venta de productos sujetos a prescripciÃ³n.</p>
+<p>Los medicamentos sujetos a prescripción no deben adquirirse por internet sin la intervención de un profesional sanitario. Meravia Farma mantiene este catálogo con finalidad informativa y no habilita la venta de productos sujetos a prescripción.</p>
 `;
 
 const blogCategories = [
@@ -489,7 +489,7 @@ const blogCategories = [
   ["comparativas", "Comparativas", 5],
   ["kamagra", "Kamagra", 6],
   ["dapoxetina", "Dapoxetina", 7],
-  ["guias-de-productos", "GuÃ­as de productos", 8],
+  ["guias-de-productos", "Guías de productos", 8],
   ["tratamientos", "Tratamientos", 9],
   ["bienestar", "Bienestar", 10],
   ["hormonas", "Hormonas", 11],
@@ -498,57 +498,57 @@ const blogCategories = [
 const blogSeed = [
   {
     slug: "disfuncion-erectil",
-    title: "DisfunciÃ³n erÃ©ctil: causas, evaluaciÃ³n y opciones de tratamiento",
+    title: "Disfunción eréctil: causas, evaluación y opciones de tratamiento",
     cat: "salud-sexual-masculina",
     excerpt:
-      "Una guÃ­a informativa sobre las causas de la disfunciÃ³n erÃ©ctil, cÃ³mo se evalÃºa y quÃ© opciones existen para consultar con un profesional sanitario.",
+      "Una guía informativa sobre las causas de la disfunción eréctil, cómo se evalúa y qué opciones existen para consultar con un profesional sanitario.",
     reading: 22,
     featured: true,
     sections: [
-      ["QuÃ© es la disfunciÃ³n erÃ©ctil", "La disfunciÃ³n erÃ©ctil es la dificultad persistente para conseguir o mantener una erecciÃ³n suficiente para una actividad sexual satisfactoria. No se trata de un episodio aislado: para hablar de disfunciÃ³n erÃ©ctil se valora la persistencia y el impacto en la vida sexual."],
-      ["Causas frecuentes", "Puede tener causas vasculares, neurolÃ³gicas, hormonales, psicolÃ³gicas o relacionadas con medicamentos y hÃ¡bitos. El estrÃ©s, el tabaquismo, el sedentarismo, el consumo de alcohol y determinadas enfermedades crÃ³nicas son factores que conviene revisar con un profesional."],
-      ["CÃ³mo se evalÃºa", "La evaluaciÃ³n suele incluir una historia clÃ­nica, revisiÃ³n de medicamentos y factores de riesgo, exploraciÃ³n cuando procede y, en algunos casos, pruebas complementarias. La valoraciÃ³n individual es imprescindible."],
-      ["Opciones de tratamiento", "Las opciones dependen de la causa y del contexto clÃ­nico. Pueden incluir cambios en el estilo de vida, tratamiento psicolÃ³gico, medicamentos sujetos a prescripciÃ³n u otras medidas indicadas por un profesional sanitario."],
-      ["CuÃ¡ndo consultar", "Consulta si el problema persiste, aparece de forma repentina, se acompaÃ±a de dolor, cambios en la micciÃ³n o sÃ­ntomas cardiovasculares, o si afecta de forma significativa a tu bienestar."],
+      ["Qué es la disfunción eréctil", "La disfunción eréctil es la dificultad persistente para conseguir o mantener una erección suficiente para una actividad sexual satisfactoria. No se trata de un episodio aislado: para hablar de disfunción eréctil se valora la persistencia y el impacto en la vida sexual."],
+      ["Causas frecuentes", "Puede tener causas vasculares, neurológicas, hormonales, psicológicas o relacionadas con medicamentos y hábitos. El estrés, el tabaquismo, el sedentarismo, el consumo de alcohol y determinadas enfermedades crónicas son factores que conviene revisar con un profesional."],
+      ["Cómo se evalúa", "La evaluación suele incluir una historia clínica, revisión de medicamentos y factores de riesgo, exploración cuando procede y, en algunos casos, pruebas complementarias. La valoración individual es imprescindible."],
+      ["Opciones de tratamiento", "Las opciones dependen de la causa y del contexto clínico. Pueden incluir cambios en el estilo de vida, tratamiento psicológico, medicamentos sujetos a prescripción u otras medidas indicadas por un profesional sanitario."],
+      ["Cuándo consultar", "Consulta si el problema persiste, aparece de forma repentina, se acompaña de dolor, cambios en la micción o síntomas cardiovasculares, o si afecta de forma significativa a tu bienestar."],
     ],
   },
   {
     slug: "que-es-sildenafilo",
-    title: "Sildenafilo: quÃ© es, cÃ³mo funciona y quÃ© debes saber",
+    title: "Sildenafilo: qué es, cómo funciona y qué debes saber",
     cat: "sildenafilo",
     excerpt:
-      "GuÃ­a informativa sobre el sildenafilo: mecanismo de acciÃ³n, presentaciones, precauciones y preguntas frecuentes.",
+      "Guía informativa sobre el sildenafilo: mecanismo de acción, presentaciones, precauciones y preguntas frecuentes.",
     reading: 13,
     sections: [
-      ["QuÃ© es", "El sildenafilo es un principio activo perteneciente al grupo de los inhibidores de la PDE5. Se utiliza en determinados tratamientos para la disfunciÃ³n erÃ©ctil bajo indicaciÃ³n y supervisiÃ³n de un profesional sanitario."],
-      ["CÃ³mo funciona", "ActÃºa favoreciendo la relajaciÃ³n del mÃºsculo liso vascular y el flujo sanguÃ­neo en el tejido erÃ©ctil cuando existe estimulaciÃ³n sexual. No provoca una erecciÃ³n de forma automÃ¡tica."],
-      ["Precauciones", "No debe combinarse con nitratos ni con determinados medicamentos para la presiÃ³n arterial. Es importante revisar interacciones y contraindicaciones con un mÃ©dico o farmacÃ©utico."],
-      ["QuÃ© debes saber", "La dosis, la pauta y la idoneidad dependen de cada persona. No uses este principio activo sin una valoraciÃ³n profesional ni lo compartas con otras personas."],
+      ["Qué es", "El sildenafilo es un principio activo perteneciente al grupo de los inhibidores de la PDE5. Se utiliza en determinados tratamientos para la disfunción eréctil bajo indicación y supervisión de un profesional sanitario."],
+      ["Cómo funciona", "Actúa favoreciendo la relajación del músculo liso vascular y el flujo sanguíneo en el tejido eréctil cuando existe estimulación sexual. No provoca una erección de forma automática."],
+      ["Precauciones", "No debe combinarse con nitratos ni con determinados medicamentos para la presión arterial. Es importante revisar interacciones y contraindicaciones con un médico o farmacéutico."],
+      ["Qué debes saber", "La dosis, la pauta y la idoneidad dependen de cada persona. No uses este principio activo sin una valoración profesional ni lo compartas con otras personas."],
     ],
   },
   {
     slug: "que-es-viagra",
-    title: "Viagra: quÃ© es, para quÃ© sirve y opciones disponibles",
+    title: "Viagra: qué es, para qué sirve y opciones disponibles",
     cat: "viagra",
     excerpt:
-      "QuÃ© es Viagra, cuÃ¡l es su principio activo y quÃ© diferencia existe entre la marca y las presentaciones genÃ©ricas.",
+      "Qué es Viagra, cuál es su principio activo y qué diferencia existe entre la marca y las presentaciones genéricas.",
     reading: 7,
     sections: [
-      ["Viagra y sildenafilo", "Viagra es una marca comercial cuyo principio activo es el sildenafilo. Las presentaciones genÃ©ricas contienen el mismo principio activo, aunque pueden variar el fabricante, el envase y la informaciÃ³n disponible."],
-      ["Para quÃ© se utiliza", "Se utiliza en el tratamiento de la disfunciÃ³n erÃ©ctil bajo indicaciÃ³n mÃ©dica. No es un producto de uso recreativo ni debe utilizarse sin valoraciÃ³n profesional."],
-      ["QuÃ© comparar", "Antes de valorar una opciÃ³n, revisa composiciÃ³n, concentraciÃ³n, fabricante, formato y condiciones de dispensaciÃ³n. La informaciÃ³n del catÃ¡logo no sustituye una consulta sanitaria."],
+      ["Viagra y sildenafilo", "Viagra es una marca comercial cuyo principio activo es el sildenafilo. Las presentaciones genéricas contienen el mismo principio activo, aunque pueden variar el fabricante, el envase y la información disponible."],
+      ["Para qué se utiliza", "Se utiliza en el tratamiento de la disfunción eréctil bajo indicación médica. No es un producto de uso recreativo ni debe utilizarse sin valoración profesional."],
+      ["Qué comparar", "Antes de valorar una opción, revisa composición, concentración, fabricante, formato y condiciones de dispensación. La información del catálogo no sustituye una consulta sanitaria."],
     ],
   },
   {
     slug: "tadalafilo",
-    title: "Tadalafilo: quÃ© es, cÃ³mo funciona y quÃ© debes saber",
+    title: "Tadalafilo: qué es, cómo funciona y qué debes saber",
     cat: "tadalafilo",
     excerpt:
-      "InformaciÃ³n sobre el tadalafilo, su mecanismo de acciÃ³n, duraciÃ³n orientativa y precauciones principales.",
+      "Información sobre el tadalafilo, su mecanismo de acción, duración orientativa y precauciones principales.",
     reading: 12,
     sections: [
-      ["QuÃ© es", "El tadalafilo es un inhibidor de la PDE5 utilizado en determinados tratamientos de disfunciÃ³n erÃ©ctil. Su uso requiere valoraciÃ³n mÃ©dica."],
-      ["CÃ³mo funciona", "Favorece el flujo sanguÃ­neo en el tejido erÃ©ctil en presencia de estimulaciÃ³n sexual. La respuesta varÃ­a entre personas."],
+      ["Qué es", "El tadalafilo es un inhibidor de la PDE5 utilizado en determinados tratamientos de disfunción eréctil. Su uso requiere valoración médica."],
+      ["Cómo funciona", "Favorece el flujo sanguíneo en el tejido eréctil en presencia de estimulación sexual. La respuesta varía entre personas."],
       ["Precauciones", "No debe combinarse con nitratos. Revisa con un profesional las interacciones, contraindicaciones y efectos adversos."],
     ],
   },
@@ -557,12 +557,12 @@ const blogSeed = [
     title: "Sildenafilo vs tadalafilo: diferencias y similitudes",
     cat: "comparativas",
     excerpt:
-      "Comparativa informativa entre sildenafilo y tadalafilo: mecanismo, duraciÃ³n orientativa y factores a valorar.",
+      "Comparativa informativa entre sildenafilo y tadalafilo: mecanismo, duración orientativa y factores a valorar.",
     reading: 11,
     sections: [
-      ["Similitudes", "Ambos son inhibidores de la PDE5 y actÃºan sobre la respuesta vascular durante la estimulaciÃ³n sexual. Ninguno sustituye la valoraciÃ³n clÃ­nica."],
-      ["Diferencias orientativas", "Pueden diferir en el inicio de acciÃ³n, la duraciÃ³n orientativa y las presentaciones disponibles. Estas diferencias no implican que uno sea mejor que otro de forma universal."],
-      ["QuÃ© valorar", "La elecciÃ³n corresponde a un profesional sanitario, que valora el perfil clÃ­nico, los medicamentos concurrentes y las preferencias de la persona."],
+      ["Similitudes", "Ambos son inhibidores de la PDE5 y actúan sobre la respuesta vascular durante la estimulación sexual. Ninguno sustituye la valoración clínica."],
+      ["Diferencias orientativas", "Pueden diferir en el inicio de acción, la duración orientativa y las presentaciones disponibles. Estas diferencias no implican que uno sea mejor que otro de forma universal."],
+      ["Qué valorar", "La elección corresponde a un profesional sanitario, que valora el perfil clínico, los medicamentos concurrentes y las preferencias de la persona."],
     ],
   },
   {
@@ -573,48 +573,48 @@ const blogSeed = [
       "Diferencias entre Cialis (tadalafilo) y Viagra (sildenafilo), dos marcas con principios activos distintos.",
     reading: 10,
     sections: [
-      ["Marcas y principios activos", "Cialis contiene tadalafilo y Viagra contiene sildenafilo. Son principios activos diferentes, aunque pertenecen a la misma familia farmacolÃ³gica."],
-      ["DuraciÃ³n e inicio", "La duraciÃ³n y el tiempo hasta el inicio del efecto pueden variar. La respuesta individual depende de mÃºltiples factores."],
-      ["DecisiÃ³n clÃ­nica", "No elijas un tratamiento por comparaciones aisladas. Consulta con un profesional sanitario para valorar la opciÃ³n adecuada."],
+      ["Marcas y principios activos", "Cialis contiene tadalafilo y Viagra contiene sildenafilo. Son principios activos diferentes, aunque pertenecen a la misma familia farmacológica."],
+      ["Duración e inicio", "La duración y el tiempo hasta el inicio del efecto pueden variar. La respuesta individual depende de múltiples factores."],
+      ["Decisión clínica", "No elijas un tratamiento por comparaciones aisladas. Consulta con un profesional sanitario para valorar la opción adecuada."],
     ],
   },
   {
     slug: "kamagra-guia",
-    title: "Kamagra: quÃ© es y quÃ© conviene comprobar antes de confiar en un producto",
+    title: "Kamagra: qué es y qué conviene comprobar antes de confiar en un producto",
     cat: "kamagra",
     excerpt:
-      "GuÃ­a para entender quÃ© es Kamagra, quÃ© presentaciones existen y quÃ© comprobaciones de seguridad conviene hacer.",
+      "Guía para entender qué es Kamagra, qué presentaciones existen y qué comprobaciones de seguridad conviene hacer.",
     reading: 18,
     sections: [
-      ["QuÃ© es Kamagra", "Kamagra es una denominaciÃ³n comercial asociada a presentaciones con sildenafilo. La informaciÃ³n disponible varÃ­a segÃºn el fabricante y el canal."],
-      ["Comprobaciones", "Antes de considerar cualquier producto, comprueba el principio activo, la concentraciÃ³n, el fabricante, el lote y la informaciÃ³n de seguridad. DesconfÃ­a de envases sin trazabilidad."],
-      ["DispensaciÃ³n", "Los medicamentos sujetos a prescripciÃ³n deben dispensarse conforme a la normativa aplicable. La compra por internet de estos productos puede ser ilegal y entraÃ±ar riesgos."],
+      ["Qué es Kamagra", "Kamagra es una denominación comercial asociada a presentaciones con sildenafilo. La información disponible varía según el fabricante y el canal."],
+      ["Comprobaciones", "Antes de considerar cualquier producto, comprueba el principio activo, la concentración, el fabricante, el lote y la información de seguridad. Desconfía de envases sin trazabilidad."],
+      ["Dispensación", "Los medicamentos sujetos a prescripción deben dispensarse conforme a la normativa aplicable. La compra por internet de estos productos puede ser ilegal y entrañar riesgos."],
     ],
   },
   {
     slug: "que-es-dapoxetina",
-    title: "Dapoxetina: quÃ© es y su relaciÃ³n con la eyaculaciÃ³n precoz",
+    title: "Dapoxetina: qué es y su relación con la eyaculación precoz",
     cat: "dapoxetina",
     excerpt:
-      "InformaciÃ³n sobre la dapoxetina, su uso en eyaculaciÃ³n precoz y las precauciones que deben valorarse.",
+      "Información sobre la dapoxetina, su uso en eyaculación precoz y las precauciones que deben valorarse.",
     reading: 20,
     sections: [
-      ["QuÃ© es", "La dapoxetina es un principio activo utilizado en determinados tratamientos de eyaculaciÃ³n precoz bajo indicaciÃ³n mÃ©dica."],
-      ["CÃ³mo se valora", "La eyaculaciÃ³n precoz tiene un componente multifactorial. La evaluaciÃ³n profesional permite descartar causas mÃ©dicas y valorar opciones adecuadas."],
+      ["Qué es", "La dapoxetina es un principio activo utilizado en determinados tratamientos de eyaculación precoz bajo indicación médica."],
+      ["Cómo se valora", "La eyaculación precoz tiene un componente multifactorial. La evaluación profesional permite descartar causas médicas y valorar opciones adecuadas."],
       ["Precauciones", "No debe combinarse con determinados medicamentos. Es imprescindible revisar interacciones y contraindicaciones con un profesional sanitario."],
     ],
   },
   {
     slug: "salud-sexual-masculina",
-    title: "Salud sexual masculina: hÃ¡bitos, prevenciÃ³n y cuÃ¡ndo consultar",
+    title: "Salud sexual masculina: hábitos, prevención y cuándo consultar",
     cat: "salud-sexual-masculina",
     excerpt:
-      "HÃ¡bitos saludables, factores de riesgo y seÃ±ales que aconsejan consultar con un profesional.",
+      "Hábitos saludables, factores de riesgo y señales que aconsejan consultar con un profesional.",
     reading: 15,
     sections: [
-      ["Salud cardiovascular y sexual", "La salud sexual estÃ¡ relacionada con la salud cardiovascular, el descanso, el estrÃ©s y los hÃ¡bitos. Cuidar estos factores contribuye al bienestar general."],
-      ["HÃ¡bitos", "La actividad fÃ­sica regular, una alimentaciÃ³n equilibrada, no fumar y moderar el alcohol son medidas Ãºtiles. No sustituyen la valoraciÃ³n de un profesional cuando existe un problema persistente."],
-      ["CuÃ¡ndo consultar", "Consulta si los sÃ­ntomas persisten, aparecen cambios repentinos o afectan a tu calidad de vida. La informaciÃ³n online no sustituye una consulta."],
+      ["Salud cardiovascular y sexual", "La salud sexual está relacionada con la salud cardiovascular, el descanso, el estrés y los hábitos. Cuidar estos factores contribuye al bienestar general."],
+      ["Hábitos", "La actividad física regular, una alimentación equilibrada, no fumar y moderar el alcohol son medidas útiles. No sustituyen la valoración de un profesional cuando existe un problema persistente."],
+      ["Cuándo consultar", "Consulta si los síntomas persisten, aparecen cambios repentinos o afectan a tu calidad de vida. La información online no sustituye una consulta."],
     ],
   },
   {
@@ -625,176 +625,176 @@ const blogSeed = [
       "Comparativa informativa de las presentaciones Cenforce y de los factores que deben valorarse antes de elegir.",
     reading: 16,
     sections: [
-      ["Misma familia, distinta concentraciÃ³n", "Cenforce 100, 150 y 200 mg comparten principio activo y fabricante. La diferencia principal es la concentraciÃ³n por comprimido."],
-      ["QuÃ© no debe asumirse", "Una concentraciÃ³n mayor no equivale automÃ¡ticamente a mayor eficacia. La idoneidad depende de la valoraciÃ³n clÃ­nica."],
-      ["CÃ³mo comparar", "Revisa composiciÃ³n, presentaciÃ³n, formato y condiciones de dispensaciÃ³n. Consulta siempre con un profesional sanitario."],
+      ["Misma familia, distinta concentración", "Cenforce 100, 150 y 200 mg comparten principio activo y fabricante. La diferencia principal es la concentración por comprimido."],
+      ["Qué no debe asumirse", "Una concentración mayor no equivale automáticamente a mayor eficacia. La idoneidad depende de la valoración clínica."],
+      ["Cómo comparar", "Revisa composición, presentación, formato y condiciones de dispensación. Consulta siempre con un profesional sanitario."],
     ],
   },
   {
     slug: "vidalista-20-40-60-80",
-    title: "Vidalista 20, 40, 60 y 80 mg: cÃ³mo comparar las presentaciones",
+    title: "Vidalista 20, 40, 60 y 80 mg: cómo comparar las presentaciones",
     cat: "guias-de-productos",
     excerpt:
-      "GuÃ­a comparativa de las presentaciones Vidalista y de la informaciÃ³n que conviene revisar.",
+      "Guía comparativa de las presentaciones Vidalista y de la información que conviene revisar.",
     reading: 14,
     sections: [
-      ["Presentaciones", "Vidalista 20, 40, 60 y 80 mg contienen tadalafilo en distintas concentraciones. Cada presentaciÃ³n debe valorarse de forma individual."],
-      ["Factores a revisar", "ComposiciÃ³n, fabricante, formato, condiciones de dispensaciÃ³n y estado de salud son factores relevantes."],
-      ["Uso responsable", "No utilices medicamentos sujetos a prescripciÃ³n sin supervisiÃ³n profesional."],
+      ["Presentaciones", "Vidalista 20, 40, 60 y 80 mg contienen tadalafilo en distintas concentraciones. Cada presentación debe valorarse de forma individual."],
+      ["Factores a revisar", "Composición, fabricante, formato, condiciones de dispensación y estado de salud son factores relevantes."],
+      ["Uso responsable", "No utilices medicamentos sujetos a prescripción sin supervisión profesional."],
     ],
   },
   {
     slug: "pastillas-para-la-ereccion",
-    title: "Pastillas para la erecciÃ³n: quÃ© opciones existen y quÃ© valorar",
+    title: "Pastillas para la erección: qué opciones existen y qué valorar",
     cat: "tratamientos",
     excerpt:
       "Panorama informativo de las opciones disponibles y de los factores que un profesional valora.",
     reading: 12,
     sections: [
-      ["Opciones", "Existen distintas opciones terapÃ©uticas para la disfunciÃ³n erÃ©ctil. Su indicaciÃ³n depende de la causa y del perfil clÃ­nico."],
-      ["QuÃ© valorar", "Interacciones, contraindicaciones, efectos adversos y expectativas realistas son aspectos que deben revisarse con un profesional."],
-      ["No todo es un medicamento", "Los hÃ¡bitos, la salud cardiovascular y el bienestar psicolÃ³gico tambiÃ©n influyen. La informaciÃ³n de esta guÃ­a es orientativa."],
+      ["Opciones", "Existen distintas opciones terapéuticas para la disfunción eréctil. Su indicación depende de la causa y del perfil clínico."],
+      ["Qué valorar", "Interacciones, contraindicaciones, efectos adversos y expectativas realistas son aspectos que deben revisarse con un profesional."],
+      ["No todo es un medicamento", "Los hábitos, la salud cardiovascular y el bienestar psicológico también influyen. La información de esta guía es orientativa."],
     ],
   },
   {
     slug: "eyaculacion-precoz",
-    title: "EyaculaciÃ³n precoz: quÃ© es, causas y cuÃ¡ndo consultar",
+    title: "Eyaculación precoz: qué es, causas y cuándo consultar",
     cat: "salud-sexual-masculina",
     excerpt:
-      "QuÃ© se entiende por eyaculaciÃ³n precoz, quÃ© factores pueden influir y cuÃ¡ndo buscar ayuda profesional.",
+      "Qué se entiende por eyaculación precoz, qué factores pueden influir y cuándo buscar ayuda profesional.",
     reading: 15,
     sections: [
-      ["QuÃ© es", "La eyaculaciÃ³n precoz se define por una eyaculaciÃ³n que ocurre antes de lo deseado y genera malestar. La experiencia es individual."],
-      ["Causas", "Pueden influir factores psicolÃ³gicos, hormonales, neurolÃ³gicos o relacionados con la salud general. La evaluaciÃ³n profesional ayuda a orientar el abordaje."],
-      ["CuÃ¡ndo consultar", "Consulta si el problema es persistente o afecta a tu bienestar o al de tu pareja. Existen opciones de evaluaciÃ³n y tratamiento."],
+      ["Qué es", "La eyaculación precoz se define por una eyaculación que ocurre antes de lo deseado y genera malestar. La experiencia es individual."],
+      ["Causas", "Pueden influir factores psicológicos, hormonales, neurológicos o relacionados con la salud general. La evaluación profesional ayuda a orientar el abordaje."],
+      ["Cuándo consultar", "Consulta si el problema es persistente o afecta a tu bienestar o al de tu pareja. Existen opciones de evaluación y tratamiento."],
     ],
   },
   {
     slug: "no-puedo-mantener-la-ereccion",
-    title: "No puedo mantener la erecciÃ³n: posibles causas y siguientes pasos",
+    title: "No puedo mantener la erección: posibles causas y siguientes pasos",
     cat: "salud-sexual-masculina",
     excerpt:
-      "Posibles causas de la dificultad para mantener la erecciÃ³n y pasos Ãºtiles para abordarlo.",
+      "Posibles causas de la dificultad para mantener la erección y pasos útiles para abordarlo.",
     reading: 13,
     sections: [
-      ["No es un diagnÃ³stico", "Un episodio aislado no define un problema de salud. La persistencia y el contexto son importantes."],
-      ["Posibles factores", "EstrÃ©s, cansancio, medicamentos, factores vasculares y otros elementos pueden influir. La valoraciÃ³n profesional permite orientar el estudio."],
-      ["Siguientes pasos", "Revisa tus hÃ¡bitos, evita la automedicaciÃ³n y consulta si el problema persiste o se acompaÃ±a de otros sÃ­ntomas."],
+      ["No es un diagnóstico", "Un episodio aislado no define un problema de salud. La persistencia y el contexto son importantes."],
+      ["Posibles factores", "Estrés, cansancio, medicamentos, factores vasculares y otros elementos pueden influir. La valoración profesional permite orientar el estudio."],
+      ["Siguientes pasos", "Revisa tus hábitos, evita la automedicación y consulta si el problema persiste o se acompaña de otros síntomas."],
     ],
   },
   {
     slug: "como-mejorar-la-ereccion",
-    title: "CÃ³mo mejorar la erecciÃ³n: hÃ¡bitos y factores que influyen",
+    title: "Cómo mejorar la erección: hábitos y factores que influyen",
     cat: "bienestar",
     excerpt:
-      "HÃ¡bitos de estilo de vida que pueden contribuir a la salud sexual masculina y cuÃ¡ndo consultar.",
+      "Hábitos de estilo de vida que pueden contribuir a la salud sexual masculina y cuándo consultar.",
     reading: 11,
     sections: [
-      ["HÃ¡bitos", "La actividad fÃ­sica, el descanso, una alimentaciÃ³n equilibrada y la reducciÃ³n del estrÃ©s forman parte de un enfoque saludable."],
-      ["Salud cardiovascular", "El flujo sanguÃ­neo es clave en la respuesta erÃ©ctil. Controlar factores de riesgo cardiovascular es importante."],
-      ["Expectativas", "Los cambios requieren tiempo y no sustituyen la atenciÃ³n profesional cuando existe un problema persistente."],
+      ["Hábitos", "La actividad física, el descanso, una alimentación equilibrada y la reducción del estrés forman parte de un enfoque saludable."],
+      ["Salud cardiovascular", "El flujo sanguíneo es clave en la respuesta eréctil. Controlar factores de riesgo cardiovascular es importante."],
+      ["Expectativas", "Los cambios requieren tiempo y no sustituyen la atención profesional cuando existe un problema persistente."],
     ],
   },
   {
     slug: "problemas-de-ereccion-a-los-50",
-    title: "Problemas de erecciÃ³n a los 50: quÃ© cambia y cuÃ¡ndo consultar",
+    title: "Problemas de erección a los 50: qué cambia y cuándo consultar",
     cat: "salud-sexual-masculina",
     excerpt:
       "Cambios asociados a la edad, factores de riesgo y recomendaciones para consultar.",
     reading: 12,
     sections: [
-      ["Cambios con la edad", "Con la edad pueden cambiar la respuesta sexual, el tiempo de recuperaciÃ³n y otros factores. No todas las dificultades son inevitables ni deben normalizarse sin valoraciÃ³n."],
-      ["Factores de riesgo", "La salud cardiovascular, los medicamentos y los hÃ¡bitos influyen. Una revisiÃ³n profesional puede ayudar a identificar causas tratables."],
-      ["CuÃ¡ndo consultar", "Consulta si el problema persiste o afecta a tu bienestar. La atenciÃ³n temprana permite valorar opciones."],
+      ["Cambios con la edad", "Con la edad pueden cambiar la respuesta sexual, el tiempo de recuperación y otros factores. No todas las dificultades son inevitables ni deben normalizarse sin valoración."],
+      ["Factores de riesgo", "La salud cardiovascular, los medicamentos y los hábitos influyen. Una revisión profesional puede ayudar a identificar causas tratables."],
+      ["Cuándo consultar", "Consulta si el problema persiste o afecta a tu bienestar. La atención temprana permite valorar opciones."],
     ],
   },
   {
     slug: "testosterona-baja-en-hombres",
-    title: "Testosterona baja en hombres: seÃ±ales, diagnÃ³stico y tratamiento",
+    title: "Testosterona baja en hombres: señales, diagnóstico y tratamiento",
     cat: "hormonas",
     excerpt:
-      "QuÃ© es la testosterona baja, cÃ³mo se diagnostica y por quÃ© no debe autotratarse.",
+      "Qué es la testosterona baja, cómo se diagnostica y por qué no debe autotratarse.",
     reading: 16,
     sections: [
-      ["QuÃ© es", "La testosterona es una hormona con funciones relevantes en el organismo. La deficiencia debe diagnosticarse con una valoraciÃ³n clÃ­nica y analÃ­tica adecuada."],
-      ["DiagnÃ³stico", "Los sÃ­ntomas por sÃ­ solos no confirman una deficiencia. Se requieren pruebas y contexto clÃ­nico."],
-      ["Tratamiento", "El tratamiento, cuando estÃ¡ indicado, debe supervisarse por un profesional. La automedicaciÃ³n puede ser peligrosa."],
+      ["Qué es", "La testosterona es una hormona con funciones relevantes en el organismo. La deficiencia debe diagnosticarse con una valoración clínica y analítica adecuada."],
+      ["Diagnóstico", "Los síntomas por sí solos no confirman una deficiencia. Se requieren pruebas y contexto clínico."],
+      ["Tratamiento", "El tratamiento, cuando está indicado, debe supervisarse por un profesional. La automedicación puede ser peligrosa."],
     ],
   },
   {
     slug: "mejor-viagra-generico",
-    title: "Â¿CuÃ¡l es el mejor Viagra genÃ©rico? QuÃ© comparar antes de elegir",
+    title: "¿Cuál es el mejor Viagra genérico? Qué comparar antes de elegir",
     cat: "guias-de-productos",
     excerpt:
-      "CÃ³mo comparar presentaciones genÃ©ricas con sildenafilo sin caer en afirmaciones simplistas.",
+      "Cómo comparar presentaciones genéricas con sildenafilo sin caer en afirmaciones simplistas.",
     reading: 10,
     sections: [
-      ["No existe una respuesta universal", "La mejor opciÃ³n depende de la valoraciÃ³n clÃ­nica y de las circunstancias de cada persona. Las comparaciones de precio o concentraciÃ³n no bastan."],
-      ["QuÃ© comparar", "ComposiciÃ³n, fabricante, presentaciÃ³n, condiciones de dispensaciÃ³n y seguridad son aspectos relevantes."],
-      ["Uso responsable", "No compres medicamentos sujetos a prescripciÃ³n sin la intervenciÃ³n de un profesional sanitario."],
+      ["No existe una respuesta universal", "La mejor opción depende de la valoración clínica y de las circunstancias de cada persona. Las comparaciones de precio o concentración no bastan."],
+      ["Qué comparar", "Composición, fabricante, presentación, condiciones de dispensación y seguridad son aspectos relevantes."],
+      ["Uso responsable", "No compres medicamentos sujetos a prescripción sin la intervención de un profesional sanitario."],
     ],
   },
   {
     slug: "sildenafilo-efectos-secundarios",
-    title: "Efectos secundarios del sildenafilo: cuÃ¡les son y cuÃ¡ndo consultar",
+    title: "Efectos secundarios del sildenafilo: cuáles son y cuándo consultar",
     cat: "sildenafilo",
     excerpt:
-      "Efectos adversos frecuentes, seÃ±ales de alerta y precauciones importantes del sildenafilo.",
+      "Efectos adversos frecuentes, señales de alerta y precauciones importantes del sildenafilo.",
     reading: 11,
     sections: [
-      ["Efectos frecuentes", "Pueden aparecer cefalea, rubefacciÃ³n, congestiÃ³n nasal o molestias digestivas. La intensidad varÃ­a entre personas."],
-      ["SeÃ±ales de alerta", "Busca atenciÃ³n mÃ©dica urgente si aparece dolor torÃ¡cico, dificultad respiratoria, pÃ©rdida de visiÃ³n o una erecciÃ³n prolongada y dolorosa."],
+      ["Efectos frecuentes", "Pueden aparecer cefalea, rubefacción, congestión nasal o molestias digestivas. La intensidad varía entre personas."],
+      ["Señales de alerta", "Busca atención médica urgente si aparece dolor torácico, dificultad respiratoria, pérdida de visión o una erección prolongada y dolorosa."],
       ["Interacciones", "No combinar con nitratos. Revisa todos los medicamentos con un profesional sanitario."],
     ],
   },
 ];
 
 const faqs = [
-  ["Â¿QuÃ© es una parafarmacia?", "Una parafarmacia es un establecimiento que comercializa productos de libre acceso que no requieren prescripciÃ³n mÃ©dica. A diferencia de una farmacia, no dispensa medicamentos sujetos a prescripciÃ³n.", "general"],
-  ["Â¿CÃ³mo funciona el pago contra reembolso?", "Con el pago contra reembolso, abonas el importe del pedido al transportista en el momento de la entrega, en efectivo o con tarjeta segÃºn el repartidor. No se realiza ningÃºn cargo por adelantado.", "pagos"],
-  ["Â¿CuÃ¡nto tarda la entrega?", "El plazo orientativo es de 24 a 48 horas laborables desde la confirmaciÃ³n del pedido en la PenÃ­nsula. Las islas y Ceuta y Melilla pueden tener plazos diferentes. Consulta la configuraciÃ³n de envÃ­os vigente.", "envios"],
-  ["Â¿Puedo devolver un producto?", "SÃ­. Dispone de 14 dÃ­as naturales desde la recepciÃ³n para ejercer el derecho de desistimiento, conforme al artÃ­culo 102 del Real Decreto Legislativo 1/2007 (TRLGDCU). El producto debe estar en su estado original y sin abrir.", "devoluciones"],
-  ["Â¿Los productos son originales y seguros?", "El catÃ¡logo identifica fabricante, composiciÃ³n y formato. No se comercializan medicamentos sujetos a prescripciÃ³n. La informaciÃ³n publicada tiene carÃ¡cter informativo y no sustituye la valoraciÃ³n de un profesional sanitario.", "productos"],
-  ["Â¿Necesito cuenta para hacer un pedido?", "No. Los pedidos se realizan como invitado: solo necesitas nombre, telÃ©fono, correo electrÃ³nico y direcciÃ³n de entrega.", "pedidos"],
-  ["Â¿CuÃ¡les son los gastos de envÃ­o?", "Los gastos de envÃ­o se calculan segÃºn el destino y el mÃ©todo seleccionado. La configuraciÃ³n puede incluir envÃ­o gratuito a partir de un importe determinado. El importe se muestra antes de confirmar.", "envios"],
-  ["Â¿QuÃ© diferencia hay entre parafarmacia y farmacia?", "La farmacia dispensa medicamentos, incluidos los sujetos a prescripciÃ³n, bajo la supervisiÃ³n de un farmacÃ©utico titulado. La parafarmacia comercializa productos de libre acceso.", "general"],
-  ["Â¿CÃ³mo estÃ¡n protegidos mis datos personales?", "Los datos se tratan conforme al RGPD y la LOPDGDD. Puedes ejercer tus derechos de acceso, rectificaciÃ³n, supresiÃ³n, oposiciÃ³n, limitaciÃ³n y portabilidad escribiendo a hola@meraviafarma.com.", "privacidad"],
-  ["Â¿Necesito crear una cuenta para comprar?", "No. Puedes completar el pedido como invitado. Solo necesitas introducir tu direcciÃ³n de entrega y un telÃ©fono de contacto para coordinar la entrega.", "pedidos"],
-  ["Â¿CuÃ¡nto tarda el envÃ­o?", "El plazo orientativo es de 24 horas laborables en la PenÃ­nsula, con posibles variaciones en islas y Ceuta y Melilla. Consulta la configuraciÃ³n de envÃ­os vigente.", "envios"],
-  ["Â¿Es seguro comprar en Meravia Farma?", "La tienda utiliza conexiÃ³n cifrada y aplica medidas de seguridad para proteger los datos. No se almacenan datos de tarjeta porque el mÃ©todo inicial es el pago contra reembolso.", "seguridad"],
-  ["Â¿QuÃ© tipo de productos venden?", "El catÃ¡logo incluye productos de parafarmacia de libre acceso. Los productos sujetos a prescripciÃ³n se muestran Ãºnicamente con finalidad informativa y no se habilitan para la venta online.", "productos"],
-  ["Â¿Tienes una pregunta que no aparece aquÃ­?", "EscrÃ­benos a hola@meraviafarma.com y te respondemos en un plazo de 24-48 h laborables. Incluye tu nÃºmero de pedido si la consulta estÃ¡ relacionada con un pedido en curso.", "general"],
+  ["¿Qué es una parafarmacia?", "Una parafarmacia es un establecimiento que comercializa productos de libre acceso que no requieren prescripción médica. A diferencia de una farmacia, no dispensa medicamentos sujetos a prescripción.", "general"],
+  ["¿Cómo funciona el pago contra reembolso?", "Con el pago contra reembolso, abonas el importe del pedido al transportista en el momento de la entrega, en efectivo o con tarjeta según el repartidor. No se realiza ningún cargo por adelantado.", "pagos"],
+  ["¿Cuánto tarda la entrega?", "El plazo orientativo es de 24 a 48 horas laborables desde la confirmación del pedido en la Península. Las islas y Ceuta y Melilla pueden tener plazos diferentes. Consulta la configuración de envíos vigente.", "envios"],
+  ["¿Puedo devolver un producto?", "Sí. Dispone de 14 días naturales desde la recepción para ejercer el derecho de desistimiento, conforme al artículo 102 del Real Decreto Legislativo 1/2007 (TRLGDCU). El producto debe estar en su estado original y sin abrir.", "devoluciones"],
+  ["¿Los productos son originales y seguros?", "El catálogo identifica fabricante, composición y formato. No se comercializan medicamentos sujetos a prescripción. La información publicada tiene carácter informativo y no sustituye la valoración de un profesional sanitario.", "productos"],
+  ["¿Necesito cuenta para hacer un pedido?", "No. Los pedidos se realizan como invitado: solo necesitas nombre, teléfono, correo electrónico y dirección de entrega.", "pedidos"],
+  ["¿Cuáles son los gastos de envío?", "Los gastos de envío se calculan según el destino y el método seleccionado. La configuración puede incluir envío gratuito a partir de un importe determinado. El importe se muestra antes de confirmar.", "envios"],
+  ["¿Qué diferencia hay entre parafarmacia y farmacia?", "La farmacia dispensa medicamentos, incluidos los sujetos a prescripción, bajo la supervisión de un farmacéutico titulado. La parafarmacia comercializa productos de libre acceso.", "general"],
+  ["¿Cómo están protegidos mis datos personales?", "Los datos se tratan conforme al RGPD y la LOPDGDD. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a hola@meraviafarma.com.", "privacidad"],
+  ["¿Necesito crear una cuenta para comprar?", "No. Puedes completar el pedido como invitado. Solo necesitas introducir tu dirección de entrega y un teléfono de contacto para coordinar la entrega.", "pedidos"],
+  ["¿Cuánto tarda el envío?", "El plazo orientativo es de 24 horas laborables en la Península, con posibles variaciones en islas y Ceuta y Melilla. Consulta la configuración de envíos vigente.", "envios"],
+  ["¿Es seguro comprar en Meravia Farma?", "La tienda utiliza conexión cifrada y aplica medidas de seguridad para proteger los datos. No se almacenan datos de tarjeta porque el método inicial es el pago contra reembolso.", "seguridad"],
+  ["¿Qué tipo de productos venden?", "El catálogo incluye productos de parafarmacia de libre acceso. Los productos sujetos a prescripción se muestran únicamente con finalidad informativa y no se habilitan para la venta online.", "productos"],
+  ["¿Tienes una pregunta que no aparece aquí?", "Escríbenos a hola@meraviafarma.com y te respondemos en un plazo de 24-48 h laborables. Incluye tu número de pedido si la consulta está relacionada con un pedido en curso.", "general"],
 ];
 
 const emailTemplates = [
   {
     key: "order-confirmation",
-    name: "ConfirmaciÃ³n de pedido",
-    subject: "Pedido {{orderNumber}} confirmado Â· Meravia Farma",
-    html: "<h1>Gracias por tu pedido, {{firstName}}</h1><p>Hemos recibido tu pedido <strong>{{orderNumber}}</strong> por un importe de {{total}}.</p><p>Te avisaremos cuando salga de nuestro almacÃ©n.</p>",
+    name: "Confirmación de pedido",
+    subject: "Pedido {{orderNumber}} confirmado · Meravia Farma",
+    html: "<h1>Gracias por tu pedido, {{firstName}}</h1><p>Hemos recibido tu pedido <strong>{{orderNumber}}</strong> por un importe de {{total}}.</p><p>Te avisaremos cuando salga de nuestro almacén.</p>",
   },
   {
     key: "order-status-update",
-    name: "ActualizaciÃ³n de estado",
-    subject: "Tu pedido {{orderNumber}} estÃ¡ {{status}} Â· Meravia Farma",
+    name: "Actualización de estado",
+    subject: "Tu pedido {{orderNumber}} está {{status}} · Meravia Farma",
     html: "<h1>Tu pedido avanza</h1><p>El pedido <strong>{{orderNumber}}</strong> ha pasado al estado <strong>{{status}}</strong>.</p>",
   },
   {
     key: "contact-message",
-    name: "ConfirmaciÃ³n de contacto",
-    subject: "Hemos recibido tu mensaje Â· Meravia Farma",
+    name: "Confirmación de contacto",
+    subject: "Hemos recibido tu mensaje · Meravia Farma",
     html: "<h1>Gracias por escribirnos, {{name}}</h1><p>Responderemos a tu consulta en un plazo de 24-48 h laborables.</p>",
   },
   {
     key: "newsletter-welcome",
     name: "Bienvenida a la newsletter",
     subject: "Bienvenido/a a Meravia Farma",
-    html: "<h1>Gracias por suscribirte</h1><p>RecibirÃ¡s novedades y guÃ­as de bienestar. Puedes darte de baja cuando quieras.</p>",
+    html: "<h1>Gracias por suscribirte</h1><p>Recibirás novedades y guías de bienestar. Puedes darte de baja cuando quieras.</p>",
   },
   {
     key: "admin-new-order",
     name: "Nuevo pedido (equipo)",
-    subject: "Nuevo pedido {{orderNumber}} Â· {{total}}",
+    subject: "Nuevo pedido {{orderNumber}} · {{total}}",
     html: "<h1>Nuevo pedido</h1><p>Se ha creado el pedido <strong>{{orderNumber}}</strong> por {{total}}.</p>",
   },
 ];
@@ -808,14 +808,14 @@ const permissions = [
   ["orders.write", "Gestionar pedidos"],
   ["customers.read", "Ver clientes"],
   ["customers.write", "Gestionar clientes"],
-  ["categories.write", "Gestionar categorÃ­as"],
+  ["categories.write", "Gestionar categorías"],
   ["blog.write", "Gestionar blog"],
   ["media.write", "Gestionar medios"],
   ["settings.write", "Gestionar ajustes"],
   ["payments.write", "Gestionar pagos"],
-  ["shipping.write", "Gestionar envÃ­os"],
+  ["shipping.write", "Gestionar envíos"],
   ["users.write", "Gestionar usuarios y roles"],
-  ["audit.read", "Ver auditorÃ­a"],
+  ["audit.read", "Ver auditoría"],
   ["emails.write", "Gestionar emails"],
   ["contacts.read", "Ver mensajes de contacto"],
 ];
@@ -832,7 +832,7 @@ const rolePermissions = {
 };
 
 async function main() {
-  console.log("Seeding Meravia Farmaâ€¦");
+  console.log("Seeding Meravia Farma…");
 
   for (const [slug, name, position] of blogCategories) {
     await prisma.blogCategory.upsert({
@@ -966,7 +966,7 @@ async function main() {
     const content = `
       <p class="lead">${post.excerpt}</p>
       ${post.sections.map(([heading, body]) => `<h2>${heading}</h2><p>${body}</p>`).join("")}
-      <div class="notice"><strong>Aviso importante:</strong> esta informaciÃ³n tiene carÃ¡cter divulgativo y no sustituye el diagnÃ³stico, consejo o tratamiento de un profesional sanitario. No inicies, cambies ni suspendas un tratamiento sin supervisiÃ³n.</div>
+      <div class="notice"><strong>Aviso importante:</strong> esta información tiene carácter divulgativo y no sustituye el diagnóstico, consejo o tratamiento de un profesional sanitario. No inicies, cambies ni suspendas un tratamiento sin supervisión.</div>
     `;
     await prisma.blogPost.upsert({
       where: { slug: post.slug },
@@ -1004,76 +1004,76 @@ async function main() {
 
   const settings = {
     "site.name": ["Meravia Farma", "general", "Nombre del sitio", "text"],
-    "site.tagline": ["Tu parafarmacia. Productos e informaciÃ³n en un solo lugar.", "general", "Tagline", "text"],
+    "site.tagline": ["Tu parafarmacia. Productos e información en un solo lugar.", "general", "Tagline", "text"],
     "site.description": [
-      "CatÃ¡logo informativo de parafarmacia y salud sexual masculina. Consulta composiciÃ³n, presentaciones, fabricante y disponibilidad.",
+      "Catálogo informativo de parafarmacia y salud sexual masculina. Consulta composición, presentaciones, fabricante y disponibilidad.",
       "general",
-      "DescripciÃ³n",
+      "Descripción",
       "textarea",
     ],
     "site.email": ["hola@meraviafarma.com", "contact", "Email de contacto", "text"],
-    "site.phone": ["", "contact", "TelÃ©fono", "text"],
-    "site.address": ["EspaÃ±a", "contact", "DirecciÃ³n", "text"],
+    "site.phone": ["", "contact", "Teléfono", "text"],
+    "site.address": ["España", "contact", "Dirección", "text"],
     "site.announcement": [
-      "Pago contra reembolso Â· Entrega en 24 h Â· Sin tarjeta bancaria",
+      "Pago contra reembolso · Entrega en 24 h · Sin tarjeta bancaria",
       "general",
       "Barra de anuncios",
       "text",
     ],
     "site.announcementEnabled": [true, "general", "Mostrar barra de anuncios", "boolean"],
-    "site.heroKicker": ["CatÃ¡logo actualizado", "homepage", "Kicker del hero", "text"],
-    "site.heroTitle": ["Tu parafarmacia.", "homepage", "TÃ­tulo del hero", "text"],
-    "site.heroAccent": ["Productos e informaciÃ³n en un solo lugar.", "homepage", "TÃ­tulo destacado", "text"],
+    "site.heroKicker": ["Catálogo actualizado", "homepage", "Kicker del hero", "text"],
+    "site.heroTitle": ["Tu parafarmacia.", "homepage", "Título del hero", "text"],
+    "site.heroAccent": ["Productos e información en un solo lugar.", "homepage", "Título destacado", "text"],
     "site.heroText": [
-      "Cenforce, Vidalista, Kamagra y Dapoxetina: consulta principio activo, concentraciÃ³n, fabricante y precio. Pago contra reembolso, envÃ­o en 24 h.",
+      "Cenforce, Vidalista, Kamagra y Dapoxetina: consulta principio activo, concentración, fabricante y precio. Pago contra reembolso, envío en 24 h.",
       "homepage",
       "Texto del hero",
       "textarea",
     ],
-    "site.shippingMessage": ["EnvÃ­o gratuito en la PenÃ­nsula", "shipping", "Mensaje de envÃ­o", "text"],
-    "site.legalName": ["Meravia Farma â€” Proyecto de demostraciÃ³n", "legal", "Nombre legal", "text"],
+    "site.shippingMessage": ["Envío gratuito en la Península", "shipping", "Mensaje de envío", "text"],
+    "site.legalName": ["Meravia Farma — Proyecto de demostración", "legal", "Nombre legal", "text"],
     "site.legalNif": ["No disponible (demo)", "legal", "NIF/CIF", "text"],
     "site.social.instagram": ["#", "social", "Instagram", "url"],
     "site.social.facebook": ["#", "social", "Facebook", "url"],
     "site.social.x": ["#", "social", "X / Twitter", "url"],
-    "site.newsletterTitle": ["SÃ© el primero en conocer nuestras ofertas y novedades.", "homepage", "TÃ­tulo newsletter", "text"],
+    "site.newsletterTitle": ["Sé el primero en conocer nuestras ofertas y novedades.", "homepage", "Título newsletter", "text"],
     "site.newsletterText": [
-      "SuscrÃ­bete para recibir alertas de precio y consejos de bienestar. Sin spam, puedes darte de baja cuando quieras.",
+      "Suscríbete para recibir alertas de precio y consejos de bienestar. Sin spam, puedes darte de baja cuando quieras.",
       "homepage",
       "Texto newsletter",
       "textarea",
     ],
-    "seo.title": ["Meravia Farma | CatÃ¡logo de productos", "seo", "Meta tÃ­tulo", "text"],
+    "seo.title": ["Meravia Farma | Catálogo de productos", "seo", "Meta título", "text"],
     "seo.description": [
-      "Parafarmacia online en EspaÃ±a. Consulta informaciÃ³n sobre Viagra GenÃ©rico, Cialis GenÃ©rico, Kamagra y Dapoxetina: composiciÃ³n, concentraciones, presentaciones y disponibilidad.",
+      "Parafarmacia online en España. Consulta información sobre Viagra Genérico, Cialis Genérico, Kamagra y Dapoxetina: composición, concentraciones, presentaciones y disponibilidad.",
       "seo",
-      "Meta descripciÃ³n",
+      "Meta descripción",
       "textarea",
     ],
     "seo.robots": ["index, follow", "seo", "Robots", "text"],
-    "seo.canonical": ["http://localhost:3000", "seo", "URL canÃ³nica", "url"],
+    "seo.canonical": ["http://localhost:3000", "seo", "URL canónica", "url"],
     "email.provider": ["outbox", "email", "Proveedor de email", "select"],
     "email.from": ["Meravia Farma <no-reply@example.com>", "email", "Remitente", "text"],
-    "shipping.freeThreshold": ["0", "shipping", "Umbral de envÃ­o gratuito", "number"],
+    "shipping.freeThreshold": ["0", "shipping", "Umbral de envío gratuito", "number"],
     "shipping.estimatedDelivery": ["24-48 h laborables", "shipping", "Plazo estimado", "text"],
-    "shipping.returnsDays": ["14", "shipping", "DÃ­as de devoluciÃ³n", "number"],
+    "shipping.returnsDays": ["14", "shipping", "Días de devolución", "number"],
     "commerce.enabled": [true, "commerce", "Activar compra de productos permitidos", "boolean"],
     "commerce.allowRegulatedSale": [process.env.ENABLE_ALL_PRODUCT_SALES === "true", "commerce", "Permitir venta regulada autorizada", "boolean"],
     "commerce.regulatedMessage": [
-      "Producto sujeto a prescripciÃ³n. La ficha se ofrece Ãºnicamente con finalidad informativa; no se habilita la venta online.",
+      "Producto sujeto a prescripción. La ficha se ofrece únicamente con finalidad informativa; no se habilita la venta online.",
       "commerce",
       "Mensaje para productos regulados",
       "textarea",
     ],
-    "homepage.featuredTitle": ["Productos destacados de nuestro catÃ¡logo.", "homepage", "TÃ­tulo destacados", "text"],
+    "homepage.featuredTitle": ["Productos destacados de nuestro catálogo.", "homepage", "Título destacados", "text"],
     "homepage.featuredText": [
-      "Consulta las referencias principales de Cenforce, Vidalista y Kamagra con su composiciÃ³n, presentaciÃ³n y disponibilidad.",
+      "Consulta las referencias principales de Cenforce, Vidalista y Kamagra con su composición, presentación y disponibilidad.",
       "homepage",
       "Texto destacados",
       "textarea",
     ],
     "footer.legal": [
-      "La informaciÃ³n publicada en este sitio tiene carÃ¡cter informativo y no sustituye el consejo de un mÃ©dico, farmacÃ©utico u otro profesional sanitario. La disponibilidad, dispensaciÃ³n y utilizaciÃ³n de cada producto estÃ¡n sujetas a la normativa aplicable.",
+      "La información publicada en este sitio tiene carácter informativo y no sustituye el consejo de un médico, farmacéutico u otro profesional sanitario. La disponibilidad, dispensación y utilización de cada producto están sujetas a la normativa aplicable.",
       "footer",
       "Aviso legal del footer",
       "textarea",
@@ -1100,7 +1100,7 @@ async function main() {
     update: {
       name: "Pago contra reembolso",
       description: "Paga en efectivo o con tarjeta al transportista cuando recibas tu pedido.",
-      instructions: "No se realiza ningÃºn cargo por adelantado. Prepara el importe exacto o consulta al repartidor si acepta tarjeta.",
+      instructions: "No se realiza ningún cargo por adelantado. Prepara el importe exacto o consulta al repartidor si acepta tarjeta.",
       type: "COD",
       isActive: true,
       countries: ["ES"],
@@ -1112,7 +1112,7 @@ async function main() {
       code: "cod",
       name: "Pago contra reembolso",
       description: "Paga en efectivo o con tarjeta al transportista cuando recibas tu pedido.",
-      instructions: "No se realiza ningÃºn cargo por adelantado. Prepara el importe exacto o consulta al repartidor si acepta tarjeta.",
+      instructions: "No se realiza ningún cargo por adelantado. Prepara el importe exacto o consulta al repartidor si acepta tarjeta.",
       type: "COD",
       isActive: true,
       countries: ["ES"],
@@ -1124,8 +1124,8 @@ async function main() {
 
   const peninsula = await prisma.shippingZone.upsert({
     where: { id: "zone-peninsula" },
-    update: { name: "PenÃ­nsula", countries: ["ES"], regions: ["PenÃ­nsula"], isActive: true },
-    create: { id: "zone-peninsula", name: "PenÃ­nsula", countries: ["ES"], regions: ["PenÃ­nsula"], isActive: true },
+    update: { name: "Península", countries: ["ES"], regions: ["Península"], isActive: true },
+    create: { id: "zone-peninsula", name: "Península", countries: ["ES"], regions: ["Península"], isActive: true },
   });
   const baleares = await prisma.shippingZone.upsert({
     where: { id: "zone-baleares" },
@@ -1139,9 +1139,9 @@ async function main() {
   });
 
   const methods = [
-    { zoneId: peninsula.id, code: "standard-peninsula", name: "EnvÃ­o estÃ¡ndar", description: "Entrega en 24-48 h laborables en la PenÃ­nsula.", price: "0.00", freeThreshold: "0.00", estimatedDelivery: "24-48 h laborables", position: 0 },
-    { zoneId: baleares.id, code: "standard-baleares", name: "EnvÃ­o a Baleares", description: "Entrega en 48-72 h laborables.", price: "5.95", freeThreshold: "60.00", estimatedDelivery: "48-72 h laborables", position: 0 },
-    { zoneId: canarias.id, code: "standard-canarias", name: "EnvÃ­o a Canarias, Ceuta y Melilla", description: "Entrega en 3-5 dÃ­as laborables.", price: "12.95", freeThreshold: "90.00", estimatedDelivery: "3-5 dÃ­as laborables", position: 0 },
+    { zoneId: peninsula.id, code: "standard-peninsula", name: "Envío estándar", description: "Entrega en 24-48 h laborables en la Península.", price: "0.00", freeThreshold: "0.00", estimatedDelivery: "24-48 h laborables", position: 0 },
+    { zoneId: baleares.id, code: "standard-baleares", name: "Envío a Baleares", description: "Entrega en 48-72 h laborables.", price: "5.95", freeThreshold: "60.00", estimatedDelivery: "48-72 h laborables", position: 0 },
+    { zoneId: canarias.id, code: "standard-canarias", name: "Envío a Canarias, Ceuta y Melilla", description: "Entrega en 3-5 días laborables.", price: "12.95", freeThreshold: "90.00", estimatedDelivery: "3-5 días laborables", position: 0 },
   ];
   for (const method of methods) {
     await prisma.shippingMethod.upsert({
@@ -1189,9 +1189,9 @@ async function main() {
 
   // Demo customers and orders (non-regulated products only)
   const demoCustomers = [
-    ["lucia@example.com", "LucÃ­a", "GarcÃ­a", "+34 600 111 222", "Madrid"],
-    ["javier@example.com", "Javier", "MartÃ­n", "+34 600 333 444", "Valencia"],
-    ["ana@example.com", "Ana", "LÃ³pez", "+34 600 555 666", "Sevilla"],
+    ["lucia@example.com", "Lucía", "García", "+34 600 111 222", "Madrid"],
+    ["javier@example.com", "Javier", "Martín", "+34 600 333 444", "Valencia"],
+    ["ana@example.com", "Ana", "López", "+34 600 555 666", "Sevilla"],
   ];
   const customers = [];
   for (const [email, firstName, lastName, phone, city] of demoCustomers) {
@@ -1253,8 +1253,8 @@ async function main() {
         items: { create: orderItems },
         history: {
           create: [
-            { status: "NEW", note: "Pedido de demostraciÃ³n creado por el seed." },
-            ...(order.status !== "NEW" ? [{ status: order.status, note: "Estado de demostraciÃ³n." }] : []),
+            { status: "NEW", note: "Pedido de demostración creado por el seed." },
+            ...(order.status !== "NEW" ? [{ status: order.status, note: "Estado de demostración." }] : []),
           ],
         },
         transactions: {
