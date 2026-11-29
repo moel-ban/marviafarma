@@ -583,7 +583,7 @@ model BlogPost {
   excerpt        String?
   content        String
   categoryId     String?
-  author         String     @default("Equipo editorial Meravia Farma")
+  author         String     @default("Equipo editorial Saludonnet")
   image          String?
   readingTime    Int        @default(5)
   status         BlogStatus @default(DRAFT)
