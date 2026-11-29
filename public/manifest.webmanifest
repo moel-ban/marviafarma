@@ -1,10 +1,17 @@
 {
-  "name": "Meravia Farma",
-  "short_name": "Meravia",
+  "name": "Saludonnet",
+  "short_name": "Saludonnet",
   "description": "Catálogo informativo de parafarmacia y salud sexual masculina.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f8f8f5",
   "theme_color": "#0b2638",
-  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+  "icons": [
+    {
+      "src": "/images/saludonnet-logo.png",
+      "sizes": "927x920",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }

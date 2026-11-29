@@ -15,7 +15,10 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     description: setting(settings, "seo.description"),
     applicationName: "Saludonnet",
-    icons: { icon: "/icon.svg", apple: "/icon.svg" },
+    icons: {
+      icon: "/images/saludonnet-logo.png",
+      apple: "/images/saludonnet-logo.png",
+    },
     manifest: "/manifest.webmanifest",
     openGraph: {
       type: "website",
