@@ -64,7 +64,7 @@ export default async function BlogPostPage({ params }: { params: Params }) {
     datePublished: post.publishedAt?.toISOString(),
     dateModified: post.updatedAt.toISOString(),
     author: { "@type": "Organization", name: post.author },
-    publisher: { "@type": "Organization", name: "Meravia Farma" },
+    publisher: { "@type": "Organization", name: "Saludonnet" },
   };
 
   return (

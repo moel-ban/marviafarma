@@ -8,7 +8,7 @@ import { Logo } from "@/components/logo";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Acceso · Admin Meravia Farma",
+  title: "Acceso · Admin Saludonnet",
   robots: { index: false, follow: false },
 };
 
@@ -29,7 +29,7 @@ export default async function AdminLoginPage({ searchParams }: { searchParams: S
             Acceso · Admin MF
           </span>
           <h1 className="mt-10 max-w-md text-4xl font-extrabold leading-[1.05] tracking-[-0.05em]">
-            Panel de gestión de Meravia Farma.
+            Panel de gestión de Saludonnet.
           </h1>
           <p className="mt-5 max-w-sm text-sm leading-7 text-white/60">
             Gestiona catálogo, pedidos, contenido y configuración de la tienda desde un único lugar.

@@ -4,11 +4,11 @@ import { prisma } from "@/lib/prisma";
 export type SettingsMap = Record<string, unknown>;
 
 export const defaultSettings: SettingsMap = {
-  "site.name": "Meravia Farma",
+  "site.name": "Saludonnet",
   "site.tagline": "Tu parafarmacia. Productos e información en un solo lugar.",
   "site.description":
     "Catálogo informativo de parafarmacia y salud sexual masculina. Consulta composición, presentaciones, fabricante y disponibilidad.",
-  "site.email": "hola@meraviafarma.com",
+  "site.email": "infosaludonnet@saludonnet24.es",
   "site.phone": "",
   "site.address": "España",
   "site.announcement": "Pago contra reembolso · Entrega en 24 h · Sin tarjeta bancaria",
@@ -19,18 +19,18 @@ export const defaultSettings: SettingsMap = {
   "site.heroText":
     "Cenforce, Vidalista, Kamagra y Dapoxetina: consulta principio activo, concentración, fabricante y precio. Pago contra reembolso, envío en 24 h.",
   "site.shippingMessage": "Envío gratuito en la Península",
-  "site.legalName": "Meravia Farma — Proyecto de demostración",
+  "site.legalName": "Saludonnet — Proyecto de demostración",
   "site.legalNif": "No disponible (demo)",
   "site.newsletterTitle": "Sé el primero en conocer nuestras ofertas y novedades.",
   "site.newsletterText":
     "Suscríbete para recibir alertas de precio y consejos de bienestar. Sin spam, puedes darte de baja cuando quieras.",
-  "seo.title": "Meravia Farma | Catálogo de productos",
+  "seo.title": "Saludonnet | Catálogo de productos",
   "seo.description":
     "Parafarmacia online en España. Consulta información sobre Viagra Genérico, Cialis Genérico, Kamagra y Dapoxetina: composición, concentraciones, presentaciones y disponibilidad.",
   "seo.robots": "index, follow",
   "seo.canonical": "http://localhost:3000",
   "email.provider": "outbox",
-  "email.from": "Meravia Farma <no-reply@example.com>",
+  "email.from": "Saludonnet <infosaludonnet@saludonnet24.es>",
   "shipping.freeThreshold": "0",
   "shipping.estimatedDelivery": "24-48 h laborables",
   "shipping.returnsDays": "14",

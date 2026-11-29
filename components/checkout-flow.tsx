@@ -509,7 +509,7 @@ export function CheckoutFlow({
           <div className="mt-4 space-y-2 border-t border-line pt-4 text-xs text-muted">
             <p className="flex items-center gap-2">
               <ShieldCheck className="size-3.5 text-green-700" aria-hidden />
-              Pago seguro · Meravia Farma
+              Pago seguro · Saludonnet
             </p>
             <p className="flex items-center gap-2">
               <Banknote className="size-3.5 text-green-700" aria-hidden />

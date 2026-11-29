@@ -10,17 +10,17 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(siteUrl),
     title: {
-      default: setting(settings, "seo.title") || "Meravia Farma",
-      template: "%s | Meravia Farma",
+      default: setting(settings, "seo.title") || "Saludonnet",
+      template: "%s | Saludonnet",
     },
     description: setting(settings, "seo.description"),
-    applicationName: "Meravia Farma",
+    applicationName: "Saludonnet",
     icons: { icon: "/icon.svg", apple: "/icon.svg" },
     manifest: "/manifest.webmanifest",
     openGraph: {
       type: "website",
       locale: "es_ES",
-      siteName: "Meravia Farma",
+      siteName: "Saludonnet",
       title: setting(settings, "seo.title"),
       description: setting(settings, "seo.description"),
     },

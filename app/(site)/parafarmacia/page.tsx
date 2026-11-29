@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Catálogo de parafarmacia",
   description:
-    "Consulta el catálogo completo de Meravia Farma: composición, concentraciones, formatos, fabricante y disponibilidad.",
+    "Consulta el catálogo completo de Saludonnet: composición, concentraciones, formatos, fabricante y disponibilidad.",
 };
 
 type SearchParams = Promise<{

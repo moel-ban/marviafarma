@@ -610,7 +610,7 @@ export async function saveBlogPost(_prev: FormState, formData: FormData): Promis
     excerpt: formData.get("excerpt") ?? "",
     content: formData.get("content"),
     categoryId: formData.get("categoryId") ?? "",
-    author: formData.get("author") || "Equipo editorial Meravia Farma",
+    author: formData.get("author") || "Equipo editorial Saludonnet",
     image: formData.get("image") ?? "",
     readingTime: formData.get("readingTime") ?? 5,
     status: formData.get("status") ?? "DRAFT",

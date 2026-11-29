@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Términos y condiciones",
-  description: "Condiciones de compra y uso del sitio de Meravia Farma.",
+  description: "Condiciones de compra y uso del sitio de Saludonnet.",
 };
 
 export default function TermsPage() {
@@ -17,7 +17,7 @@ export default function TermsPage() {
       <p>
         El sitio es un proyecto de demostración. Los datos identificativos completos del vendedor no
         están disponibles en este entorno. Para consultas, escribe a{" "}
-        <a href="mailto:hola@meraviafarma.com">hola@meraviafarma.com</a>.
+        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>.
       </p>
 
       <h2>2. Productos y disponibilidad</h2>
@@ -46,7 +46,7 @@ export default function TermsPage() {
         referencia y una confirmación por correo electrónico.
       </p>
       <p>
-        Meravia Farma puede rechazar o cancelar un pedido por falta de stock, errores manifiestos de
+        Saludonnet puede rechazar o cancelar un pedido por falta de stock, errores manifiestos de
         precio o sospecha de fraude, informando al cliente y sin cargo alguno.
       </p>
 

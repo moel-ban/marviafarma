@@ -54,8 +54,8 @@ export default function ResponsibleInfoPage() {
       <h2>6. Compra segura y discreta</h2>
       <p>
         El sitio no solicita datos de tarjeta para el pago contra reembolso. Los pedidos se preparan de
-        forma discreta. Si detectas cualquier uso fraudulento del nombre de Meravia Farma, escríbenos a{" "}
-        <a href="mailto:hola@meraviafarma.com">hola@meraviafarma.com</a>.
+        forma discreta. Si detectas cualquier uso fraudulento del nombre de Saludonnet, escríbenos a{" "}
+        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>.
       </p>
     </LegalPage>
   );

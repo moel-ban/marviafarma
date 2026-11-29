@@ -76,7 +76,7 @@ export default async function CheckoutPage() {
 
       <div className="mt-5 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="section-kicker">Pago seguro · Meravia Farma</p>
+          <p className="section-kicker">Pago seguro · Saludonnet</p>
           <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.045em] text-navy-950 sm:text-4xl">
             Finalizar pedido
           </h1>

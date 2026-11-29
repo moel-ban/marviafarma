@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Contacto",
   description:
-    "Contacta con Meravia Farma para consultas sobre pedidos, envíos, devoluciones o productos.",
+    "Contacta con Saludonnet para consultas sobre pedidos, envíos, devoluciones o productos.",
 };
 
 type SearchParams = Promise<{ producto?: string }>;
@@ -38,7 +38,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
             </h1>
             <p className="mt-4 text-sm leading-7 text-muted sm:text-base">
               Para consultas sobre pedidos, envíos, devoluciones o cualquier duda sobre nuestros
-              productos. El equipo de Meravia Farma responde en horario laboral.
+              productos. El equipo de Saludonnet responde en horario laboral.
             </p>
           </div>
         </div>
@@ -66,11 +66,11 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
                   laborables.
                 </p>
                 <a
-                  href="mailto:hola@meraviafarma.com"
+                  href="mailto:infosaludonnet@saludonnet24.es"
                   className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-green-700"
                 >
                   <Mail className="size-3.5" aria-hidden />
-                  hola@meraviafarma.com
+                  infosaludonnet@saludonnet24.es
                 </a>
               </div>
 

@@ -108,7 +108,7 @@ export const blogSchema = z.object({
   excerpt: z.string().trim().max(600).optional().or(z.literal("")),
   content: z.string().trim().min(10),
   categoryId: z.string().optional().or(z.literal("")),
-  author: z.string().trim().max(120).default("Equipo editorial Meravia Farma"),
+  author: z.string().trim().max(120).default("Equipo editorial Saludonnet"),
   image: z.string().trim().max(500).optional().or(z.literal("")),
   readingTime: z.coerce.number().int().min(1).max(120).default(5),
   status: z.enum(["DRAFT", "PUBLISHED", "ARCHIVED"]).default("DRAFT"),

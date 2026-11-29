@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Accesibilidad",
-  description: "Compromiso de accesibilidad del sitio de Meravia Farma.",
+  description: "Compromiso de accesibilidad del sitio de Saludonnet.",
 };
 
 export default function AccessibilityPage() {
@@ -41,7 +41,7 @@ export default function AccessibilityPage() {
       <h2>4. Contacto</h2>
       <p>
         Si encuentras una barrera de accesibilidad, escríbenos a{" "}
-        <a href="mailto:hola@meraviafarma.com">hola@meraviafarma.com</a> indicando la página y el
+        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a> indicando la página y el
         problema. Intentaremos ofrecer una alternativa y corregirlo.
       </p>
     </LegalPage>

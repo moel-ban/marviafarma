@@ -11,7 +11,7 @@ export async function queueTemplateEmail(input: {
     const template = await prisma.emailTemplate.findUnique({ where: { key: input.templateKey } });
     const replace = (value: string) =>
       value.replace(/\{\{\s*(\w+)\s*\}\}/g, (_, key: string) => input.vars[key] ?? "");
-    const subject = replace(template?.subject ?? input.fallbackSubject ?? "Meravia Farma");
+    const subject = replace(template?.subject ?? input.fallbackSubject ?? "Saludonnet");
     const html = replace(template?.html ?? input.fallbackHtml ?? "<p>{{message}}</p>");
     await prisma.emailOutbox.create({
       data: {

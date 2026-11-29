@@ -1,4 +1,4 @@
-﻿import fs from 'node:fs/promises';
+import fs from 'node:fs/promises';
 import path from 'node:path';
 await fs.mkdir('public/images/products',{recursive:true});
 await fs.mkdir('public/images/blog',{recursive:true});
@@ -79,7 +79,7 @@ for(const [slug,label,c] of posts){
   <path d="M820 210c-70 0-126 56-126 126v120h126v-86h-50c0-40 32-72 72-72h28V210h-50z" fill="#16a47a" opacity=".95"/>
   <circle cx="870" cy="500" r="60" fill="#f3f0e8" opacity=".95"/>
   <text x="90" y="560" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#78e2b5">${label.toUpperCase()}</text>
-  <text x="90" y="650" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" fill="#fff">Meravia Farma</text>
+  <text x="90" y="650" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" fill="#fff">Saludonnet</text>
   <text x="90" y="700" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#dcece7">Guías de salud sexual masculina</text>
 </svg>`;
   await fs.writeFile(path.join('public/images/blog',slug+'.svg'),svg);

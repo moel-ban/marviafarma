@@ -1,4 +1,4 @@
-﻿import { PrismaClient } from "@prisma/client";
+import { PrismaClient } from "@prisma/client";
 import bcrypt from "bcryptjs";
 
 const prisma = new PrismaClient();
@@ -14,7 +14,7 @@ const categories = [
       "El Viagra genérico reúne los productos cuyo principio activo es el sildenafilo. En este catálogo puedes consultar las presentaciones Cenforce disponibles —100 mg, 150 mg, 200 mg y Cenforce D— con información sobre composición, formato y disponibilidad.",
     position: 1,
     image: "/images/products/cenforce-100-mg.webp",
-    seoTitle: "Viagra Genérico (Sildenafilo) en España: precios y opciones | Meravia Farma",
+    seoTitle: "Viagra Genérico (Sildenafilo) en España: precios y opciones | Saludonnet",
     seoDescription:
       "Consulta las presentaciones Cenforce con sildenafilo 100, 150 y 200 mg, composición, formatos y disponibilidad informativa.",
   },
@@ -26,7 +26,7 @@ const categories = [
       "El Cialis genérico reúne los productos cuyo principio activo es el tadalafilo. Consulta las presentaciones Vidalista 20 mg, 40 mg, 60 mg y 80 mg, su fabricante, formato y disponibilidad.",
     position: 2,
     image: "/images/products/vidalista-20-mg.webp",
-    seoTitle: "Cialis Genérico (Tadalafilo) en España: precios y opciones | Meravia Farma",
+    seoTitle: "Cialis Genérico (Tadalafilo) en España: precios y opciones | Saludonnet",
     seoDescription:
       "Consulta las presentaciones Vidalista con tadalafilo 20, 40, 60 y 80 mg, composición, formatos y disponibilidad informativa.",
   },
@@ -38,7 +38,7 @@ const categories = [
       "Productos Kamagra disponibles en diferentes presentaciones, incluidos comprimidos y gel oral. Consulta principio activo, fabricante, formato y disponibilidad.",
     position: 3,
     image: "/images/products/kamagra-oral-jelly.webp",
-    seoTitle: "Kamagra: presentaciones y información | Meravia Farma",
+    seoTitle: "Kamagra: presentaciones y información | Saludonnet",
     seoDescription:
       "Consulta las presentaciones Kamagra Oral Jelly y Super Kamagra, su composición, formato y disponibilidad informativa.",
   },
@@ -50,7 +50,7 @@ const categories = [
       "Selección de productos combinados que incluyen dapoxetina entre sus principios activos. Consulta la ficha de cada presentación para conocer su composición y disponibilidad.",
     position: 4,
     image: "/images/products/super-kamagra.webp",
-    seoTitle: "Dapoxetina: productos y información | Meravia Farma",
+    seoTitle: "Dapoxetina: productos y información | Saludonnet",
     seoDescription:
       "Consulta los productos que incluyen dapoxetina en su composición, con información sobre formato y disponibilidad.",
   },
@@ -64,7 +64,7 @@ const categories = [
     showInNavigation: true,
     showInCatalog: true,
     image: "/images/products/vitamina-c.svg",
-    seoTitle: "Bienestar | Meravia Farma",
+    seoTitle: "Bienestar | Saludonnet",
     seoDescription: "Productos de parafarmacia de libre acceso para el bienestar diario.",
   },
 ];
@@ -102,7 +102,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["cenforce-150-mg", "cenforce-200-mg", "cenforce-d"],
-    seoTitle: "Cenforce 100 mg: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce 100 mg: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Cenforce 100 mg con sildenafilo 100 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
@@ -131,7 +131,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["cenforce-100-mg", "cenforce-200-mg", "cenforce-d"],
-    seoTitle: "Cenforce 150 mg: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce 150 mg: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Cenforce 150 mg con sildenafilo 150 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
@@ -160,7 +160,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["cenforce-100-mg", "cenforce-150-mg", "cenforce-d"],
-    seoTitle: "Cenforce 200 mg: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce 200 mg: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Cenforce 200 mg con sildenafilo 200 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
@@ -190,7 +190,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["cenforce-100-mg", "super-kamagra", "cenforce-150-mg"],
-    seoTitle: "Cenforce D: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Cenforce D: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Cenforce D combina sildenafilo 100 mg y dapoxetina 60 mg. Consulta composición, formatos y disponibilidad informativa.",
   },
@@ -220,7 +220,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["vidalista-40-mg", "vidalista-60-mg", "vidalista-80-mg"],
-    seoTitle: "Vidalista 20 mg: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 20 mg: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Vidalista 20 mg con tadalafilo 20 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
@@ -249,7 +249,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-20-mg", "vidalista-60-mg", "vidalista-80-mg"],
-    seoTitle: "Vidalista 40 mg: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 40 mg: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Vidalista 40 mg con tadalafilo 40 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
@@ -278,7 +278,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-20-mg", "vidalista-40-mg", "vidalista-80-mg"],
-    seoTitle: "Vidalista 60 mg: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 60 mg: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Vidalista 60 mg con tadalafilo 60 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
@@ -307,7 +307,7 @@ const products = [
       ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-20-mg", "vidalista-40-mg", "vidalista-60-mg"],
-    seoTitle: "Vidalista 80 mg: información, composición y presentaciones | Meravia Farma",
+    seoTitle: "Vidalista 80 mg: información, composición y presentaciones | Saludonnet",
     seoDescription:
       "Vidalista 80 mg con tadalafilo 80 mg. Consulta formatos, composición, fabricante y disponibilidad informativa.",
   },
@@ -341,7 +341,7 @@ const products = [
       ["Presentaciones", "7 · 14 · 21 + 7 sobres"],
     ],
     related: ["super-kamagra", "cenforce-100-mg", "cenforce-150-mg"],
-    seoTitle: "Kamagra Oral Jelly: información y presentaciones | Meravia Farma",
+    seoTitle: "Kamagra Oral Jelly: información y presentaciones | Saludonnet",
     seoDescription:
       "Kamagra Oral Jelly con sildenafilo 100 mg en sobres de gel oral. Consulta composición, formatos y disponibilidad informativa.",
   },
@@ -375,7 +375,7 @@ const products = [
       ["Presentaciones", "4 · 8 · 12 uds"],
     ],
     related: ["kamagra-oral-jelly", "cenforce-d", "cenforce-100-mg"],
-    seoTitle: "Super Kamagra: información y presentaciones | Meravia Farma",
+    seoTitle: "Super Kamagra: información y presentaciones | Saludonnet",
     seoDescription:
       "Super Kamagra combina sildenafilo y dapoxetina. Consulta composición, formatos y disponibilidad informativa.",
   },
@@ -391,7 +391,7 @@ const products = [
     ingredients: "Ácido ascórbico (vitamina C)",
     concentration: "1000 mg",
     format: "60 comprimidos",
-    manufacturer: "Meravia Farma Demo",
+    manufacturer: "Saludonnet Demo",
     image: "/images/products/vitamina-c.svg",
     saleEnabled: true,
     status: "ACTIVE",
@@ -406,7 +406,7 @@ const products = [
       ["Aviso", "No es un medicamento"],
     ],
     related: ["omega-3", "magnesio"],
-    seoTitle: "Vitamina C 1000 mg | Meravia Farma",
+    seoTitle: "Vitamina C 1000 mg | Saludonnet",
     seoDescription: "Complemento alimenticio de vitamina C en comprimidos. Producto de parafarmacia de libre acceso.",
   },
   {
@@ -421,7 +421,7 @@ const products = [
     ingredients: "Aceite de pescado (EPA + DHA)",
     concentration: "1000 mg",
     format: "60 cápsulas",
-    manufacturer: "Meravia Farma Demo",
+    manufacturer: "Saludonnet Demo",
     image: "/images/products/omega-3.svg",
     saleEnabled: true,
     status: "ACTIVE",
@@ -436,7 +436,7 @@ const products = [
       ["Aviso", "No es un medicamento"],
     ],
     related: ["vitamina-c", "magnesio"],
-    seoTitle: "Omega 3 1000 mg | Meravia Farma",
+    seoTitle: "Omega 3 1000 mg | Saludonnet",
     seoDescription: "Complemento alimenticio con EPA y DHA. Producto de parafarmacia de libre acceso.",
   },
   {
@@ -451,7 +451,7 @@ const products = [
     ingredients: "Citrato de magnesio",
     concentration: "375 mg",
     format: "90 comprimidos",
-    manufacturer: "Meravia Farma Demo",
+    manufacturer: "Saludonnet Demo",
     image: "/images/products/magnesio.svg",
     saleEnabled: true,
     status: "ACTIVE",
@@ -466,7 +466,7 @@ const products = [
       ["Aviso", "No es un medicamento"],
     ],
     related: ["vitamina-c", "omega-3"],
-    seoTitle: "Magnesio 375 mg | Meravia Farma",
+    seoTitle: "Magnesio 375 mg | Saludonnet",
     seoDescription: "Complemento alimenticio de citrato de magnesio. Producto de parafarmacia de libre acceso.",
   },
 ];
@@ -478,7 +478,7 @@ const longDescription = (name, ingredient, manufacturer, format) => `
 <h2>Información de seguridad</h2>
 <p>No utilices este producto si tienes alergia a alguno de sus componentes. Consulta con un médico o farmacéutico si estás embarazada, en periodo de lactancia, tomas otros medicamentos o tienes alguna condición de salud.</p>
 <h2>Uso responsable</h2>
-<p>Los medicamentos sujetos a prescripción no deben adquirirse por internet sin la intervención de un profesional sanitario. Meravia Farma mantiene este catálogo con finalidad informativa y no habilita la venta de productos sujetos a prescripción.</p>
+<p>Los medicamentos sujetos a prescripción no deben adquirirse por internet sin la intervención de un profesional sanitario. Saludonnet mantiene este catálogo con finalidad informativa y no habilita la venta de productos sujetos a prescripción.</p>
 `;
 
 const blogCategories = [
@@ -758,37 +758,37 @@ const faqs = [
   ["¿Necesito cuenta para hacer un pedido?", "No. Los pedidos se realizan como invitado: solo necesitas nombre, teléfono, correo electrónico y dirección de entrega.", "pedidos"],
   ["¿Cuáles son los gastos de envío?", "Los gastos de envío se calculan según el destino y el método seleccionado. La configuración puede incluir envío gratuito a partir de un importe determinado. El importe se muestra antes de confirmar.", "envios"],
   ["¿Qué diferencia hay entre parafarmacia y farmacia?", "La farmacia dispensa medicamentos, incluidos los sujetos a prescripción, bajo la supervisión de un farmacéutico titulado. La parafarmacia comercializa productos de libre acceso.", "general"],
-  ["¿Cómo están protegidos mis datos personales?", "Los datos se tratan conforme al RGPD y la LOPDGDD. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a hola@meraviafarma.com.", "privacidad"],
+  ["¿Cómo están protegidos mis datos personales?", "Los datos se tratan conforme al RGPD y la LOPDGDD. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a infosaludonnet@saludonnet24.es.", "privacidad"],
   ["¿Necesito crear una cuenta para comprar?", "No. Puedes completar el pedido como invitado. Solo necesitas introducir tu dirección de entrega y un teléfono de contacto para coordinar la entrega.", "pedidos"],
   ["¿Cuánto tarda el envío?", "El plazo orientativo es de 24 horas laborables en la Península, con posibles variaciones en islas y Ceuta y Melilla. Consulta la configuración de envíos vigente.", "envios"],
-  ["¿Es seguro comprar en Meravia Farma?", "La tienda utiliza conexión cifrada y aplica medidas de seguridad para proteger los datos. No se almacenan datos de tarjeta porque el método inicial es el pago contra reembolso.", "seguridad"],
+  ["¿Es seguro comprar en Saludonnet?", "La tienda utiliza conexión cifrada y aplica medidas de seguridad para proteger los datos. No se almacenan datos de tarjeta porque el método inicial es el pago contra reembolso.", "seguridad"],
   ["¿Qué tipo de productos venden?", "El catálogo incluye productos de parafarmacia de libre acceso. Los productos sujetos a prescripción se muestran únicamente con finalidad informativa y no se habilitan para la venta online.", "productos"],
-  ["¿Tienes una pregunta que no aparece aquí?", "Escríbenos a hola@meraviafarma.com y te respondemos en un plazo de 24-48 h laborables. Incluye tu número de pedido si la consulta está relacionada con un pedido en curso.", "general"],
+  ["¿Tienes una pregunta que no aparece aquí?", "Escríbenos a infosaludonnet@saludonnet24.es y te respondemos en un plazo de 24-48 h laborables. Incluye tu número de pedido si la consulta está relacionada con un pedido en curso.", "general"],
 ];
 
 const emailTemplates = [
   {
     key: "order-confirmation",
     name: "Confirmación de pedido",
-    subject: "Pedido {{orderNumber}} confirmado · Meravia Farma",
+    subject: "Pedido {{orderNumber}} confirmado · Saludonnet",
     html: "<h1>Gracias por tu pedido, {{firstName}}</h1><p>Hemos recibido tu pedido <strong>{{orderNumber}}</strong> por un importe de {{total}}.</p><p>Te avisaremos cuando salga de nuestro almacén.</p>",
   },
   {
     key: "order-status-update",
     name: "Actualización de estado",
-    subject: "Tu pedido {{orderNumber}} está {{status}} · Meravia Farma",
+    subject: "Tu pedido {{orderNumber}} está {{status}} · Saludonnet",
     html: "<h1>Tu pedido avanza</h1><p>El pedido <strong>{{orderNumber}}</strong> ha pasado al estado <strong>{{status}}</strong>.</p>",
   },
   {
     key: "contact-message",
     name: "Confirmación de contacto",
-    subject: "Hemos recibido tu mensaje · Meravia Farma",
+    subject: "Hemos recibido tu mensaje · Saludonnet",
     html: "<h1>Gracias por escribirnos, {{name}}</h1><p>Responderemos a tu consulta en un plazo de 24-48 h laborables.</p>",
   },
   {
     key: "newsletter-welcome",
     name: "Bienvenida a la newsletter",
-    subject: "Bienvenido/a a Meravia Farma",
+    subject: "Bienvenido/a a Saludonnet",
     html: "<h1>Gracias por suscribirte</h1><p>Recibirás novedades y guías de bienestar. Puedes darte de baja cuando quieras.</p>",
   },
   {
@@ -832,7 +832,7 @@ const rolePermissions = {
 };
 
 async function main() {
-  console.log("Seeding Meravia Farma…");
+  console.log("Seeding Saludonnet…");
 
   for (const [slug, name, position] of blogCategories) {
     await prisma.blogCategory.upsert({
@@ -980,7 +980,7 @@ async function main() {
         status: "PUBLISHED",
         featured: Boolean(post.featured),
         publishedAt: new Date(Date.UTC(2026, 0, 10 + i)),
-        seoTitle: `${post.title} | Meravia Farma`,
+        seoTitle: `${post.title} | Saludonnet`,
         seoDescription: post.excerpt,
         canonicalUrl: `/consejos/${post.slug}`,
       },
@@ -995,7 +995,7 @@ async function main() {
         status: "PUBLISHED",
         featured: Boolean(post.featured),
         publishedAt: new Date(Date.UTC(2026, 0, 10 + i)),
-        seoTitle: `${post.title} | Meravia Farma`,
+        seoTitle: `${post.title} | Saludonnet`,
         seoDescription: post.excerpt,
         canonicalUrl: `/consejos/${post.slug}`,
       },
@@ -1003,7 +1003,7 @@ async function main() {
   }
 
   const settings = {
-    "site.name": ["Meravia Farma", "general", "Nombre del sitio", "text"],
+    "site.name": ["Saludonnet", "general", "Nombre del sitio", "text"],
     "site.tagline": ["Tu parafarmacia. Productos e información en un solo lugar.", "general", "Tagline", "text"],
     "site.description": [
       "Catálogo informativo de parafarmacia y salud sexual masculina. Consulta composición, presentaciones, fabricante y disponibilidad.",
@@ -1011,7 +1011,7 @@ async function main() {
       "Descripción",
       "textarea",
     ],
-    "site.email": ["hola@meraviafarma.com", "contact", "Email de contacto", "text"],
+    "site.email": ["infosaludonnet@saludonnet24.es", "contact", "Email de contacto", "text"],
     "site.phone": ["", "contact", "Teléfono", "text"],
     "site.address": ["España", "contact", "Dirección", "text"],
     "site.announcement": [
@@ -1031,7 +1031,7 @@ async function main() {
       "textarea",
     ],
     "site.shippingMessage": ["Envío gratuito en la Península", "shipping", "Mensaje de envío", "text"],
-    "site.legalName": ["Meravia Farma — Proyecto de demostración", "legal", "Nombre legal", "text"],
+    "site.legalName": ["Saludonnet — Proyecto de demostración", "legal", "Nombre legal", "text"],
     "site.legalNif": ["No disponible (demo)", "legal", "NIF/CIF", "text"],
     "site.social.instagram": ["#", "social", "Instagram", "url"],
     "site.social.facebook": ["#", "social", "Facebook", "url"],
@@ -1043,7 +1043,7 @@ async function main() {
       "Texto newsletter",
       "textarea",
     ],
-    "seo.title": ["Meravia Farma | Catálogo de productos", "seo", "Meta título", "text"],
+    "seo.title": ["Saludonnet | Catálogo de productos", "seo", "Meta título", "text"],
     "seo.description": [
       "Parafarmacia online en España. Consulta información sobre Viagra Genérico, Cialis Genérico, Kamagra y Dapoxetina: composición, concentraciones, presentaciones y disponibilidad.",
       "seo",
@@ -1053,7 +1053,7 @@ async function main() {
     "seo.robots": ["index, follow", "seo", "Robots", "text"],
     "seo.canonical": ["http://localhost:3000", "seo", "URL canónica", "url"],
     "email.provider": ["outbox", "email", "Proveedor de email", "select"],
-    "email.from": ["Meravia Farma <no-reply@example.com>", "email", "Remitente", "text"],
+    "email.from": ["Saludonnet <infosaludonnet@saludonnet24.es>", "email", "Remitente", "text"],
     "shipping.freeThreshold": ["0", "shipping", "Umbral de envío gratuito", "number"],
     "shipping.estimatedDelivery": ["24-48 h laborables", "shipping", "Plazo estimado", "text"],
     "shipping.returnsDays": ["14", "shipping", "Días de devolución", "number"],
@@ -1173,13 +1173,13 @@ async function main() {
   }
 
   const superRole = await prisma.role.findUnique({ where: { name: "SUPER_ADMIN" } });
-  const adminEmail = process.env.SEED_ADMIN_EMAIL || "admin@meravia.local";
+  const adminEmail = process.env.SEED_ADMIN_EMAIL || "infosaludonnet@saludonnet24.es";
   const adminPassword = process.env.SEED_ADMIN_PASSWORD || "Admin123!";
   const passwordHash = await bcrypt.hash(adminPassword, 12);
   const adminUser = await prisma.user.upsert({
     where: { email: adminEmail },
-    update: { name: "Administrador Meravia", passwordHash },
-    create: { email: adminEmail, name: "Administrador Meravia", passwordHash },
+    update: { name: "Administrador Saludonnet", passwordHash },
+    create: { email: adminEmail, name: "Administrador Saludonnet", passwordHash },
   });
   await prisma.adminUser.upsert({
     where: { userId: adminUser.id },

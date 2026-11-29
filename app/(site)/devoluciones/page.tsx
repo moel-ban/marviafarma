@@ -5,7 +5,7 @@ import { CheckCircle2, Clock, Mail, RotateCcw, XCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Devoluciones",
   description:
-    "Política de devoluciones y derecho de desistimiento de 14 días de Meravia Farma.",
+    "Política de devoluciones y derecho de desistimiento de 14 días de Saludonnet.",
 };
 
 export default function ReturnsPage() {
@@ -47,13 +47,13 @@ export default function ReturnsPage() {
                   que hayan sido abiertos o manipulados, salvo defecto de fabricación.
                 </p>
                 <p>
-                  Antes de devolver un producto, escríbenos a hola@meraviafarma.com indicando el número
+                  Antes de devolver un producto, escríbenos a infosaludonnet@saludonnet24.es indicando el número
                   de pedido, el producto y el motivo. Te confirmaremos la dirección de devolución y las
                   instrucciones aplicables.
                 </p>
                 <p>
                   Los gastos de devolución corren a cargo del cliente, salvo que el producto presente un
-                  defecto, haya llegado dañado o se haya enviado por error. En esos casos, Meravia Farma
+                  defecto, haya llegado dañado o se haya enviado por error. En esos casos, Saludonnet
                   asume el coste y coordina la recogida.
                 </p>
               </div>
@@ -65,7 +65,7 @@ export default function ReturnsPage() {
               </h2>
               <ol className="mt-5 space-y-4">
                 {[
-                  ["Escríbenos", "Envía un correo a hola@meraviafarma.com con el número de pedido y el motivo de la devolución."],
+                  ["Escríbenos", "Envía un correo a infosaludonnet@saludonnet24.es con el número de pedido y el motivo de la devolución."],
                   ["Recibe instrucciones", "Te confirmaremos si la devolución es válida y la dirección de envío."],
                   ["Envía el producto", "Empaqueta el producto sin abrir y con el embalaje original. Conserva el justificante de envío."],
                   ["Revisión y reembolso", "Cuando recibamos el producto, comprobaremos su estado y tramitaremos el reembolso en un plazo máximo de 14 días."],
@@ -147,10 +147,10 @@ export default function ReturnsPage() {
                 Escríbenos con el número de pedido y el motivo.
               </p>
               <a
-                href="mailto:hola@meraviafarma.com"
+                href="mailto:infosaludonnet@saludonnet24.es"
                 className="mt-3 inline-flex text-xs font-bold underline underline-offset-2"
               >
-                hola@meraviafarma.com
+                infosaludonnet@saludonnet24.es
               </a>
             </div>
             <div className="rounded-2xl border border-line bg-white p-6 shadow-sm">

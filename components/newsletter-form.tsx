@@ -48,7 +48,7 @@ export function NewsletterForm({ source = "homepage" }: { source?: string }) {
         </p>
       ) : null}
       <p className="mt-3 text-xs leading-5 text-white/45">
-        Al suscribirte, aceptas recibir comunicaciones opcionales de Meravia Farma. Puedes darte de
+        Al suscribirte, aceptas recibir comunicaciones opcionales de Saludonnet. Puedes darte de
         baja en cualquier momento.
       </p>
     </form>

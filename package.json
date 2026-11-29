@@ -1,8 +1,8 @@
 {
-  "name": "meravia-farma-reconstruction",
+  "name": "saludonnet",
   "version": "1.0.0",
   "private": true,
-  "description": "Full-stack reconstruction of meraviafarma.com with a compliance-first catalogue and commerce engine.",
+  "description": "Full-stack reconstruction of saludonnet24.es with a compliance-first catalogue and commerce engine.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

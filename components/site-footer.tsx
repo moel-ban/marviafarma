@@ -110,7 +110,7 @@ export function SiteFooter({
         </div>
 
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Meravia Farma. Todos los derechos reservados.</p>
+          <p>© 2026 Saludonnet. Todos los derechos reservados.</p>
           <p className="flex flex-wrap gap-4">
             <Link className="hover:text-white" href="/terminos">
               Condiciones

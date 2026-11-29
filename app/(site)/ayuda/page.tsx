@@ -20,7 +20,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Centro de ayuda",
   description:
-    "Respuestas sobre pedidos, envíos, devoluciones y pago contra reembolso en Meravia Farma.",
+    "Respuestas sobre pedidos, envíos, devoluciones y pago contra reembolso en Saludonnet.",
 };
 
 type SearchParams = Promise<{ q?: string }>;
@@ -75,7 +75,7 @@ const helpFaqs = [
     category: "pedidos",
     question: "¿Puedo modificar o cancelar un pedido?",
     answer:
-      "Escríbenos lo antes posible a hola@meraviafarma.com indicando el número de pedido. Si aún no ha salido del almacén, intentaremos modificarlo o cancelarlo. Una vez enviado, deberás seguir el proceso de devolución.",
+      "Escríbenos lo antes posible a infosaludonnet@saludonnet24.es indicando el número de pedido. Si aún no ha salido del almacén, intentaremos modificarlo o cancelarlo. Una vez enviado, deberás seguir el proceso de devolución.",
   },
   {
     category: "pedidos",
@@ -111,7 +111,7 @@ const helpFaqs = [
     category: "devoluciones",
     question: "¿Quién asume los gastos de devolución?",
     answer:
-      "Los gastos de devolución corren a cargo del cliente, salvo que el producto presente un defecto o se haya enviado por error. En ese caso, Meravia Farma asume el coste y coordina la recogida.",
+      "Los gastos de devolución corren a cargo del cliente, salvo que el producto presente un defecto o se haya enviado por error. En ese caso, Saludonnet asume el coste y coordina la recogida.",
   },
   {
     category: "pagos",
@@ -129,7 +129,7 @@ const helpFaqs = [
     category: "privacidad",
     question: "¿Cómo ejercito mis derechos de protección de datos?",
     answer:
-      "Puedes solicitar acceso, rectificación, supresión, oposición, limitación o portabilidad escribiendo a hola@meraviafarma.com. Responderemos en el plazo previsto por el RGPD. Consulta la política de privacidad para más detalle.",
+      "Puedes solicitar acceso, rectificación, supresión, oposición, limitación o portabilidad escribiendo a infosaludonnet@saludonnet24.es. Responderemos en el plazo previsto por el RGPD. Consulta la política de privacidad para más detalle.",
   },
   {
     category: "productos",
@@ -179,8 +179,8 @@ export default async function HelpPage({ searchParams }: { searchParams: SearchP
             <p className="mt-4 text-sm leading-7 text-muted sm:text-base">
               Encuentra respuestas sobre pedidos, envíos, devoluciones y pago contra reembolso. Si no
               encuentras lo que buscas, escríbenos a{" "}
-              <a href="mailto:hola@meraviafarma.com" className="font-bold text-green-700">
-                hola@meraviafarma.com
+              <a href="mailto:infosaludonnet@saludonnet24.es" className="font-bold text-green-700">
+                infosaludonnet@saludonnet24.es
               </a>
               .
             </p>

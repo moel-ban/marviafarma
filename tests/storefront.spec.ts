@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 test("public navigation and catalog", async ({ page }) => {
   await page.goto("/");
-  await expect(page).toHaveTitle(/Meravia Farma/i);
+  await expect(page).toHaveTitle(/Saludonnet/i);
   await page.getByRole("link", { name: /catálogo|productos/i }).first().click();
   await expect(page).toHaveURL(/parafarmacia/);
   await expect(page.locator("h1")).toBeVisible();

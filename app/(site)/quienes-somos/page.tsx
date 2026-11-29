@@ -5,7 +5,7 @@ import { ArrowRight, BadgeCheck, BookOpen, Mail, ShieldCheck, Users } from "luci
 export const metadata: Metadata = {
   title: "Quiénes somos",
   description:
-    "Información sobre el equipo editorial de Meravia Farma, nuestra misión y los criterios con los que elaboramos nuestros contenidos.",
+    "Información sobre el equipo editorial de Saludonnet, nuestra misión y los criterios con los que elaboramos nuestros contenidos.",
 };
 
 export default function AboutPage() {
@@ -26,7 +26,7 @@ export default function AboutPage() {
               Información clara, sin promesas engañosas.
             </h1>
             <p className="mt-4 text-sm leading-7 text-muted sm:text-base">
-              Meravia Farma nació con el objetivo de ofrecer un catálogo de parafarmacia transparente y
+              Saludonnet nació con el objetivo de ofrecer un catálogo de parafarmacia transparente y
               bien organizado. Mostramos información clara sobre composición, presentaciones, principio
               activo y disponibilidad, sin publicidad encubierta ni información engañosa.
             </p>
@@ -60,7 +60,7 @@ export default function AboutPage() {
               </h2>
               <div className="prose-content mt-3">
                 <p>
-                  Los contenidos de Meravia Farma son elaborados por un equipo editorial especializado
+                  Los contenidos de Saludonnet son elaborados por un equipo editorial especializado
                   en salud sexual masculina, farmacología y comunicación científica. Nos apoyamos en
                   fuentes de referencia oficial para contrastar la información.
                 </p>
@@ -119,10 +119,10 @@ export default function AboutPage() {
                 ¿Has detectado un error o quieres proponer una corrección?
               </p>
               <a
-                href="mailto:hola@meraviafarma.com"
+                href="mailto:infosaludonnet@saludonnet24.es"
                 className="mt-3 inline-flex text-xs font-bold text-green-700 underline underline-offset-2"
               >
-                hola@meraviafarma.com
+                infosaludonnet@saludonnet24.es
               </a>
             </div>
             <div className="rounded-2xl bg-green-50 p-6 text-green-700">

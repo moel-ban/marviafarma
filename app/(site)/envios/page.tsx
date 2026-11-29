@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Envíos y entregas",
   description:
-    "Zonas de cobertura, plazos y costes de envío de Meravia Farma, con pago contra reembolso.",
+    "Zonas de cobertura, plazos y costes de envío de Saludonnet, con pago contra reembolso.",
 };
 
 export default async function ShippingPage() {
@@ -124,7 +124,7 @@ export default async function ShippingPage() {
                 </p>
                 <p>
                   Si el paquete llega dañado, no lo aceptes sin comprobar el estado o indícalo al
-                  transportista. Después, escríbenos a hola@meraviafarma.com con el número de pedido y
+                  transportista. Después, escríbenos a infosaludonnet@saludonnet24.es con el número de pedido y
                   fotografías para que podamos ayudarte.
                 </p>
                 <p>

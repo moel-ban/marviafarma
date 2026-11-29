@@ -267,7 +267,7 @@ export async function placeOrder(_prev: FormState, formData: FormData): Promise<
       });
 
       await queueTemplateEmail({
-        to: process.env.SEED_ADMIN_EMAIL || "admin@meravia.local",
+        to: process.env.SEED_ADMIN_EMAIL || "infosaludonnet@saludonnet24.es",
         templateKey: "admin-new-order",
         vars: {
           orderNumber: order.orderNumber,
@@ -290,7 +290,7 @@ export async function placeOrder(_prev: FormState, formData: FormData): Promise<
       return {
         ok: false,
         message:
-          "No hemos podido crear el pedido. Inténtalo de nuevo en unos instantes o escríbenos a hola@meraviafarma.com.",
+          "No hemos podido crear el pedido. Inténtalo de nuevo en unos instantes o escríbenos a infosaludonnet@saludonnet24.es.",
       };
     }
   }

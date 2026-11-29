@@ -41,7 +41,7 @@ export async function subscribeNewsletter(_prev: FormState, formData: FormData):
     to: email,
     templateKey: "newsletter-welcome",
     vars: { email },
-    fallbackSubject: "Bienvenido/a a Meravia Farma",
+    fallbackSubject: "Bienvenido/a a Saludonnet",
     fallbackHtml: "<h1>Gracias por suscribirte</h1>",
   });
 
@@ -74,15 +74,15 @@ export async function sendContactMessage(_prev: FormState, formData: FormData): 
     to: email,
     templateKey: "contact-message",
     vars: { name },
-    fallbackSubject: "Hemos recibido tu mensaje · Meravia Farma",
+    fallbackSubject: "Hemos recibido tu mensaje · Saludonnet",
     fallbackHtml: `<h1>Gracias por escribirnos, {{name}}</h1><p>Responderemos en 24-48 h laborables.</p>`,
   });
 
   await queueTemplateEmail({
-    to: process.env.SEED_ADMIN_EMAIL || "admin@meravia.local",
+    to: process.env.SEED_ADMIN_EMAIL || "infosaludonnet@saludonnet24.es",
     templateKey: "contact-message",
     vars: { name },
-    fallbackSubject: `Nuevo mensaje de ${name} · Meravia Farma`,
+    fallbackSubject: `Nuevo mensaje de ${name} · Saludonnet`,
     fallbackHtml: `<p>${fullMessage}</p>`,
   });
 

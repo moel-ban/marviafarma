@@ -89,7 +89,7 @@ export default async function OrderPage({
             {cancelled ? (
               <div className="mt-4 rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
                 Este pedido está {orderStatusLabel[order.status].toLowerCase()}. Escríbenos a
-                hola@meraviafarma.com si necesitas más información.
+                infosaludonnet@saludonnet24.es si necesitas más información.
               </div>
             ) : (
               <ol className="mt-5 grid gap-3 sm:grid-cols-5">
@@ -247,7 +247,7 @@ export default async function OrderPage({
           <div className="mt-4 rounded-2xl bg-green-50 p-4 text-xs leading-6 text-green-700">
             <p className="font-bold">¿Necesitas modificar algo?</p>
             <p className="mt-1">
-              Escríbenos a hola@meraviafarma.com indicando el número {order.orderNumber} lo antes
+              Escríbenos a infosaludonnet@saludonnet24.es indicando el número {order.orderNumber} lo antes
               posible. Si el pedido aún no ha salido, intentaremos ayudarte.
             </p>
           </div>

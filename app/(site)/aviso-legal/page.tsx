@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Aviso legal",
-  description: "Información legal sobre el titular y el uso del sitio web de Meravia Farma.",
+  description: "Información legal sobre el titular y el uso del sitio web de Saludonnet.",
 };
 
 export default function LegalNoticePage() {
@@ -16,13 +16,13 @@ export default function LegalNoticePage() {
       <h2>1. Titular del sitio</h2>
       <p>
         Este sitio web es una reconstrucción técnica con fines de demostración. El nombre comercial
-        utilizado es «Meravia Farma». Los datos identificativos completos del titular (denominación
+        utilizado es «Saludonnet». Los datos identificativos completos del titular (denominación
         social, NIF/CIF, domicilio social y registro) no están disponibles en este entorno y no se
         inventan en ninguna página.
       </p>
       <p>
         Para cualquier consulta relacionada con el sitio puedes escribir a{" "}
-        <a href="mailto:hola@meraviafarma.com">hola@meraviafarma.com</a>.
+        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>.
       </p>
 
       <h2>2. Objeto</h2>
@@ -51,7 +51,7 @@ export default function LegalNoticePage() {
       <p>
         Se adoptan medidas razonables para mantener la información actualizada, pero no se garantiza la
         ausencia de errores. La disponibilidad, composición y condiciones de dispensación de cada
-        producto deben verificarse con el fabricante y con un profesional sanitario. Meravia Farma no
+        producto deben verificarse con el fabricante y con un profesional sanitario. Saludonnet no
         será responsable de decisiones tomadas exclusivamente a partir de la información divulgativa del
         sitio.
       </p>

@@ -284,7 +284,7 @@ export default async function HomePage() {
       <section className="section-pad bg-white">
         <div className="container-shell">
           <div className="max-w-2xl">
-            <p className="section-kicker">Catálogo Meravia Farma</p>
+            <p className="section-kicker">Catálogo Saludonnet</p>
             <h2 className="section-heading text-balance mt-3">
               Información organizada para consultar cada producto.
             </h2>

@@ -247,7 +247,7 @@ export function AdminShell({
             </button>
             <div className="min-w-0 flex-1">
               <p className="truncate text-xs font-semibold text-muted">Panel de administración</p>
-              <p className="truncate text-sm font-bold text-navy-950">Meravia Farma</p>
+              <p className="truncate text-sm font-bold text-navy-950">Saludonnet</p>
             </div>
             {pendingOrders > 0 ? (
               <Link

@@ -29,7 +29,7 @@ export function LoginForm({ next }: { next: string }) {
             type="email"
             required
             autoComplete="username"
-            placeholder="admin@meravia.local"
+            placeholder="infosaludonnet@saludonnet24.es"
             className="field-input pl-10"
           />
         </div>

@@ -7,7 +7,7 @@
 3. Ejecuta `npm run setup` para iniciar PostgreSQL embebido, generar Prisma, aplicar el esquema y sembrar datos.
 4. Ejecuta `npm run dev`.
 
-Credenciales seed locales: `admin@meravia.local` / `Admin123!`. Cámbialas antes de desplegar.
+Define `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD` only in your local environment or hosting provider. Never commit production credentials.
 
 ## Producción
 

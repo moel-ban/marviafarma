@@ -4,7 +4,7 @@ import { LegalPage } from "@/components/legal-page";
 export const metadata: Metadata = {
   title: "Política de privacidad",
   description:
-    "Información sobre el tratamiento de datos personales en Meravia Farma conforme al RGPD y la LOPDGDD.",
+    "Información sobre el tratamiento de datos personales en Saludonnet conforme al RGPD y la LOPDGDD.",
 };
 
 export default function PrivacyPage() {
@@ -18,7 +18,7 @@ export default function PrivacyPage() {
       <p>
         El responsable del tratamiento es el titular del sitio. En este entorno de demostración no se
         dispone de los datos identificativos completos. Para cualquier cuestión relacionada con
-        privacidad, contacta en <a href="mailto:hola@meraviafarma.com">hola@meraviafarma.com</a>.
+        privacidad, contacta en <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>.
       </p>
 
       <h2>2. Datos que tratamos</h2>
@@ -75,7 +75,7 @@ export default function PrivacyPage() {
       <p>
         Puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación del
         tratamiento y portabilidad escribiendo a{" "}
-        <a href="mailto:hola@meraviafarma.com">hola@meraviafarma.com</a>. También puedes retirar el
+        <a href="mailto:infosaludonnet@saludonnet24.es">infosaludonnet@saludonnet24.es</a>. También puedes retirar el
         consentimiento para comunicaciones comerciales en cualquier momento. Si consideras que el
         tratamiento no se ajusta a la normativa, puedes presentar una reclamación ante la Agencia
         Española de Protección de Datos.

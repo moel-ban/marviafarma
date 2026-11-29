@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Política de cookies",
-  description: "Información sobre las cookies utilizadas en Meravia Farma y cómo gestionarlas.",
+  description: "Información sobre las cookies utilizadas en Saludonnet y cómo gestionarlas.",
 };
 
 export default function CookiesPage() {
