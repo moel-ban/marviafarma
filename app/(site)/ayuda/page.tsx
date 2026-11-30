@@ -18,6 +18,7 @@ import { FaqAccordion } from "@/components/faq-accordion";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/ayuda" },
   title: "Centro de ayuda",
   description:
     "Respuestas sobre pedidos, envíos, devoluciones y pago contra reembolso en Saludonnet.",

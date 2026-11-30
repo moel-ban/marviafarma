@@ -69,10 +69,10 @@ const categories = [
   },
 ];
 
-const standardVariants = (sku, label = "Unidades") => [
+const standardVariants = (sku, label = "Unidades", freePack = false) => [
   { name: `10 ${label}`, sku: `${sku}-10`, price: "44.95", compareAtPrice: "64.00", units: 10, position: 0, stock: 60 },
   { name: `20 ${label}`, sku: `${sku}-20`, price: "59.95", compareAtPrice: "79.95", units: 20, position: 1, stock: 48, isDefault: true },
-  { name: `30 ${label}`, sku: `${sku}-30`, price: "89.95", compareAtPrice: "119.95", units: 30, position: 2, stock: 30 },
+  { name: freePack ? "30 + 10 GRATIS" : `30 ${label}`, sku: `${sku}-30`, price: "89.95", compareAtPrice: "119.95", units: freePack ? 40 : 30, position: 2, stock: 30 },
 ];
 
 const products = [
@@ -92,14 +92,14 @@ const products = [
     image: "/images/products/cenforce-100-mg.webp",
     featured: true,
     badge: "Oferta",
-    variants: standardVariants("CEN-100"),
+    variants: standardVariants("CEN-100", "Unidades", true),
     attributes: [
       ["Producto", "Cenforce 100 mg"],
       ["Principio activo", "Sildenafilo"],
       ["Concentración", "100 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
+      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["cenforce-150-mg", "cenforce-200-mg", "cenforce-d"],
     seoTitle: "Cenforce 100 mg: información, composición y presentaciones | Saludonnet",
@@ -121,14 +121,14 @@ const products = [
     manufacturer: "Centurion Laboratories",
     image: "/images/products/cenforce-150-mg.webp",
     badge: "Oferta",
-    variants: standardVariants("CEN-150"),
+    variants: standardVariants("CEN-150", "Unidades", true),
     attributes: [
       ["Producto", "Cenforce 150 mg"],
       ["Principio activo", "Sildenafilo"],
       ["Concentración", "150 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
+       ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["cenforce-100-mg", "cenforce-200-mg", "cenforce-d"],
     seoTitle: "Cenforce 150 mg: información, composición y presentaciones | Saludonnet",
@@ -187,7 +187,7 @@ const products = [
       ["Concentración", "100 mg + 60 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
+        ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["cenforce-100-mg", "super-kamagra", "cenforce-150-mg"],
     seoTitle: "Cenforce D: información, composición y presentaciones | Saludonnet",
@@ -210,14 +210,14 @@ const products = [
     image: "/images/products/vidalista-20-mg.webp",
     featured: true,
     badge: "Oferta",
-    variants: standardVariants("VID-20"),
+    variants: standardVariants("VID-20", "Unidades", true),
     attributes: [
       ["Producto", "Vidalista 20 mg"],
       ["Principio activo", "Tadalafilo"],
       ["Concentración", "20 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
+      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
     ],
     related: ["vidalista-40-mg", "vidalista-60-mg", "vidalista-80-mg"],
     seoTitle: "Vidalista 20 mg: información, composición y presentaciones | Saludonnet",
@@ -275,7 +275,7 @@ const products = [
       ["Concentración", "60 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
+       ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-20-mg", "vidalista-40-mg", "vidalista-80-mg"],
     seoTitle: "Vidalista 60 mg: información, composición y presentaciones | Saludonnet",
@@ -676,6 +676,148 @@ const faqs = [
   ["¿Tienes una pregunta que no aparece aquí?", "Escríbenos a saludonnet@saludonnet24.es y te respondemos en un plazo de 24-48 h laborables. Incluye tu número de pedido si la consulta está relacionada con un pedido en curso.", "general"],
 ];
 
+const blogProductLinks = {
+  "sildenafilo": ["/parafarmacia/viagra-generico/cenforce-100-mg", "Cenforce 100 mg"],
+  "viagra": ["/parafarmacia/viagra-generico/cenforce-100-mg", "Cenforce 100 mg"],
+  "tadalafilo": ["/parafarmacia/cialis-generico/vidalista-20-mg", "Vidalista 20 mg"],
+  "comparativas": ["/parafarmacia/cialis-generico/vidalista-20-mg", "Vidalista 20 mg"],
+  "kamagra": ["/parafarmacia/kamagra/kamagra-oral-jelly", "Kamagra Oral Jelly"],
+  "dapoxetina": ["/parafarmacia/kamagra/super-kamagra", "Super Kamagra"],
+  "guias-de-productos": ["/parafarmacia/viagra-generico/cenforce-100-mg", "Cenforce 100 mg"],
+  "tratamientos": ["/parafarmacia/viagra-generico/cenforce-100-mg", "Cenforce 100 mg"],
+  "salud-sexual-masculina": ["/parafarmacia", "catálogo de parafarmacia"],
+  "bienestar": ["/parafarmacia", "catálogo de parafarmacia"],
+  "hormonas": ["/parafarmacia", "catálogo de parafarmacia"],
+};
+
+const longFormProfiles = {
+  "disfuncion-erectil": {
+    focus: "la dificultad persistente para conseguir o mantener una erección",
+    audience: "una persona que quiere entender el problema sin sacar conclusiones precipitadas",
+    question: "si los episodios aparecen solo en determinadas circunstancias o también cuando existe deseo y tranquilidad",
+    check: "la duración del problema, los medicamentos habituales, el descanso, el consumo de tabaco y alcohol y la salud cardiovascular",
+    action: "anotar cuándo ocurre, qué factores estaban presentes y qué preguntas conviene llevar a una consulta",
+    caution: "un episodio aislado no permite establecer un diagnóstico ni justifica iniciar un tratamiento por cuenta propia",
+    terms: ["causas vasculares", "factores psicológicos", "medicamentos", "hábitos", "valoración clínica", "comunicación de pareja"],
+  },
+  "que-es-sildenafilo": {
+    focus: "el sildenafilo como principio activo y la información que debe revisarse antes de considerarlo",
+    audience: "una persona que busca una explicación clara sobre el mecanismo, las presentaciones y la seguridad",
+    question: "qué otros medicamentos toma la persona y si existen antecedentes cardiovasculares, visuales o de presión arterial",
+    check: "el principio activo, la concentración, el fabricante, la presentación y las condiciones legales de dispensación",
+    action: "preparar una lista completa de medicamentos y consultar a un médico o farmacéutico",
+    caution: "no se debe interpretar una ficha de catálogo como una pauta, una prescripción o una garantía de resultado",
+    terms: ["inhibidores de la PDE5", "estimulación sexual", "interacciones", "nitratos", "efectos adversos", "uso responsable"],
+  },
+  "tadalafilo": {
+    focus: "el tadalafilo y las variables que un profesional revisa cuando se estudia su posible uso",
+    audience: "una persona que quiere diferenciar el principio activo de una marca o de una promesa comercial",
+    question: "qué objetivo se busca, qué antecedentes existen y si la persona usa medicación para el corazón o la presión",
+    check: "la composición, la concentración, el fabricante, las advertencias y la procedencia de la información",
+    action: "comparar datos verificables y llevar las dudas a una consulta sanitaria individual",
+    caution: "la duración orientativa no significa que el efecto sea continuo ni que pueda tomarse sin supervisión",
+    terms: ["respuesta individual", "estimulación sexual", "contraindicaciones", "interacciones", "salud cardiovascular", "seguimiento"],
+  },
+  "sildenafilo-vs-tadalafilo": {
+    focus: "la comparación responsable entre sildenafilo y tadalafilo sin convertirla en una elección automática",
+    audience: "una persona que necesita ordenar diferencias de principio activo, duración y contexto de uso",
+    question: "qué diferencia práctica busca la persona y qué factores clínicos podrían hacer preferible una opción u otra",
+    check: "la dosis indicada, las interacciones, el tiempo previsto, la tolerancia y las condiciones de dispensación",
+    action: "hacer una tabla de preguntas para el profesional en lugar de elegir por la concentración o el precio",
+    caution: "una comparación general no puede sustituir una historia clínica ni confirmar que un producto sea adecuado",
+    terms: ["familia farmacológica", "inicio orientativo", "duración orientativa", "tolerancia", "medicación concomitante", "decisión clínica"],
+  },
+  "cialis-vs-viagra": {
+    focus: "las diferencias entre las marcas Cialis y Viagra y sus principios activos correspondientes",
+    audience: "una persona que encuentra resultados comerciales distintos y necesita separar marca, principio activo y formato",
+    question: "si la búsqueda se refiere a una marca, a un principio activo o a una presentación concreta",
+    check: "la denominación, el principio activo, la concentración, el fabricante y la autorización aplicable",
+    action: "leer la ficha técnica correspondiente y consultar antes de cambiar de una opción a otra",
+    caution: "ni el nombre de una marca ni una concentración mayor demuestran que sea la mejor opción para una persona",
+    terms: ["marca comercial", "sildenafilo", "tadalafilo", "presentación", "trazabilidad", "consulta profesional"],
+  },
+  "que-es-dapoxetina": {
+    focus: "la dapoxetina y el abordaje prudente de la eyaculación precoz",
+    audience: "una persona que quiere comprender el problema sin reducirlo a una única causa o solución",
+    question: "desde cuándo ocurre, en qué situaciones aparece, cuánto malestar genera y qué expectativas tiene la pareja",
+    check: "otros medicamentos, antecedentes de salud mental y cardiovascular, consumo de alcohol y síntomas asociados",
+    action: "hablar con un profesional y considerar también educación sexual, comunicación y técnicas conductuales",
+    caution: "no se debe combinar medicación ni utilizar productos adquiridos sin trazabilidad para resolver una preocupación íntima",
+    terms: ["eyaculación precoz", "factores psicológicos", "factores físicos", "comunicación", "interacciones", "seguimiento"],
+  },
+  "kamagra-guia": {
+    focus: "las comprobaciones de seguridad, trazabilidad y legalidad relacionadas con la denominación Kamagra",
+    audience: "una persona que encuentra ofertas online y necesita reconocer señales de riesgo",
+    question: "quién fabrica el producto, qué contiene realmente, cómo se ha conservado y qué canal lo dispensa",
+    check: "el envase, el lote, la composición, el idioma, la autorización y la posibilidad de obtener asesoramiento profesional",
+    action: "evitar compras impulsivas y buscar un canal sanitario autorizado cuando exista una necesidad de tratamiento",
+    caution: "una fotografía, una reseña o un precio bajo no prueban autenticidad, calidad, seguridad ni legalidad",
+    terms: ["trazabilidad", "falsificación", "canal autorizado", "composición", "conservación", "riesgo de compra online"],
+  },
+  "cenforce-100-150-200": {
+    focus: "la comparación informativa de las concentraciones Cenforce 100, 150 y 200 mg",
+    audience: "una persona que observa varias presentaciones y puede confundir concentración con conveniencia",
+    question: "qué presentación ha indicado el profesional y si la persona entiende las diferencias entre concentración y cantidad",
+    check: "el principio activo, la concentración por unidad, el número de unidades, el fabricante y la dispensación",
+    action: "comparar únicamente los datos objetivos de las fichas y confirmar la opción con un profesional",
+    caution: "una concentración superior no debe interpretarse como una recomendación ni como una mejora automática",
+    terms: ["concentración", "cantidad por unidad", "presentación", "principio activo", "tolerancia", "supervisión"],
+  },
+  "vidalista-20-40-60-80": {
+    focus: "la forma responsable de comparar las presentaciones Vidalista de 20, 40, 60 y 80 mg",
+    audience: "una persona que necesita entender una gama de productos sin asumir que más miligramos es mejor",
+    question: "qué presentación figura en la indicación profesional y qué información falta antes de comparar",
+    check: "la concentración, el número de unidades, el fabricante, las advertencias y el canal de compra",
+    action: "usar una lista de comprobación y consultar cualquier cambio de presentación antes de realizarlo",
+    caution: "las concentraciones del catálogo no constituyen una escala de recomendación ni una pauta terapéutica",
+    terms: ["tadalafilo", "concentración", "formato", "presentación", "interacciones", "revisión sanitaria"],
+  },
+  "salud-sexual-masculina": {
+    focus: "la salud sexual masculina como parte del bienestar físico, emocional y relacional",
+    audience: "una persona que quiere cuidar sus hábitos y reconocer cuándo necesita orientación",
+    question: "qué cambio preocupa, desde cuándo ocurre, cómo afecta al bienestar y qué factores de salud pueden relacionarse",
+    check: "actividad física, sueño, estrés, tabaco, alcohol, medicación, salud cardiovascular y comunicación",
+    action: "establecer objetivos pequeños, registrar cambios y pedir ayuda cuando los síntomas persisten",
+    caution: "los hábitos saludables ayudan al bienestar, pero no sustituyen un diagnóstico ni garantizan resolver un síntoma",
+    terms: ["prevención", "hábitos", "salud cardiovascular", "sueño", "estrés", "consulta"],
+  },
+};
+
+const longFormAngles = [
+  "Cómo empezar a ordenar la información",
+  "Qué preguntas ayudan a describir la situación",
+  "Factores físicos que conviene revisar",
+  "Medicamentos, suplementos y posibles interacciones",
+  "Hábitos cotidianos y bienestar general",
+  "La importancia del contexto emocional",
+  "Cómo leer una ficha de producto",
+  "Qué significa comparar presentaciones",
+];
+
+function buildLongFormContent(post, profile) {
+  const sections = longFormAngles.map((heading, index) => {
+    const term = profile.terms[index % profile.terms.length];
+    const nextTerm = profile.terms[(index + 1) % profile.terms.length];
+    return `
+      <h2>${heading}</h2>
+      <p>${post.title} debe entenderse dentro de un contexto individual. Cuando una persona investiga ${profile.focus}, lo más útil es comenzar por describir la situación con palabras concretas, sin asumir que una búsqueda rápida ofrece un diagnóstico. El término ${term} puede ser relevante, pero solo adquiere sentido cuando se relaciona con antecedentes, síntomas, objetivos y medicamentos. La información general sirve para preparar preguntas y reconocer qué datos faltan; no sirve para sustituir una evaluación profesional.</p>
+      <p>Una conversación útil puede partir de esta pregunta: ${profile.question}. También conviene separar lo que la persona ha observado de lo que ha leído en una página, una publicidad o una experiencia ajena. La evolución en el tiempo, la frecuencia, las circunstancias y el impacto emocional aportan más contexto que una etiqueta aislada. Si existen cambios repentinos, dolor, malestar importante u otros síntomas, la prioridad es buscar orientación sanitaria y no continuar probando alternativas sin supervisión.</p>
+      <p>Al revisar la información, comprueba ${profile.check}. Es importante distinguir entre una marca, un principio activo, una concentración y una presentación, porque no son conceptos intercambiables. También conviene confirmar que los datos proceden de una fuente identificable y que el producto mantiene una trazabilidad razonable. En un catálogo informativo como el de Saludonnet, la composición y el formato ayudan a organizar la consulta, pero no determinan por sí solos qué puede utilizar una persona.</p>
+      <p>Una forma práctica de avanzar consiste en ${profile.action}. Puede ayudar anotar preguntas, tratamientos actuales, alergias conocidas y antecedentes relevantes. Ese registro facilita que la consulta sea más precisa y evita olvidar información importante por vergüenza o falta de tiempo. El objetivo no es llegar a una conclusión antes de hablar con un profesional, sino explicar mejor lo que ocurre y participar de forma informada en las decisiones. El seguimiento permite revisar si la orientación recibida sigue siendo adecuada.</p>
+      <p>En este tema también es importante recordar que ${profile.caution}. No mezcles productos con el mismo objetivo, no compartas medicación y no cambies una dosis o una pauta por consejo de una reseña. La presencia de ${nextTerm} puede modificar la interpretación de una situación, por lo que las decisiones deben considerar el conjunto de la salud y no solo el resultado que se busca. La prudencia, la privacidad y la comunicación clara son parte de una buena decisión.</p>
+    `;
+  }).join("");
+
+  return `
+    <p class="lead">${post.excerpt}</p>
+    <p>Esta guía amplia de <a href="/">Saludonnet</a> está pensada para ${profile.audience}. Su objetivo es ofrecer un marco de lectura claro, con preguntas que ayuden a preparar una consulta y con criterios para distinguir información verificable de promesas comerciales. No contiene una prescripción ni pretende decidir por cada lector.</p>
+    ${sections}
+    <h2>Conclusión: una decisión informada necesita contexto</h2>
+    <p>La mejor manera de abordar ${profile.focus} es combinar información comprensible con una valoración individual. Revisa los datos objetivos, conserva las preguntas que hayan quedado pendientes y consulta cuando el problema persista, empeore o genere preocupación. Una respuesta responsable no promete resultados universales: explica los límites, reconoce las diferencias entre personas y señala cuándo es necesario acudir a un profesional sanitario.</p>
+    <p>Si consultas una presentación del catálogo, utiliza la ficha únicamente para comprobar composición, fabricante, formato y disponibilidad informativa. La decisión sobre un tratamiento corresponde a un profesional que conozca tu situación. Mantener una comunicación abierta, proteger los datos personales y evitar productos sin procedencia clara ayuda a reducir riesgos y a tomar decisiones más razonadas.</p>
+  `;
+}
+
 const emailTemplates = [
   {
     key: "order-confirmation",
@@ -873,9 +1015,20 @@ async function main() {
   for (let i = 0; i < blogSeed.length; i++) {
     const post = blogSeed[i];
     const cat = await prisma.blogCategory.findUnique({ where: { slug: post.cat } });
+    const [productPath, productLabel] = blogProductLinks[post.cat] ?? ["/parafarmacia", "catálogo de parafarmacia"];
+    const longForm = longFormProfiles[post.slug];
+    const articleBody = longForm
+      ? buildLongFormContent(post, longForm)
+      : `
+        <p class="lead">${post.excerpt}</p>
+        <p>Esta guía de <a href="/">Saludonnet</a> explica el tema con un enfoque divulgativo y práctico. La información ayuda a preparar una conversación informada, pero no sustituye una valoración sanitaria individual.</p>
+        ${post.sections.map(([heading, body]) => `<h2>${heading}</h2><p>${body}</p>`).join("")}
+      `;
     const content = `
-      <p class="lead">${post.excerpt}</p>
-      ${post.sections.map(([heading, body]) => `<h2>${heading}</h2><p>${body}</p>`).join("")}
+      ${articleBody}
+      <h2>Cómo utilizar esta información</h2>
+      <p>Utiliza esta explicación para identificar tus dudas, revisar la información disponible y decidir cuándo conviene solicitar orientación profesional. Si quieres consultar una referencia relacionada, puedes revisar <a href="${productPath}">${productLabel}</a> y comprobar su composición, formato, fabricante y presentación sin asumir que la ficha sustituye una indicación médica.</p>
+      <p>En <a href="/">Saludonnet</a> organizamos el contenido por temas y categorías para que puedas contrastar los datos con calma. No compartas medicamentos, no combines tratamientos por iniciativa propia y consulta siempre si tienes otros problemas de salud o tomas medicación.</p>
       <div class="notice"><strong>Aviso importante:</strong> esta información tiene carácter divulgativo y no sustituye el diagnóstico, consejo o tratamiento de un profesional sanitario. No inicies, cambies ni suspendas un tratamiento sin supervisión.</div>
     `;
     await prisma.blogPost.upsert({
@@ -932,10 +1085,10 @@ async function main() {
     ],
     "site.announcementEnabled": [true, "general", "Mostrar barra de anuncios", "boolean"],
     "site.heroKicker": ["Catálogo actualizado", "homepage", "Kicker del hero", "text"],
-    "site.heroTitle": ["Tu parafarmacia.", "homepage", "Título del hero", "text"],
-    "site.heroAccent": ["Productos e información en un solo lugar.", "homepage", "Título destacado", "text"],
+    "site.heroTitle": ["Saludonnet: tu parafarmacia online.", "homepage", "Título del hero", "text"],
+    "site.heroAccent": ["Información clara sobre salud sexual masculina.", "homepage", "Título destacado", "text"],
     "site.heroText": [
-      "Cenforce, Vidalista, Kamagra y Dapoxetina: consulta principio activo, concentración, fabricante y precio. Pago contra reembolso, envío en 24 h.",
+      "Consulta productos de parafarmacia, composición, concentraciones, fabricantes y presentaciones de sildenafilo, tadalafilo, Kamagra y dapoxetina. Información responsable para España.",
       "homepage",
       "Texto del hero",
       "textarea",
@@ -953,15 +1106,15 @@ async function main() {
       "Texto newsletter",
       "textarea",
     ],
-    "seo.title": ["Saludonnet | Catálogo de productos", "seo", "Meta título", "text"],
+    "seo.title": ["Saludonnet | Parafarmacia online y salud sexual masculina", "seo", "Meta título", "text"],
     "seo.description": [
-      "Parafarmacia online en España. Consulta información sobre Viagra Genérico, Cialis Genérico, Kamagra y Dapoxetina: composición, concentraciones, presentaciones y disponibilidad.",
+      "Saludonnet es una parafarmacia online en España con productos e información responsable sobre salud sexual masculina, sildenafilo, tadalafilo, Kamagra y dapoxetina.",
       "seo",
       "Meta descripción",
       "textarea",
     ],
     "seo.robots": ["index, follow", "seo", "Robots", "text"],
-    "seo.canonical": ["http://localhost:3000", "seo", "URL canónica", "url"],
+    "seo.canonical": ["https://saludonnet24.es", "seo", "URL canónica", "url"],
     "email.provider": ["outbox", "email", "Proveedor de email", "select"],
     "email.from": ["Saludonnet <saludonnet@saludonnet24.es>", "email", "Remitente", "text"],
     "shipping.freeThreshold": ["0", "shipping", "Umbral de envío gratuito", "number"],

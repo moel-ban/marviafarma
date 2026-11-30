@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   title: "Guías de salud sexual masculina",
   description:
     "Información sobre disfunción eréctil, sildenafilo, tadalafilo, dapoxetina y bienestar sexual masculino, elaborada con enfoque divulgativo.",
+  alternates: { canonical: "/consejos" },
 };
 
 type SearchParams = Promise<{ categoria?: string }>;
@@ -90,7 +91,7 @@ export default async function BlogPage({ searchParams }: { searchParams: SearchP
             <div className="aspect-[16/10] overflow-hidden bg-navy-900 lg:aspect-auto">
               <Image
                 src={lead.image ?? "/images/blog/disfuncion-erectil.svg"}
-                alt=""
+                alt={lead.title}
                 width={1200}
                 height={800}
                 unoptimized
@@ -132,7 +133,7 @@ export default async function BlogPage({ searchParams }: { searchParams: SearchP
               <Link href={`/consejos/${post.slug}`} className="aspect-[16/10] overflow-hidden bg-navy-900">
                 <Image
                   src={post.image ?? "/images/blog/disfuncion-erectil.svg"}
-                  alt=""
+                  alt={post.title}
                   width={800}
                   height={500}
                   unoptimized

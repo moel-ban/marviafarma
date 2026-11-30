@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-const base = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+import { PRIMARY_DOMAIN } from "@/lib/seo";
+const base = PRIMARY_DOMAIN;
 export default function robots(): MetadataRoute.Robots {
   return { rules: { userAgent: "*", allow: "/", disallow: ["/admin", "/api", "/checkout", "/carrito", "/pedido"] }, sitemap: `${base}/sitemap.xml` };
 }

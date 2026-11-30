@@ -7,6 +7,7 @@ import { formatEUR, toNumber } from "@/lib/money";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/envios" },
   title: "Envíos y entregas",
   description:
     "Zonas de cobertura, plazos y costes de envío de Saludonnet, con pago contra reembolso.",

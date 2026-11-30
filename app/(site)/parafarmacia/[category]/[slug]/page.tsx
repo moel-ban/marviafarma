@@ -10,6 +10,7 @@ import { formatEUR, toNumber } from "@/lib/money";
 import { ProductPurchase } from "@/components/product-purchase";
 import { ProductCard } from "@/components/product-card";
 import { FaqAccordion } from "@/components/faq-accordion";
+import { absoluteUrl, PRIMARY_DOMAIN } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -47,14 +48,22 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     include: { images: true },
   });
   if (!product) return { title: "Producto no encontrado" };
+  const canonical = absoluteUrl(`/parafarmacia/${category}/${slug}`);
   return {
     title: product.seoTitle ?? product.name,
     description: product.seoDescription ?? product.shortDescription ?? undefined,
-    alternates: { canonical: product.canonicalUrl ?? `/parafarmacia/${category}/${slug}` },
+    alternates: { canonical },
     openGraph: {
       title: product.seoTitle ?? product.name,
       description: product.seoDescription ?? undefined,
       images: product.images[0] ? [{ url: product.images[0].url }] : undefined,
+      url: canonical,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: product.seoTitle ?? product.name,
+      description: product.seoDescription ?? product.shortDescription ?? undefined,
+      images: product.images[0] ? [absoluteUrl(product.images[0].url)] : undefined,
     },
   };
 }
@@ -92,6 +101,7 @@ export default async function ProductPage({ params }: { params: Params }) {
     compareAtPrice: variant.compareAtPrice ? toNumber(variant.compareAtPrice) : null,
     stock: variant.stock,
     units: variant.units,
+    isDefault: variant.isDefault,
   }));
 
   const minPrice = variants.length ? Math.min(...variants.map((variant) => variant.price)) : 0;
@@ -134,7 +144,9 @@ export default async function ProductPage({ params }: { params: Params }) {
     description: product.shortDescription,
     sku: product.sku,
     brand: product.manufacturer ? { "@type": "Brand", name: product.manufacturer } : undefined,
-    image: product.images.map((image) => image.url),
+    image: product.images.map((image) => absoluteUrl(image.url)),
+    url: absoluteUrl(`/parafarmacia/${product.category.slug}/${product.slug}`),
+    category: product.category.name,
     ...(product.saleEnabled && (!product.prescriptionRequired || regulatedSaleEnabled)
       ? {
           offers: {
@@ -142,14 +154,36 @@ export default async function ProductPage({ params }: { params: Params }) {
             priceCurrency: "EUR",
             lowPrice: minPrice.toFixed(2),
             availability: inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+            url: absoluteUrl(`/parafarmacia/${product.category.slug}/${product.slug}`),
+            seller: { "@type": "Organization", name: "Saludonnet", url: PRIMARY_DOMAIN },
           },
         }
       : {}),
   };
+  const productUrl = absoluteUrl(`/parafarmacia/${product.category.slug}/${product.slug}`);
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Inicio", item: PRIMARY_DOMAIN },
+      { "@type": "ListItem", position: 2, name: "Parafarmacia", item: absoluteUrl("/parafarmacia") },
+      { "@type": "ListItem", position: 3, name: product.category.name, item: absoluteUrl(`/parafarmacia/${product.category.slug}`) },
+      { "@type": "ListItem", position: 4, name: product.name, item: productUrl },
+    ],
+  };
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  };
 
   return (
     <div className="container-shell py-8 lg:py-12">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([jsonLd, breadcrumbLd, faqLd]) }} />
 
       <nav aria-label="Migas de pan" className="flex flex-wrap items-center gap-1.5 text-xs font-semibold text-muted">
         <Link href="/" className="hover:text-navy-950">
@@ -233,6 +267,9 @@ export default async function ProductPage({ params }: { params: Params }) {
               prescriptionRequired={product.prescriptionRequired}
               regulatedSaleEnabled={regulatedSaleEnabled}
               regulatedMessage={setting(settings, "commerce.regulatedMessage")}
+              ingredients={product.ingredients}
+              format={product.format}
+              manufacturer={product.manufacturer}
             />
           </div>
         </div>

@@ -7,6 +7,7 @@ import { ContactForm } from "@/components/contact-form";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contacto" },
   title: "Contacto",
   description:
     "Contacta con Saludonnet para consultas sobre pedidos, envíos, devoluciones o productos.",

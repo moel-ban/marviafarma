@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/accesibilidad" },
   title: "Accesibilidad",
   description: "Compromiso de accesibilidad del sitio de Saludonnet.",
 };

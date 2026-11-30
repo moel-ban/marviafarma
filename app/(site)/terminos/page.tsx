@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terminos" },
   title: "Términos y condiciones",
   description: "Condiciones de compra y uso del sitio de Saludonnet.",
 };

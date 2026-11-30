@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CheckCircle2, Clock, Mail, RotateCcw, XCircle } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/devoluciones" },
   title: "Devoluciones",
   description:
     "Política de devoluciones y derecho de desistimiento de 14 días de Saludonnet.",

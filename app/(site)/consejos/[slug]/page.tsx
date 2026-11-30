@@ -7,6 +7,7 @@ import { ArrowLeft, ArrowRight, Clock, ShieldAlert } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { formatDate } from "@/lib/money";
 import { NewsletterForm } from "@/components/newsletter-form";
+import { absoluteUrl, PRIMARY_DOMAIN } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -14,18 +15,27 @@ type Params = Promise<{ slug: string }>;
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { slug } = await params;
-  const post = await prisma.blogPost.findUnique({ where: { slug } });
+  const post = await prisma.blogPost.findFirst({ where: { slug, status: "PUBLISHED" } });
   if (!post) return { title: "Guía no encontrada" };
+  const canonical = absoluteUrl(`/consejos/${post.slug}`);
   return {
     title: post.seoTitle ?? post.title,
     description: post.seoDescription ?? post.excerpt ?? undefined,
-    alternates: { canonical: post.canonicalUrl ?? `/consejos/${slug}` },
+    alternates: { canonical },
     openGraph: {
       type: "article",
       title: post.title,
       description: post.excerpt ?? undefined,
       images: post.image ? [{ url: post.image }] : undefined,
+      url: canonical,
       publishedTime: post.publishedAt?.toISOString(),
+      modifiedTime: post.updatedAt.toISOString(),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.seoTitle ?? post.title,
+      description: post.seoDescription ?? post.excerpt ?? undefined,
+      images: post.image ? [absoluteUrl(post.image)] : undefined,
     },
   };
 }
@@ -55,21 +65,42 @@ export default async function BlogPostPage({ params }: { params: Params }) {
     allowedSchemes: ["http", "https", "mailto"],
   });
 
+  const wordCount = post.content.replace(/<[^>]+>/g, " ").trim().split(/\s+/).filter(Boolean).length;
+  const canonical = absoluteUrl(`/consejos/${post.slug}`);
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
+    "@id": `${canonical}#article`,
     headline: post.title,
     description: post.excerpt,
-    image: post.image ? [post.image] : undefined,
+    image: post.image ? [absoluteUrl(post.image)] : undefined,
     datePublished: post.publishedAt?.toISOString(),
     dateModified: post.updatedAt.toISOString(),
-    author: { "@type": "Organization", name: post.author },
-    publisher: { "@type": "Organization", name: "Saludonnet" },
+    wordCount,
+    inLanguage: "es-ES",
+    articleSection: post.category?.name,
+    mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+    author: { "@type": "Organization", name: post.author, url: PRIMARY_DOMAIN },
+    publisher: {
+      "@type": "Organization",
+      name: "Saludonnet",
+      url: PRIMARY_DOMAIN,
+      logo: { "@type": "ImageObject", url: absoluteUrl("/images/saludonnet-logo.png") },
+    },
+  };
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Inicio", item: PRIMARY_DOMAIN },
+      { "@type": "ListItem", position: 2, name: "Consejos", item: absoluteUrl("/consejos") },
+      { "@type": "ListItem", position: 3, name: post.title, item: canonical },
+    ],
   };
 
   return (
     <article className="container-shell py-8 lg:py-12">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([jsonLd, breadcrumbLd]) }} />
 
       <nav aria-label="Migas de pan" className="text-xs font-semibold text-muted">
         <Link href="/" className="hover:text-navy-950">
@@ -104,7 +135,7 @@ export default async function BlogPostPage({ params }: { params: Params }) {
       <div className="mx-auto mt-7 max-w-4xl overflow-hidden rounded-[1.8rem] border border-line bg-navy-900">
         <Image
           src={post.image ?? "/images/blog/disfuncion-erectil.svg"}
-          alt=""
+          alt={post.title}
           width={1400}
           height={800}
           unoptimized
@@ -152,7 +183,7 @@ export default async function BlogPostPage({ params }: { params: Params }) {
               <div className="aspect-[16/10] overflow-hidden bg-navy-900">
                 <Image
                   src={item.image ?? "/images/blog/disfuncion-erectil.svg"}
-                  alt=""
+                  alt={item.title}
                   width={600}
                   height={375}
                   unoptimized

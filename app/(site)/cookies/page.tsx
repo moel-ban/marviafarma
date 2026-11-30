@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/cookies" },
   title: "Política de cookies",
   description: "Información sobre las cookies utilizadas en Saludonnet y cómo gestionarlas.",
 };

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -21,6 +22,12 @@ import { FaqAccordion } from "@/components/faq-accordion";
 import { NewsletterForm } from "@/components/newsletter-form";
 
 export const dynamic = "force-dynamic";
+export const metadata: Metadata = {
+  title: "Saludonnet | Parafarmacia online y salud sexual masculina",
+  description:
+    "Saludonnet es una parafarmacia online en España con productos e información responsable sobre salud sexual masculina, sildenafilo, tadalafilo, Kamagra y dapoxetina.",
+  alternates: { canonical: "/" },
+};
 
 const categoryIcons = [FlaskConical, ShieldCheck, PackageCheck, BookOpen];
 
@@ -75,11 +82,12 @@ export default async function HomePage() {
               {setting(settings, "site.heroKicker")}
             </div>
             <h1 className="display-heading text-balance mt-4 max-w-3xl">
-              {setting(settings, "site.heroTitle")}
-              <span className="block text-green-700">{setting(settings, "site.heroAccent")}</span>
+              Saludonnet: tu parafarmacia online.
+              <span className="block text-green-700">Información clara sobre salud sexual masculina.</span>
             </h1>
             <p className="mt-4 max-w-lg text-base leading-7 text-muted">
-              {setting(settings, "site.heroText")}
+              Consulta productos de parafarmacia, composición, concentraciones, fabricantes y presentaciones de
+              sildenafilo, tadalafilo, Kamagra y dapoxetina. Información responsable para España.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Link className="button-primary" href="/parafarmacia">
@@ -183,10 +191,11 @@ export default async function HomePage() {
           <div>
             <p className="section-kicker">Productos destacados</p>
             <h2 className="section-heading text-balance mt-3 max-w-2xl">
-              {setting(settings, "homepage.featuredTitle")}
+              Productos de parafarmacia online
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-6 text-muted">
-              {setting(settings, "homepage.featuredText")}
+              Consulta productos destacados de Saludonnet con su composición, presentación, fabricante,
+              disponibilidad y precio mostrado.
             </p>
           </div>
           <Link className="button-secondary shrink-0" href="/parafarmacia">
@@ -205,9 +214,10 @@ export default async function HomePage() {
         <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="section-kicker">Categorías</p>
-            <h2 className="section-heading text-balance mt-3">Explora el catálogo por categoría.</h2>
+            <h2 className="section-heading text-balance mt-3">Explora productos de parafarmacia por categoría.</h2>
             <p className="mt-3 max-w-xl text-sm leading-6 text-muted">
-              Accede directamente a Viagra Genérico, Cialis Genérico, Kamagra o Dapoxetina.
+              Accede directamente a Viagra Genérico, Cialis Genérico, Kamagra o Dapoxetina desde el catálogo
+              de Saludonnet.
             </p>
           </div>
           <Link className="button-secondary shrink-0" href="/parafarmacia">
@@ -245,7 +255,7 @@ export default async function HomePage() {
             <div>
               <p className="section-kicker !text-green-500">Cómo funciona</p>
               <h2 className="section-heading text-balance mt-4 !text-white">
-                Compra fácil. Paga cuando llegue.
+                Cómo comprar en Saludonnet: fácil y responsable.
               </h2>
             </div>
             <p className="max-w-2xl text-sm leading-6 text-white/60 lg:justify-self-end lg:text-base">
@@ -286,7 +296,7 @@ export default async function HomePage() {
           <div className="max-w-2xl">
             <p className="section-kicker">Catálogo Saludonnet</p>
             <h2 className="section-heading text-balance mt-3">
-              Información organizada para consultar cada producto.
+              Catálogo de parafarmacia Saludonnet: información organizada.
             </h2>
             <p className="mt-4 text-sm leading-6 text-muted">
               Encuentra rápidamente la composición, presentación, fabricante y disponibilidad.
@@ -311,7 +321,7 @@ export default async function HomePage() {
           <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="section-kicker">Consejos</p>
-              <h2 className="section-heading text-balance mt-3">Guías de salud sexual masculina.</h2>
+              <h2 className="section-heading text-balance mt-3">Guías de salud sexual masculina en Saludonnet.</h2>
               <p className="mt-3 max-w-xl text-sm leading-6 text-muted">
                 Información sobre salud sexual masculina, disfunción eréctil, sildenafilo, tadalafilo y
                 las principales diferencias entre las opciones disponibles.
@@ -365,7 +375,9 @@ export default async function HomePage() {
         <div className="container-shell grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <p className="section-kicker">Preguntas frecuentes</p>
-            <h2 className="section-heading text-balance mt-3">Respuestas claras antes de empezar.</h2>
+            <h2 className="section-heading text-balance mt-3">
+              Preguntas frecuentes sobre parafarmacia online.
+            </h2>
             <p className="mt-4 max-w-md text-sm leading-6 text-muted">
               ¿No encuentras lo que buscas? Consulta nuestro centro de ayuda para obtener más
               información.

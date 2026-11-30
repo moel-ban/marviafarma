@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { getSettings, setting } from "@/lib/settings";
+import { absoluteUrl, organizationSchema, PRIMARY_DOMAIN, websiteSchema } from "@/lib/seo";
 import "./globals.css";
 
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSettings();
-  const siteUrl = setting(settings, "seo.canonical") || "http://localhost:3000";
+  const siteUrl = PRIMARY_DOMAIN;
   return {
     metadataBase: new URL(siteUrl),
     title: {
@@ -26,7 +27,16 @@ export async function generateMetadata(): Promise<Metadata> {
       siteName: "Saludonnet",
       title: setting(settings, "seo.title"),
       description: setting(settings, "seo.description"),
+      url: siteUrl,
+      images: [{ url: absoluteUrl("/images/saludonnet-logo.png"), alt: "Saludonnet" }],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: setting(settings, "seo.title"),
+      description: setting(settings, "seo.description"),
+      images: [absoluteUrl("/images/saludonnet-logo.png")],
+    },
+    authors: [{ name: "Saludonnet" }],
     robots: setting(settings, "seo.robots") || "index, follow",
   };
 }
@@ -34,7 +44,13 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" className={`${GeistSans.variable} ${GeistMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationSchema, websiteSchema]) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }

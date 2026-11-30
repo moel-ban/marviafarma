@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/informacion-responsable" },
   title: "Información responsable",
   description:
     "Información sobre el uso responsable de productos de parafarmacia y los límites de la venta online de medicamentos.",

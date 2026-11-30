@@ -5,10 +5,12 @@ import { prisma } from "@/lib/prisma";
 import { ProductCard, type ProductCardData } from "@/components/product-card";
 import { CatalogFilters } from "@/components/catalog-filters";
 import { toNumber } from "@/lib/money";
+import { absoluteUrl, PRIMARY_DOMAIN } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/parafarmacia" },
   title: "Catálogo de parafarmacia",
   description:
     "Consulta el catálogo completo de Saludonnet: composición, concentraciones, formatos, fabricante y disponibilidad.",
@@ -74,9 +76,18 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
   ]);
 
   const sorted = sortProducts(products, params.orden);
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Inicio", item: PRIMARY_DOMAIN },
+      { "@type": "ListItem", position: 2, name: "Parafarmacia", item: absoluteUrl("/parafarmacia") },
+    ],
+  };
 
   return (
     <div className="container-shell py-10 lg:py-14">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <nav aria-label="Migas de pan" className="text-xs font-semibold text-muted">
         <Link href="/" className="hover:text-navy-950">
           Inicio

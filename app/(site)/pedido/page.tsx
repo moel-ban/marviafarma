@@ -4,6 +4,7 @@ import { PackageSearch } from "lucide-react";
 import { OrderLookupForm } from "@/components/order-lookup-form";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pedido" },
   title: "Consultar pedido",
   description: "Consulta el estado de tu pedido con el número de pedido y tu correo electrónico.",
   robots: { index: false, follow: false },

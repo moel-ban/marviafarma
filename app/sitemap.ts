@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
-const base = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+import { PRIMARY_DOMAIN } from "@/lib/seo";
+const base = PRIMARY_DOMAIN;
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [categories, products, posts] = await Promise.all([
     prisma.category.findMany({ where: { isActive: true, showInCatalog: true }, select: { slug: true, updatedAt: true } }),

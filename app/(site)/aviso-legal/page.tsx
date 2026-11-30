@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/aviso-legal" },
   title: "Aviso legal",
   description: "Información legal sobre el titular y el uso del sitio web de Saludonnet.",
 };

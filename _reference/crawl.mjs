@@ -1,6 +1,6 @@
 ﻿import fs from 'node:fs/promises';
 import path from 'node:path';
-const base='https://meraviafarma.com';
+const base='https://saludonnet24.es';
 const sm=await (await fetch(base+'/sitemap.xml')).text();
 const urls=[...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 const out=[];

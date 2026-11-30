@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck, BookOpen, Mail, ShieldCheck, Users } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/quienes-somos" },
   title: "Quiénes somos",
   description:
     "Información sobre el equipo editorial de Saludonnet, nuestra misión y los criterios con los que elaboramos nuestros contenidos.",

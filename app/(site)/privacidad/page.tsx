@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacidad" },
   title: "Política de privacidad",
   description:
     "Información sobre el tratamiento de datos personales en Saludonnet conforme al RGPD y la LOPDGDD.",
