@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
+import { Analytics } from "@vercel/analytics/next";
 import { getSettings, setting } from "@/lib/settings";
 import { absoluteUrl, organizationSchema, PRIMARY_DOMAIN, websiteSchema } from "@/lib/seo";
 import "./globals.css";
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationSchema, websiteSchema]) }}
         />
+        <Analytics />
         {children}
       </body>
     </html>
