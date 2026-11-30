@@ -1,5 +1,6 @@
 import { PrismaClient } from "@prisma/client";
 import bcrypt from "bcryptjs";
+import { buildExpandedBlogContent } from "../scripts/blog-content.mjs";
 
 const prisma = new PrismaClient();
 const now = new Date();
@@ -685,9 +686,17 @@ const blogProductLinks = {
   "dapoxetina": ["/parafarmacia/kamagra/super-kamagra", "Super Kamagra"],
   "guias-de-productos": ["/parafarmacia/viagra-generico/cenforce-100-mg", "Cenforce 100 mg"],
   "tratamientos": ["/parafarmacia/viagra-generico/cenforce-100-mg", "Cenforce 100 mg"],
-  "salud-sexual-masculina": ["/parafarmacia", "catálogo de parafarmacia"],
-  "bienestar": ["/parafarmacia", "catálogo de parafarmacia"],
-  "hormonas": ["/parafarmacia", "catálogo de parafarmacia"],
+  "salud-sexual-masculina": ["/parafarmacia/viagra-generico/cenforce-100-mg", "Cenforce 100 mg"],
+  "bienestar": ["/parafarmacia/bienestar/omega-3", "Omega 3 1000 mg"],
+  "hormonas": ["/parafarmacia/bienestar/omega-3", "Omega 3 1000 mg"],
+};
+
+const blogProductImages = {
+  "/parafarmacia/viagra-generico/cenforce-100-mg": "/images/products/cenforce-100-mg.webp",
+  "/parafarmacia/cialis-generico/vidalista-20-mg": "/images/products/vidalista-20-mg.webp",
+  "/parafarmacia/kamagra/kamagra-oral-jelly": "/images/products/kamagra-oral-jelly.webp",
+  "/parafarmacia/kamagra/super-kamagra": "/images/products/super-kamagra.webp",
+  "/parafarmacia/bienestar/omega-3": "/images/products/omega-3.svg",
 };
 
 const longFormProfiles = {
@@ -1019,20 +1028,13 @@ async function main() {
     const cat = await prisma.blogCategory.findUnique({ where: { slug: post.cat } });
     const [productPath, productLabel] = blogProductLinks[post.cat] ?? ["/parafarmacia", "catálogo de parafarmacia"];
     const longForm = longFormProfiles[post.slug];
-    const articleBody = longForm
-      ? buildLongFormContent(post, longForm)
-      : `
-        <p class="lead">${post.excerpt}</p>
-        <p>Esta guía de <a href="/">Saludonnet</a> explica el tema con un enfoque divulgativo y práctico. La información ayuda a preparar una conversación informada, pero no sustituye una valoración sanitaria individual.</p>
-        ${post.sections.map(([heading, body]) => `<h2>${heading}</h2><p>${body}</p>`).join("")}
-      `;
-    const content = `
-      ${articleBody}
-      <h2>Cómo utilizar esta información</h2>
-      <p>Utiliza esta explicación para identificar tus dudas, revisar la información disponible y decidir cuándo conviene solicitar orientación profesional. Si quieres consultar una referencia relacionada, puedes revisar <a href="${productPath}">${productLabel}</a> y comprobar su composición, formato, fabricante y presentación sin asumir que la ficha sustituye una indicación médica.</p>
-      <p>En <a href="/">Saludonnet</a> organizamos el contenido por temas y categorías para que puedas contrastar los datos con calma. No compartas medicamentos, no combines tratamientos por iniciativa propia y consulta siempre si tienes otros problemas de salud o tomas medicación.</p>
-      <div class="notice"><strong>Aviso importante:</strong> esta información tiene carácter divulgativo y no sustituye el diagnóstico, consejo o tratamiento de un profesional sanitario. No inicies, cambies ni suspendas un tratamiento sin supervisión.</div>
-    `;
+    const productImage = blogProductImages[productPath] ?? "/images/products/omega-3.svg";
+    const content = buildExpandedBlogContent({
+      post,
+      productPath,
+      productLabel,
+      productImage,
+    });
     await prisma.blogPost.upsert({
       where: { slug: post.slug },
       update: {

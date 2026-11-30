@@ -60,9 +60,14 @@ export default async function BlogPostPage({ params }: { params: Params }) {
   const safeContent = sanitizeHtml(post.content, {
     allowedTags: [
       "h2", "h3", "h4", "p", "ul", "ol", "li", "strong", "em", "a", "br",
-      "div", "span", "blockquote",
+      "div", "span", "blockquote", "figure", "figcaption", "img",
     ],
-    allowedAttributes: { a: ["href", "rel", "target"], div: ["class"], span: ["class"] },
+    allowedAttributes: {
+      a: ["href", "rel", "target"],
+      div: ["class"],
+      span: ["class"],
+      img: ["src", "alt", "loading", "width", "height"],
+    },
     allowedSchemes: ["http", "https", "mailto"],
   });
 
