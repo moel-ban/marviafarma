@@ -72,7 +72,7 @@ const categories = [
 const standardVariants = (sku, label = "Unidades") => [
   { name: `10 ${label}`, sku: `${sku}-10`, price: "44.95", compareAtPrice: "64.00", units: 10, position: 0, stock: 60 },
   { name: `20 ${label}`, sku: `${sku}-20`, price: "59.95", compareAtPrice: "79.95", units: 20, position: 1, stock: 48, isDefault: true },
-  { name: `30 + 10 GRATIS`, sku: `${sku}-30`, price: "89.95", compareAtPrice: "119.95", units: 40, position: 2, stock: 30 },
+  { name: `30 ${label}`, sku: `${sku}-30`, price: "89.95", compareAtPrice: "119.95", units: 30, position: 2, stock: 30 },
 ];
 
 const products = [
@@ -99,7 +99,7 @@ const products = [
       ["Concentración", "100 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["cenforce-150-mg", "cenforce-200-mg", "cenforce-d"],
     seoTitle: "Cenforce 100 mg: información, composición y presentaciones | Saludonnet",
@@ -128,7 +128,7 @@ const products = [
       ["Concentración", "150 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["cenforce-100-mg", "cenforce-200-mg", "cenforce-d"],
     seoTitle: "Cenforce 150 mg: información, composición y presentaciones | Saludonnet",
@@ -217,7 +217,7 @@ const products = [
       ["Concentración", "20 mg"],
       ["Fabricante", "Centurion Laboratories"],
       ["Formato", "Comprimidos"],
-      ["Presentaciones", "10 uds · 20 uds · 30 + 10 GRATIS"],
+      ["Presentaciones", "10 uds · 20 uds · 30 uds"],
     ],
     related: ["vidalista-40-mg", "vidalista-60-mg", "vidalista-80-mg"],
     seoTitle: "Vidalista 20 mg: información, composición y presentaciones | Saludonnet",
