@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Cómo comparar Vidalista</title>
+  <desc id="desc">Ilustración editorial de Saludonnet sobre Guías de productos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#24486f"/><stop offset="1" stop-color="#26b391"/></linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="675" rx="32" fill="url(#bg)"/>
+  <rect width="1200" height="675" rx="32" fill="url(#grid)"/>
+  <circle cx="1020" cy="120" r="180" fill="#ffffff" opacity=".08"/>
+  <circle cx="145" cy="600" r="210" fill="#ffffff" opacity=".06"/>
+  <rect x="84" y="74" width="350" height="42" rx="21" fill="#ffffff" opacity=".16"/>
+  <text x="108" y="102" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff">GUÍAS DE PRODUCTOS</text>
+  <g transform="translate(850 178)">
+    <rect x="0" y="36" width="190" height="145" rx="24" fill="#ffffff" opacity=".94"/>
+    <rect x="22" y="58" width="112" height="12" rx="6" fill="#26b391"/>
+    <rect x="22" y="86" width="145" height="9" rx="4" fill="#24486f" opacity=".18"/>
+    <rect x="22" y="108" width="120" height="9" rx="4" fill="#24486f" opacity=".18"/>
+    <path d="M24 150h28l18-30 18 42 22-58 18 34h38" fill="none" stroke="#26b391" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="166" cy="25" r="28" fill="#26b391"/>
+    <path d="M151 25h30M166 10v30" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="84" y="344" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#b9f4dc">GUÍA DE SALUD · SALUDONNET</text>
+  <text x="84" y="410" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">Cómo comparar Vidalista</text>
+  <text x="84" y="608" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" opacity=".8">Información divulgativa y responsable</text>
+</svg>

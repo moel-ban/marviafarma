@@ -41,7 +41,7 @@ const wrap = (value, max = 30) => {
   return lines.slice(0, 3);
 };
 
-await mkdir("public/images/blog", { recursive: true });
+await mkdir("public/images/blog/v2", { recursive: true });
 for (const [slug, title, category, dark, accent] of posts) {
   const lines = wrap(title);
   const titleMarkup = lines
@@ -73,7 +73,7 @@ for (const [slug, title, category, dark, accent] of posts) {
   ${titleMarkup}
   <text x="84" y="608" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" opacity=".8">Información divulgativa y responsable</text>
 </svg>`;
-  await writeFile(`public/images/blog/${slug}.svg`, svg, "utf8");
+  await writeFile(`public/images/blog/v2/${slug}.svg`, svg, "utf8");
 }
 
 console.log(`Generated ${posts.length} topic-specific blog images.`);
