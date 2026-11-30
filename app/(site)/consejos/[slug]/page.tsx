@@ -18,24 +18,25 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const post = await prisma.blogPost.findFirst({ where: { slug, status: "PUBLISHED" } });
   if (!post) return { title: "Guía no encontrada" };
   const canonical = absoluteUrl(`/consejos/${post.slug}`);
+  const title = (post.seoTitle ?? post.title).replace(/\s*\|\s*Saludonnet\s*$/i, "");
   return {
-    title: post.seoTitle ?? post.title,
+    title,
     description: post.seoDescription ?? post.excerpt ?? undefined,
     alternates: { canonical },
     openGraph: {
       type: "article",
       title: post.title,
       description: post.excerpt ?? undefined,
-      images: post.image ? [{ url: post.image }] : undefined,
+      images: post.image ? [{ url: absoluteUrl(post.image), alt: post.title }] : undefined,
       url: canonical,
       publishedTime: post.publishedAt?.toISOString(),
       modifiedTime: post.updatedAt.toISOString(),
     },
     twitter: {
       card: "summary_large_image",
-      title: post.seoTitle ?? post.title,
+      title,
       description: post.seoDescription ?? post.excerpt ?? undefined,
-      images: post.image ? [absoluteUrl(post.image)] : undefined,
+      images: post.image ? [{ url: absoluteUrl(post.image), alt: post.title }] : undefined,
     },
   };
 }
@@ -121,9 +122,11 @@ export default async function BlogPostPage({ params }: { params: Params }) {
         </h1>
         <p className="mt-4 text-base leading-7 text-muted">{post.excerpt}</p>
         <div className="mt-5 flex flex-wrap items-center gap-3 text-xs text-muted">
-          <span className="font-semibold text-navy-900">{post.author}</span>
+          <span className="font-semibold text-navy-900">Autoría: {post.author}</span>
           <span className="size-1 rounded-full bg-line" aria-hidden />
           {post.publishedAt ? <span>{formatDate(post.publishedAt)}</span> : null}
+          <span className="size-1 rounded-full bg-line" aria-hidden />
+          <span>Actualizado: {formatDate(post.updatedAt)}</span>
           <span className="size-1 rounded-full bg-line" aria-hidden />
           <span className="inline-flex items-center gap-1">
             <Clock className="size-3.5" aria-hidden />

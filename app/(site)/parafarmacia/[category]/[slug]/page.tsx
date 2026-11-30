@@ -56,14 +56,18 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     openGraph: {
       title: product.seoTitle ?? product.name,
       description: product.seoDescription ?? undefined,
-      images: product.images[0] ? [{ url: product.images[0].url }] : undefined,
+      images: product.images[0]
+        ? [{ url: absoluteUrl(product.images[0].url), alt: product.name }]
+        : undefined,
       url: canonical,
     },
     twitter: {
       card: "summary_large_image",
       title: product.seoTitle ?? product.name,
       description: product.seoDescription ?? product.shortDescription ?? undefined,
-      images: product.images[0] ? [absoluteUrl(product.images[0].url)] : undefined,
+      images: product.images[0]
+        ? [{ url: absoluteUrl(product.images[0].url), alt: product.name }]
+        : undefined,
     },
   };
 }

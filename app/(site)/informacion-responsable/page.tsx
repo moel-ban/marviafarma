@@ -39,10 +39,16 @@ export default function ResponsibleInfoPage() {
 
       <h2>4. Fuentes de referencia</h2>
       <p>
-        Para contrastar información utilizamos fuentes oficiales como la Agencia Española de
-        Medicamentos y Productos Sanitarios (AEMPS) y la Agencia Europea de Medicamentos (EMA), además de
-        documentación científica y fichas técnicas disponibles. Las menciones a estas instituciones no
-        implican patrocinio ni certificación del sitio.
+         Para contrastar información puedes consultar fuentes oficiales como la{" "}
+         <a href="https://www.aemps.gob.es/" target="_blank" rel="noreferrer noopener">
+           Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)
+         </a>{" "}
+         y la{" "}
+         <a href="https://www.ema.europa.eu/en" target="_blank" rel="noreferrer noopener">
+           Agencia Europea de Medicamentos (EMA)
+         </a>
+         , además de documentación científica y fichas técnicas disponibles. Las menciones a estas
+         instituciones no implican patrocinio ni certificación del sitio.
       </p>
 
       <h2>5. Señales de alerta</h2>

@@ -150,7 +150,7 @@ export default async function CategoryPage({
         <div className="relative hidden aspect-[4/3] overflow-hidden rounded-[1.6rem] border border-line bg-white lg:block">
           <Image
             src={category.image ?? "/images/products/cenforce-100-mg.svg"}
-            alt=""
+                alt={category.name}
             width={800}
             height={600}
             unoptimized
@@ -233,7 +233,7 @@ export default async function CategoryPage({
               >
                 <Image
                   src={post.image ?? "/images/blog/disfuncion-erectil.svg"}
-                  alt=""
+                  alt={post.title}
                   width={80}
                   height={64}
                   unoptimized

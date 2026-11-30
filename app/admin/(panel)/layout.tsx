@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
 import { requireAdmin } from "@/lib/auth-guard";
 import { prisma } from "@/lib/prisma";
 import { AdminShell } from "@/components/admin/admin-shell";
 
 export const dynamic = "force-dynamic";
+export const metadata: Metadata = {
+  robots: { index: false, follow: false },
+};
 
 export default async function AdminPanelLayout({ children }: { children: React.ReactNode }) {
   const ctx = await requireAdmin();

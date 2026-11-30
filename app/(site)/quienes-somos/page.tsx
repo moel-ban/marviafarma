@@ -61,20 +61,20 @@ export default function AboutPage() {
               </h2>
               <div className="prose-content mt-3">
                 <p>
-                  Los contenidos de Saludonnet son elaborados por un equipo editorial especializado
-                  en salud sexual masculina, farmacología y comunicación científica. Nos apoyamos en
-                  fuentes de referencia oficial para contrastar la información.
+                   Los contenidos de Saludonnet pasan por un proceso editorial de revisión y se contrastan,
+                   cuando corresponde, con fuentes oficiales y documentación pública. No presentamos a
+                   nuestro equipo como personal sanitario ni atribuimos credenciales que no estén verificadas.
                 </p>
                 <p>
-                  Cada guía indica su tiempo de lectura y se revisa antes de publicarse. Cuando la
-                  evidencia no permite una conclusión clara, lo indicamos y evitamos afirmaciones
-                  absolutas.
+                   Cada guía indica su fecha de publicación y actualización cuando esos datos están
+                   disponibles. Cuando la evidencia no permite una conclusión clara, lo indicamos y
+                   evitamos afirmaciones absolutas.
                 </p>
               </div>
               <div className="mt-5 grid gap-3 sm:grid-cols-3">
                 {[
-                  [BookOpen, "Fuentes contrastadas", "AEMPS, EMA y documentación de referencia."],
-                  [BadgeCheck, "Revisión editorial", "Contenido revisado antes de publicar."],
+                   [BookOpen, "Fuentes oficiales", "AEMPS, EMA y documentación pública de referencia."],
+                   [BadgeCheck, "Revisión editorial", "Proceso editorial transparente y actualizable."],
                   [ShieldCheck, "Sin promesas", "Sin curas milagro ni afirmaciones absolutas."],
                 ].map(([Icon, title, text]) => {
                   const Component = Icon as typeof BookOpen;

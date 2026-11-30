@@ -23,10 +23,27 @@ import { NewsletterForm } from "@/components/newsletter-form";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
-  title: "Saludonnet | Parafarmacia online y salud sexual masculina",
+  title: { absolute: "Saludonnet | Parafarmacia online y salud sexual masculina" },
   description:
     "Saludonnet es una parafarmacia online en España con productos e información responsable sobre salud sexual masculina, sildenafilo, tadalafilo, Kamagra y dapoxetina.",
   alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    title: "Saludonnet | Parafarmacia online y salud sexual masculina",
+    description:
+      "Saludonnet es una parafarmacia online en España con productos e información responsable sobre salud sexual masculina, sildenafilo, tadalafilo, Kamagra y dapoxetina.",
+    url: "https://saludonnet24.es/",
+    siteName: "Saludonnet",
+    locale: "es_ES",
+    images: [{ url: "https://saludonnet24.es/images/saludonnet-logo.png", alt: "Saludonnet" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Saludonnet | Parafarmacia online y salud sexual masculina",
+    description:
+      "Saludonnet es una parafarmacia online en España con productos e información responsable sobre salud sexual masculina, sildenafilo, tadalafilo, Kamagra y dapoxetina.",
+    images: ["https://saludonnet24.es/images/saludonnet-logo.png"],
+  },
 };
 
 const categoryIcons = [FlaskConical, ShieldCheck, PackageCheck, BookOpen];
@@ -341,7 +358,7 @@ export default async function HomePage() {
                 <Link href={`/consejos/${post.slug}`} className="block aspect-[16/10] overflow-hidden bg-navy-900">
                   <Image
                     src={post.image ?? "/images/blog/disfuncion-erectil.svg"}
-                    alt=""
+                    alt={post.title}
                     width={1200}
                     height={800}
                     unoptimized

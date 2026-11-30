@@ -815,6 +815,8 @@ function buildLongFormContent(post, profile) {
     <h2>Conclusión: una decisión informada necesita contexto</h2>
     <p>La mejor manera de abordar ${profile.focus} es combinar información comprensible con una valoración individual. Revisa los datos objetivos, conserva las preguntas que hayan quedado pendientes y consulta cuando el problema persista, empeore o genere preocupación. Una respuesta responsable no promete resultados universales: explica los límites, reconoce las diferencias entre personas y señala cuándo es necesario acudir a un profesional sanitario.</p>
     <p>Si consultas una presentación del catálogo, utiliza la ficha únicamente para comprobar composición, fabricante, formato y disponibilidad informativa. La decisión sobre un tratamiento corresponde a un profesional que conozca tu situación. Mantener una comunicación abierta, proteger los datos personales y evitar productos sin procedencia clara ayuda a reducir riesgos y a tomar decisiones más razonadas.</p>
+    <h2>Fuentes oficiales para ampliar la consulta</h2>
+    <p>Para contrastar la información sobre medicamentos y sus condiciones de uso, consulta la base oficial <a href="https://cima.aemps.es/cima/publico/home.html">CIMA de la AEMPS</a> y la información pública de medicamentos de la <a href="https://www.ema.europa.eu/en/medicines">Agencia Europea de Medicamentos</a>. Estas fuentes no sustituyen una consulta profesional y sus fichas deben interpretarse según el producto y el país correspondiente.</p>
   `;
 }
 

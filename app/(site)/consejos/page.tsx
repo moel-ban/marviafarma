@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Guías de salud sexual masculina",
   description:
-    "Información sobre disfunción eréctil, sildenafilo, tadalafilo, dapoxetina y bienestar sexual masculino, elaborada con enfoque divulgativo.",
+    "Guías divulgativas de Saludonnet sobre disfunción eréctil, sildenafilo, tadalafilo, dapoxetina y bienestar sexual masculino.",
   alternates: { canonical: "/consejos" },
 };
 

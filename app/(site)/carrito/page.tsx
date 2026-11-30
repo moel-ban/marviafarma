@@ -22,6 +22,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Tu selección",
   description: "Revisa los productos, presentaciones y cantidades antes de continuar con el pedido.",
+  robots: { index: false, follow: false },
 };
 
 export default async function CartPage() {

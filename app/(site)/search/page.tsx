@@ -139,7 +139,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Searc
                   >
                     <Image
                       src={post.image ?? "/images/blog/disfuncion-erectil.svg"}
-                      alt=""
+                      alt={post.title}
                       width={96}
                       height={72}
                       unoptimized
