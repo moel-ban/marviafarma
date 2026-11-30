@@ -1116,7 +1116,7 @@ async function main() {
       "textarea",
     ],
     "seo.robots": ["index, follow", "seo", "Robots", "text"],
-    "seo.canonical": ["https://saludonnet24.es", "seo", "URL canónica", "url"],
+    "seo.canonical": ["https://www.saludonnet24.es", "seo", "URL canónica", "url"],
     "email.provider": ["outbox", "email", "Proveedor de email", "select"],
     "email.from": ["Saludonnet <saludonnet@saludonnet24.es>", "email", "Remitente", "text"],
     "shipping.freeThreshold": ["0", "shipping", "Umbral de envío gratuito", "number"],

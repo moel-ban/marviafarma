@@ -32,17 +32,17 @@ export const metadata: Metadata = {
     title: "Saludonnet | Parafarmacia online y salud sexual masculina",
     description:
       "Saludonnet es una parafarmacia online en España con productos e información responsable sobre salud sexual masculina, sildenafilo, tadalafilo, Kamagra y dapoxetina.",
-    url: "https://saludonnet24.es/",
+    url: "https://www.saludonnet24.es/",
     siteName: "Saludonnet",
     locale: "es_ES",
-    images: [{ url: "https://saludonnet24.es/images/saludonnet-logo.png", alt: "Saludonnet" }],
+    images: [{ url: "https://www.saludonnet24.es/images/saludonnet-logo.png", alt: "Saludonnet" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Saludonnet | Parafarmacia online y salud sexual masculina",
     description:
       "Saludonnet es una parafarmacia online en España con productos e información responsable sobre salud sexual masculina, sildenafilo, tadalafilo, Kamagra y dapoxetina.",
-    images: ["https://saludonnet24.es/images/saludonnet-logo.png"],
+    images: ["https://www.saludonnet24.es/images/saludonnet-logo.png"],
   },
 };
 

@@ -28,7 +28,7 @@ export const defaultSettings: SettingsMap = {
   "seo.description":
     "Parafarmacia online en España. Consulta información sobre Viagra Genérico, Cialis Genérico, Kamagra y Dapoxetina: composición, concentraciones, presentaciones y disponibilidad.",
   "seo.robots": "index, follow",
-  "seo.canonical": "https://saludonnet24.es",
+  "seo.canonical": "https://www.saludonnet24.es",
   "email.provider": "outbox",
   "email.from": "Saludonnet <saludonnet@saludonnet24.es>",
   "shipping.freeThreshold": "0",

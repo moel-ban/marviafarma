@@ -1,4 +1,4 @@
-export const PRIMARY_DOMAIN = "https://saludonnet24.es";
+export const PRIMARY_DOMAIN = "https://www.saludonnet24.es";
 
 export function absoluteUrl(path = "/") {
   return new URL(path, PRIMARY_DOMAIN).toString();
